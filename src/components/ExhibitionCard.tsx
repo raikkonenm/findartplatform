@@ -83,6 +83,11 @@ const ALL_IMAGE_SLIDESHOW_SLUGS = new Set([
 // These galleries start with the chosen preview, then cycle through the
 // remaining photographs regardless of their orientation.
 const COVER_FIRST_SLIDESHOW_SLUGS = new Set([
+  "thinking-through-your-cracks-and-veins-hamburg-2026",
+  "dream-cafe-alta-art-space-malmo-2026",
+  "desire-dissection-leo-pum-solo-contemporary-madrid-2026",
+  "keep-your-eyes-wide-open-david-batigne-sindelfingen-2026",
+  "model-worker-matteo-cantarella-copenhagen-2026",
   "rubenbladder-scott-galvan-macco-oaxaca-mexico",
   "transaction-joshua-abelow-katya-kirilloff",
   "powernap-manor-grunewald",

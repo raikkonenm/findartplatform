@@ -149,6 +149,20 @@ function numberedLocalExhibitionGallery(
 }
 
 const semanticTagAssignments: Record<string, SemanticTag[]> = {
+  "99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026": ["MATERIALITY","MEMORY","IDENTITY","ARCHAEOLOGY"],
+  "model-worker-matteo-cantarella-copenhagen-2026": ["GROUP SHOW","LABOR","DOMESTICITY","MATERIALITY"],
+  "sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026": ["INSTALLATION","RITUAL","DOMESTICITY","ORGANIC SYSTEMS"],
+  "sun-surrogates-hordaland-kunstsenter-bergen-2026": ["INSTALLATION","ECOLOGY","TRANSFORMATION","MATERIALITY"],
+  "murals-galerie-stadt-sindelfingen-2026": ["GROUP SHOW","INSTALLATION","MEMORY","IDENTITY"],
+  "keep-your-eyes-wide-open-david-batigne-sindelfingen-2026": ["MEMORY","MATERIALITY","TRANSFORMATION","DISPLACEMENT"],
+  "que-vous-dois-je-julien-fournival-le-grain-geneve-2026": ["OBJECTHOOD","RITUAL","TRANSFORMATION","IDENTITY"],
+  "by-default-kowanz-nagel-max-goelitz-munich-2026": ["GROUP SHOW","PHOTOGRAPHY","MEMORY","MATERIALITY"],
+  "desire-dissection-leo-pum-solo-contemporary-madrid-2026": ["SOUND","MACHINE","BODY","TRANSFORMATION"],
+  "tearing-field-betty-russ-passage-sydney-2026": ["INSTALLATION","ECOLOGY","ORGANIC SYSTEMS","MUTATION"],
+  "five-heads-marlon-de-azambuja-rerum-livorno-2026": ["INSTALLATION","TRANSFORMATION","FRAGMENT","MYTH"],
+  "the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026": ["INSTALLATION","MACHINE","BODY","DECAY"],
+  "dream-cafe-alta-art-space-malmo-2026": ["GROUP SHOW","DREAM LOGIC","MATERIAL MEMORY","DOMESTICITY"],
+  "lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026": ["SIMULATION","MATERIAL MEMORY","SPECULATIVE FICTION","MATERIALITY"],
   "thinking-through-your-cracks-and-veins-hamburg-2026": ["GROUP SHOW","INSTALLATION","MEMORY","ARCHIVE"],
   "a-point-of-entry-melk-oslo-2026": ["GROUP SHOW","MEMORY","DOMESTICITY","OBJECTHOOD"],
   "automatia-pitted-dates-helsinki-2026": ["GROUP SHOW","INSTALLATION","TECHNOLOGY","SIMULATION"],
@@ -370,6 +384,3170 @@ function tagsForExhibition(exhibition: Pick<ExhibitionSeed, "slug" | "title" | "
 }
 
 const exhibitionSeeds: ExhibitionSeed[] = [
+  // AI_INGEST_START: 99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026
+  {
+    "slug": "99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026",
+    "title": "99 Pinches of Hesitation",
+    "venue": "SPURS Gallery",
+    "gallery": "SPURS Gallery",
+    "city": "Beijing",
+    "country": "China",
+    "year": "2026",
+    "dates": "16 October 2026 — 29 November 2026",
+    "startDate": "2026-10-16",
+    "endDate": "2026-11-29",
+    "dateSource": "exhibition",
+    "artists": [
+      "Jiang Jie"
+    ],
+    "photographer": "Zou Shengwu",
+    "description": "Jiang Jie presents ninety-nine sculptures that connect personal experience with the histories carried by sculptural form. Clay remains visibly worked by hand, preserving gestures of pressure, hesitation and revision. References ranging from ancient Mediterranean and Egyptian sculpture to Chinese Buddhist imagery and Socialist Realism meet within these intimate objects. Letters, recollections and emotional records become material for an investigation of identity. Short poetic texts accompany the works, extending the encounter with each figure without settling its meaning.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/15.webp",
+    "previewImage": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/15.webp",
+    "heroImage": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/01.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/02.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/03.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/03.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/04.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/05.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/06.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/07.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/07.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/08.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/09.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/09.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, 99 Pinches of Hesitation, 2026, exhibition view, SPURS Gallery, Beijing. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/10.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/10.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, It Has Weight, and It Has a Scent-048, 2026, clay, hemp, acrylic paint, copper, iron, 19 x 17 x 11 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/11.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/11.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, I Enter Through Your Eyes; You Exit Through My Mouth-061, 2026, clay, hemp, acrylic paint, copper, iron, 16 x 15 x 4 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/12.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/12.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, Blurred Zones, Noisy and Disordered-066, 2026, clay, hemp, rhinestones, acrylic paint, copper, iron, 13 x 18 x 5 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/13.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/13.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, No Need to Shout, No Need to Ask, No One Answers-079, 2026, clay, hemp, pearls, acrylic paint, copper, iron, 18 x 10 x 11 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/14.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/14.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, Alcohol Foal-090, 2026, clay, hemp, rhinestones, acrylic paint, copper, iron, 21 x 12 x 7 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/15.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/15.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, A Dugout Canoe Weighs Anchor from My Brow-099, 2026, clay, hemp, rhinestones, acrylic paint, copper, iron, 21 x 24 x 6 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/16.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/16.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, A Carnation Taking Flight-002, 2026, clay, hemp, acrylic paint, copper, iron, 26 x 16 x 6 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/17.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/17.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, Where the Music Hangs Tense-008, 2026, clay, hemp, rhinestones, acrylic paint, copper, iron, wax, 23 x 7 x 11 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/18.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/18.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, What You Devour Will Devour You-014, 2026, clay, hemp, acrylic paint, copper, iron, 26 x 16 x 5 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/19.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/19.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, A Severed Red Fishtail-026, 2026, clay, hemp, acrylic paint, copper, iron, 15 x 10 x 7 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/20.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/20.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, When I Don’t Write, They Gallop Wildly-027, 2026, clay, hemp, rhinestones, acrylic paint, copper, iron, mica sheet, 27 x 16 x 10 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/21.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/21.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, I Specifically Remind Myself: Never Split a Sentence into Two Branches When Speaking-028, 2026, clay, hemp, acrylic paint, copper, iron, 20 x 13 x 9 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/22.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/22.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, The Secret Chamber-040, 2026, clay, hemp, acrylic paint, copper, iron, 15 x 20 x 7 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/23.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/23.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, Every Fine Hair Quivered-041, 2026, clay, hemp, acrylic paint, copper, iron, 13 x 21 x 5 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      },
+      {
+        "src": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/24.webp",
+        "originalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/24.jpg",
+        "orientation": "vertical",
+        "caption": "Jiang Jie, She Distances Herself from Dreams and Formidable Hopes-001, 2026, clay, hemp, acrylic paint, copper, iron, 18 x 21 x 8 cm. Image courtesy of the artist and SPURS Gallery. Photo: Zou Shengwu."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Jiang Jie presents ninety-nine sculptures that connect personal experience with the histories carried by sculptural form. Clay remains visibly worked by hand, preserving gestures of pressure, hesitation and revision. References ranging from ancient Mediterranean and Egyptian sculpture to Chinese Buddhist imagery and Socialist Realism meet within these intimate objects. Letters, recollections and emotional records become material for an investigation of identity. Short poetic texts accompany the works, extending the encounter with each figure without settling its meaning.",
+      "artists": [
+        {
+          "name": "Jiang Jie"
+        }
+      ],
+      "gallery": {
+        "name": "SPURS Gallery"
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Zou Shengwu"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "SPURS Gallery"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026/originals/15.jpg"
+    }
+  },
+  // AI_INGEST_END: 99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026
+  // AI_INGEST_START: model-worker-matteo-cantarella-copenhagen-2026
+  {
+    "slug": "model-worker-matteo-cantarella-copenhagen-2026",
+    "title": "Model Worker",
+    "venue": "Matteo Cantarella",
+    "gallery": "Matteo Cantarella",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "year": "2026",
+    "dates": "16 October 2026 — 19 December 2026",
+    "startDate": "2026-10-16",
+    "endDate": "2026-12-19",
+    "dateSource": "exhibition",
+    "artists": [
+      "Cecilie Norgaard",
+      "Madeleine Andersson",
+      "Maryam Jafri",
+      "Sofie Winther",
+      "Stacey de Voe"
+    ],
+    "description": "Five artists examine work as a condition that extends through offices, homes, studios and global supply chains. Painting, sculpture and installation connect the routines of employment with care, motherhood, artistic production and industrial history. Briefcases, textiles, children’s learning materials and everyday tools reveal how labour becomes attached to bodies and objects. The exhibition follows both paid and unpaid activity, asking whose effort is recognised and how the demands of productivity enter private life. Humour and material detail make these systems tangible.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/02.webp",
+    "previewImage": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/02.webp",
+    "heroImage": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/01.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/02.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/03.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/03.jpg",
+        "orientation": "vertical",
+        "caption": "Madeleine Andersson, “Ding-Dong-Daddy (stuffed with paper)”, silicone hands, paper, briefcases, 2026. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/04.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/04.jpg",
+        "orientation": "vertical",
+        "caption": "Madeleine Andersson, “Ding-Dong-Daddy (stuffed with paper)”, silicone hands, paper, briefcases, 2026. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/05.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/06.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Cecilie Norgaard, “Public Art”, tempera and oil on canvas, 90.0 ×120.0 cm, 2025. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/07.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/07.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/08.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "Stacey de Voe, “metal treadle pedal”, silkscreen print on seven tumbled metal plates, 95.0 x 160.0 x 7.0 cm, 2026. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/09.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/09.jpg",
+        "orientation": "horizontal",
+        "caption": "Stacey de Voe, “metal treadle pedal”, silkscreen print on seven tumbled metal plates, 95.0 x 160.0 x 7.0 cm, 2026. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/10.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/10.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/11.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/11.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/12.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/12.jpg",
+        "orientation": "vertical",
+        "caption": "Sofie Winther, “Plug and Play”, found foam mats, stainless steel, 120.0 × 18.0 × 18.0 cm, 2026. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/13.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/13.jpg",
+        "orientation": "vertical",
+        "caption": "Sofie Winther, “Plug and Play”, found foam mats, stainless steel, 120.0 × 18.0 × 18.0 cm, 2026. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/14.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/14.jpg",
+        "orientation": "horizontal",
+        "caption": "Model Worker, 2026, exhibition view, Matteo Cantarella, Copenhagen. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/15.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/15.jpg",
+        "orientation": "vertical",
+        "caption": "Maryam Jafri, “I’m Not Working (No Lithium, No Work)”, pill organizer, keyboard keycaps, 2023. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/16.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/16.jpg",
+        "orientation": "horizontal",
+        "caption": "Maryam Jafri, “I’m Not Working (No Lithium, No Work)”, pill organizer, keyboard keycaps, 2023. Courtesy Matteo Cantarella."
+      },
+      {
+        "src": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/17.webp",
+        "originalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/17.jpg",
+        "orientation": "horizontal",
+        "caption": "Maryam Jafri, “Clipboard (No Lithium, No Work)”, pharma-branded pen, clipboard, pdf printout, 2023. Courtesy Matteo Cantarella."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Five artists examine work as a condition that extends through offices, homes, studios and global supply chains. Painting, sculpture and installation connect the routines of employment with care, motherhood, artistic production and industrial history. Briefcases, textiles, children’s learning materials and everyday tools reveal how labour becomes attached to bodies and objects. The exhibition follows both paid and unpaid activity, asking whose effort is recognised and how the demands of productivity enter private life. Humour and material detail make these systems tangible.",
+      "artists": [
+        {
+          "name": "Cecilie Norgaard"
+        },
+        {
+          "name": "Madeleine Andersson"
+        },
+        {
+          "name": "Maryam Jafri"
+        },
+        {
+          "name": "Sofie Winther"
+        },
+        {
+          "name": "Stacey de Voe"
+        }
+      ],
+      "gallery": {
+        "name": "Matteo Cantarella"
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Matteo Cantarella"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Matteo Cantarella"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/model-worker-matteo-cantarella-copenhagen-2026/originals/02.jpg"
+    }
+  },
+  // AI_INGEST_END: model-worker-matteo-cantarella-copenhagen-2026
+  // AI_INGEST_START: sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026
+  {
+    "slug": "sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026",
+    "title": "Sistema Mestre",
+    "venue": "Kunstraum Engländerbau",
+    "gallery": "Kunstraum Engländerbau",
+    "city": "Vaduz",
+    "country": "Liechtenstein",
+    "year": "2026",
+    "dates": "27 October 2026 — 13 December 2026",
+    "startDate": "2026-10-27",
+    "endDate": "2026-12-13",
+    "dateSource": "exhibition",
+    "artists": [
+      "Paulo Wirz"
+    ],
+    "curator": "Manfred Näscher",
+    "photographer": "Nils Vollmar",
+    "exhibitionText": "Fabian Flückiger",
+    "description": "Paulo Wirz brings bed-like structures, a luminous enclosed sculpture and eye-shaped glass objects into a shared environment. The bed becomes a meeting place for sleep, intimacy, birth and death, while suggestions of composting connect bodily cycles with renewal. Objects that resemble handles and watching eyes complicate the relationship between access and observation. The exhibition considers the pressures exerted by larger social and technological systems on everyday needs. Its ritual atmosphere invites attention to continuity, interdependence and the possibility of acting within those systems.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/39.webp",
+    "previewImage": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/39.webp",
+    "heroImage": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/26.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/27.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/28.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/29.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/30.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/31.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/32.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/33.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/34.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/35.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/36.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/37.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/38.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/39.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/40.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/41.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/42.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/43.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      },
+      {
+        "src": "/exhibitions/sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026/44.webp",
+        "orientation": "horizontal",
+        "caption": "Sistema Mestre, Kunstraum Engländerbau, Vaduz, 2026. Exhibition documentation. Photo: Nils Vollmar."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Paulo Wirz brings bed-like structures, a luminous enclosed sculpture and eye-shaped glass objects into a shared environment. The bed becomes a meeting place for sleep, intimacy, birth and death, while suggestions of composting connect bodily cycles with renewal. Objects that resemble handles and watching eyes complicate the relationship between access and observation. The exhibition considers the pressures exerted by larger social and technological systems on everyday needs. Its ritual atmosphere invites attention to continuity, interdependence and the possibility of acting within those systems.",
+      "artists": [
+        {
+          "name": "Paulo Wirz"
+        }
+      ],
+      "gallery": {
+        "name": "Kunstraum Engländerbau"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Manfred Näscher"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Fabian Flückiger"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Nils Vollmar"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Kunstraum Engländerbau"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026
+  // AI_INGEST_START: sun-surrogates-hordaland-kunstsenter-bergen-2026
+  {
+    "slug": "sun-surrogates-hordaland-kunstsenter-bergen-2026",
+    "title": "Sun Surrogates",
+    "venue": "Hordaland Kunstsenter",
+    "gallery": "Hordaland Kunstsenter",
+    "city": "Bergen",
+    "country": "Norway",
+    "year": "2026",
+    "dates": "20 November 2026 — 6 December 2026",
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-06",
+    "dateSource": "exhibition",
+    "artists": [
+      "Agata Lankamer",
+      "Adam Martyniak"
+    ],
+    "curator": "Scott Elliott",
+    "exhibitionText": "Scott Elliott",
+    "description": "Discarded tyres and sugar sculptures form an exchange of heat, energy and gradual collapse. Adam Martyniak incorporates heating elements into recovered rubber, while Agata Lankamer turns the familiar digital sun emoji into an unstable material object. As warmth moves between the works, the sugar softens and changes shape. Their shared installation links contemporary consumption with the colonial histories and environmental costs of extraction. The exhibition makes transformation a visible process, bringing the long afterlife of industrial materials into contact with the rapid circulation of digital imagery.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/01.webp",
+    "previewImage": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/01.webp",
+    "heroImage": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/01.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/02.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/02.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/03.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/03.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/04.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/05.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/06.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/07.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/07.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/08.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/08.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/09.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/09.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/10.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/10.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/11.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/11.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/12.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/12.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/13.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/13.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/14.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/14.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/15.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/15.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/16.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/16.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/17.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/17.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/18.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/18.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/19.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/19.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/20.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/20.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/21.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/21.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/22.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/22.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/23.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/23.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/24.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/24.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/25.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/25.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/26.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/26.jpg",
+        "orientation": "horizontal",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      },
+      {
+        "src": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/27.webp",
+        "originalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/27.jpg",
+        "orientation": "vertical",
+        "caption": "Sun Surrogates, Hordaland Kunstsenter, Bergen, 2026. Exhibition documentation. Courtesy Hordaland Kunstsenter."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Discarded tyres and sugar sculptures form an exchange of heat, energy and gradual collapse. Adam Martyniak incorporates heating elements into recovered rubber, while Agata Lankamer turns the familiar digital sun emoji into an unstable material object. As warmth moves between the works, the sugar softens and changes shape. Their shared installation links contemporary consumption with the colonial histories and environmental costs of extraction. The exhibition makes transformation a visible process, bringing the long afterlife of industrial materials into contact with the rapid circulation of digital imagery.",
+      "artists": [
+        {
+          "name": "Agata Lankamer",
+          "instagram": {
+            "handle": "@agalanka",
+            "verified": true
+          }
+        },
+        {
+          "name": "Adam Martyniak",
+          "instagram": {
+            "handle": "@adammartyniak",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Hordaland Kunstsenter",
+        "instagram": {
+          "handle": "@kunstsenter",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Scott Elliott",
+              "instagram": {
+                "handle": "@skteliot",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Scott Elliott",
+              "instagram": {
+                "handle": "@skteliot",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Hordaland Kunstsenter",
+              "instagram": {
+                "handle": "@kunstsenter",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Hordaland Kunstsenter"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/sun-surrogates-hordaland-kunstsenter-bergen-2026/originals/01.jpg"
+    }
+  },
+  // AI_INGEST_END: sun-surrogates-hordaland-kunstsenter-bergen-2026
+  // AI_INGEST_START: murals-galerie-stadt-sindelfingen-2026
+  {
+    "slug": "murals-galerie-stadt-sindelfingen-2026",
+    "title": "Murals",
+    "venue": "Galerie Stadt Sindelfingen",
+    "gallery": "Galerie Stadt Sindelfingen",
+    "city": "Sindelfingen",
+    "country": "Germany",
+    "year": "2026",
+    "dates": "15 November 2026 — 25 April 2027",
+    "startDate": "2026-11-15",
+    "endDate": "2027-04-25",
+    "dateSource": "exhibition",
+    "artists": [
+      "Philipp Haager",
+      "Karim Boumjimar",
+      "Mehmet & Kazim",
+      "Sophie von Hellermann",
+      "Fabian Treiber",
+      "Paulina Semkowicz",
+      "Anna Nero",
+      "Sophie Schmidt"
+    ],
+    "curator": "Hannah Eckstein-Glenz, Roberta Čebatavičiūtė",
+    "photographer": "Kai Knoerzer",
+    "exhibitionText": "Hannah Eckstein-Glenz",
+    "description": "Before a major renovation closes its buildings, Galerie Stadt Sindelfingen invites eight artistic practices to work directly with the architecture. Site-specific wall paintings turn the historic main building and its octagonal extension into surfaces for new encounters with colour, narrative and space. The works draw on mythology, industrial memory, skies, digital imagery and the body. Visitors move through scenes that extend beyond the frame of a conventional painting. The exhibition marks a temporary farewell to the gallery’s rooms while allowing their particular forms to shape the work.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/01.webp",
+    "previewImage": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/01.webp",
+    "heroImage": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Paulina Semkowicz, „48.7083109, 9.0043188“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Philipp Haager, „Dome Painting (Kythera Themes)“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Murals“, Philipp Haager, „Dome Painting (Kythera Themes)“ (Detail), 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Sophie von Hellermann, „Mercédès“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Murals“, Sophie von Hellermann, „Mercédès“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Sophie Schmidt, „Schwangere Chicoréefrau mit Sieb für die Begebenheiten des Alltags“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Sophie Schmidt, „Schwangere Chicoréefrau mit Sieb für die Begebenheiten des Alltags“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Murals“, Sophie Schmidt, „Schwangere Chicoréefrau mit Sieb für die Begebenheiten des Alltags“ (Detail), 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Karim Boumjimar, „Watermark“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Karim Boumjimar, „Watermark“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Murals“, Karim Boumjimar, „Watermark“ (Detail), 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Anna Nero, „Slippery Slope“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Anna Nero, „A Little Poke“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Murals“, Anna Nero, „A Little Poke“ (Detail), 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen / VG Bild-Kunst, Bonn 2026, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Fabian Treiber, „You take the whole damn place with me“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Fabian Treiber, „You take the whole damn place with me“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Paulina Semkowicz, „48.7083109, 9.0043188“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Mehmet & Kazim, „HAPPY END“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Murals“, Mehmet & Kazim, „HAPPY END“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/murals-galerie-stadt-sindelfingen-2026/20.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Murals“, Mehmet & Kazim, „HAPPY END“ (Detail), 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Before a major renovation closes its buildings, Galerie Stadt Sindelfingen invites eight artistic practices to work directly with the architecture. Site-specific wall paintings turn the historic main building and its octagonal extension into surfaces for new encounters with colour, narrative and space. The works draw on mythology, industrial memory, skies, digital imagery and the body. Visitors move through scenes that extend beyond the frame of a conventional painting. The exhibition marks a temporary farewell to the gallery’s rooms while allowing their particular forms to shape the work.",
+      "artists": [
+        {
+          "name": "Philipp Haager",
+          "instagram": {
+            "handle": "@philipphaager",
+            "verified": true
+          }
+        },
+        {
+          "name": "Karim Boumjimar",
+          "instagram": {
+            "handle": "@beigetype",
+            "verified": true
+          }
+        },
+        {
+          "name": "Mehmet & Kazim",
+          "instagram": {
+            "handle": "@mehmet_and_kazim",
+            "verified": true
+          }
+        },
+        {
+          "name": "Sophie von Hellermann",
+          "instagram": {
+            "handle": "@sophievonhellermann",
+            "verified": true
+          }
+        },
+        {
+          "name": "Fabian Treiber",
+          "instagram": {
+            "handle": "@fabian_treiber",
+            "verified": true
+          }
+        },
+        {
+          "name": "Paulina Semkowicz",
+          "instagram": {
+            "handle": "@paulina_menina",
+            "verified": true
+          }
+        },
+        {
+          "name": "Anna Nero",
+          "instagram": {
+            "handle": "@anna.nero",
+            "verified": true
+          }
+        },
+        {
+          "name": "Sophie Schmidt"
+        }
+      ],
+      "gallery": {
+        "name": "Galerie Stadt Sindelfingen",
+        "instagram": {
+          "handle": "@galeriestadtsindelfingen",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Hannah Eckstein-Glenz",
+              "instagram": {
+                "handle": "@hannieckstein",
+                "verified": true
+              }
+            },
+            {
+              "name": "Roberta Čebatavičiūtė",
+              "instagram": {
+                "handle": "@menoistorija",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Hannah Eckstein-Glenz",
+              "instagram": {
+                "handle": "@hannieckstein",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Kai Knoerzer",
+              "instagram": {
+                "handle": "@kaiknoerzer",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Galerie Stadt Sindelfingen"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: murals-galerie-stadt-sindelfingen-2026
+  // AI_INGEST_START: keep-your-eyes-wide-open-david-batigne-sindelfingen-2026
+  {
+    "slug": "keep-your-eyes-wide-open-david-batigne-sindelfingen-2026",
+    "title": "Keep Your Eyes Wide Open",
+    "venue": "Galerie Stadt Sindelfingen",
+    "gallery": "Galerie Stadt Sindelfingen",
+    "city": "Sindelfingen",
+    "country": "Germany",
+    "year": "2026",
+    "dates": "15 November 2026 — 14 February 2027",
+    "startDate": "2026-11-15",
+    "endDate": "2027-02-14",
+    "dateSource": "exhibition",
+    "artists": [
+      "David Batigne"
+    ],
+    "curator": "Roberta Čebatavičiūtė",
+    "photographer": "Kai Knoerzer",
+    "exhibitionText": "Roberta Čebatavičiūtė",
+    "description": "David Batigne approaches remembering as an active search for things that have slipped from view. Personal photographs, landscapes and experiences connected with the Azorean island of Pico enter sculptures made for the exhibition. Plaster and resin meet bronze and steel, allowing vulnerability and durability to occupy the same object. Memories acquire physical form without becoming fixed records of the past. Across the installation, distance and belonging are negotiated through materials that preserve traces while also permitting distortion and change.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/08.webp",
+    "previewImage": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/08.webp",
+    "heroImage": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/02.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, „Untitled“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, „Untitled“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/06.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, „Untitled“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, „Untitled“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "nstallation view: „Keep Your Eyes Wide Open“, David Batigne, „Minha joia“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, „Untitled“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      },
+      {
+        "src": "/exhibitions/keep-your-eyes-wide-open-david-batigne-sindelfingen-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Installation view: „Keep Your Eyes Wide Open“, David Batigne, „Regata“, 2026, Photo: Kai Knoerzer, © the artist & Galerie Stadt Sindelfingen, Courtesy: the artist"
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "David Batigne approaches remembering as an active search for things that have slipped from view. Personal photographs, landscapes and experiences connected with the Azorean island of Pico enter sculptures made for the exhibition. Plaster and resin meet bronze and steel, allowing vulnerability and durability to occupy the same object. Memories acquire physical form without becoming fixed records of the past. Across the installation, distance and belonging are negotiated through materials that preserve traces while also permitting distortion and change.",
+      "artists": [
+        {
+          "name": "David Batigne",
+          "instagram": {
+            "handle": "@david_batigne",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Galerie Stadt Sindelfingen",
+        "instagram": {
+          "handle": "@galeriestadtsindelfingen",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Roberta Čebatavičiūtė",
+              "instagram": {
+                "handle": "@menoistorija",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Roberta Čebatavičiūtė",
+              "instagram": {
+                "handle": "@menoistorija",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Kai Knoerzer",
+              "instagram": {
+                "handle": "@kaiknoerzer",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Galerie Stadt Sindelfingen"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: keep-your-eyes-wide-open-david-batigne-sindelfingen-2026
+  // AI_INGEST_START: que-vous-dois-je-julien-fournival-le-grain-geneve-2026
+  {
+    "slug": "que-vous-dois-je-julien-fournival-le-grain-geneve-2026",
+    "title": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux)",
+    "venue": "Le Grain",
+    "gallery": "Le Grain",
+    "city": "Genève",
+    "country": "Switzerland",
+    "year": "2026",
+    "dates": "13 November 2026 — 4 December 2026",
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-04",
+    "dateSource": "exhibition",
+    "artists": [
+      "Julien Fournival"
+    ],
+    "curator": "Baptiste Bonnard",
+    "photographer": "Guillaume Python",
+    "description": "Julien Fournival examines the powers people attribute to objects, encounters and chance events. Through circulation, repetition and changes of context, ordinary things become charged with expectations of luck, obligation or consequence. The exhibition moves between superstition and determinism, considering connections whose effects cannot be reliably measured. Objects operate within a speculative economy of belief as much as within a material one. Their relationships invite viewers to question how value emerges and how personal choices become entangled with forces that appear accidental or beyond control.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/07.webp",
+    "previewImage": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/07.webp",
+    "heroImage": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      },
+      {
+        "src": "/exhibitions/que-vous-dois-je-julien-fournival-le-grain-geneve-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Que vous dois-je ? (Affinités relationnelles et déterminismes hasardeux), Le Grain, Genève, 2026. Exhibition documentation. Photo: Guillaume Python."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Julien Fournival examines the powers people attribute to objects, encounters and chance events. Through circulation, repetition and changes of context, ordinary things become charged with expectations of luck, obligation or consequence. The exhibition moves between superstition and determinism, considering connections whose effects cannot be reliably measured. Objects operate within a speculative economy of belief as much as within a material one. Their relationships invite viewers to question how value emerges and how personal choices become entangled with forces that appear accidental or beyond control.",
+      "artists": [
+        {
+          "name": "Julien Fournival",
+          "instagram": {
+            "handle": "@julienfournival",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Le Grain",
+        "instagram": {
+          "handle": "@legrain_espacesdecreation",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Baptiste Bonnard",
+              "instagram": {
+                "handle": "@bbbbonnard",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Guillaume Python"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Le Grain"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: que-vous-dois-je-julien-fournival-le-grain-geneve-2026
+  // AI_INGEST_START: by-default-kowanz-nagel-max-goelitz-munich-2026
+  {
+    "slug": "by-default-kowanz-nagel-max-goelitz-munich-2026",
+    "title": "by default",
+    "venue": "max goelitz",
+    "gallery": "max goelitz",
+    "city": "Munich",
+    "country": "Germany",
+    "year": "2026",
+    "dates": "17 November 2026 — 30 January 2027",
+    "startDate": "2026-11-17",
+    "endDate": "2027-01-30",
+    "dateSource": "exhibition",
+    "artists": [
+      "Brigitte Kowanz",
+      "Kristina Nagel"
+    ],
+    "photographer": "Dirk Tacke",
+    "exhibitionText": "Maxine Weiss",
+    "description": "Works by Brigitte Kowanz and Kristina Nagel explore how presence persists through light, surfaces and material traces. Nagel’s closely framed photographs of leather unsettle scale and retain impressions of contact after the body has withdrawn. Kowanz’s neon, mirrors and coded language make information spatial, shifting with the conditions of viewing. Together the works move between what can be seen and what remains difficult to read. Photography and luminous structures become ways to examine memory, perception and the continuing transformation of an image.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/01.webp",
+    "previewImage": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/01.webp",
+    "heroImage": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/01.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/02.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/02.jpg",
+        "orientation": "vertical",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/03.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/03.jpg",
+        "orientation": "vertical",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/04.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/04.jpg",
+        "orientation": "vertical",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/05.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/06.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/07.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/07.jpg",
+        "orientation": "vertical",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/08.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/09.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/09.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/10.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/10.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/11.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/11.jpg",
+        "orientation": "vertical",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/12.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/12.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      },
+      {
+        "src": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/13.webp",
+        "originalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/13.jpg",
+        "orientation": "horizontal",
+        "caption": "Installation view by default, max goelitz, 2026 | Photo: Dirk Tacke"
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Works by Brigitte Kowanz and Kristina Nagel explore how presence persists through light, surfaces and material traces. Nagel’s closely framed photographs of leather unsettle scale and retain impressions of contact after the body has withdrawn. Kowanz’s neon, mirrors and coded language make information spatial, shifting with the conditions of viewing. Together the works move between what can be seen and what remains difficult to read. Photography and luminous structures become ways to examine memory, perception and the continuing transformation of an image.",
+      "artists": [
+        {
+          "name": "Brigitte Kowanz",
+          "instagram": {
+            "handle": "@brigittekowanz",
+            "verified": true
+          }
+        },
+        {
+          "name": "Kristina Nagel",
+          "instagram": {
+            "handle": "@kristinaxnagel",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "max goelitz",
+        "instagram": {
+          "handle": "@maxgoelitzgallery",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Maxine Weiss",
+              "instagram": {
+                "handle": "@maxine_weiss_",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Dirk Tacke"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "max goelitz"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/by-default-kowanz-nagel-max-goelitz-munich-2026/originals/01.jpg"
+    }
+  },
+  // AI_INGEST_END: by-default-kowanz-nagel-max-goelitz-munich-2026
+  // AI_INGEST_START: desire-dissection-leo-pum-solo-contemporary-madrid-2026
+  {
+    "slug": "desire-dissection-leo-pum-solo-contemporary-madrid-2026",
+    "title": "Desire Dissection",
+    "venue": "SOLO CONTEMPORARY",
+    "gallery": "SOLO CONTEMPORARY",
+    "city": "Madrid",
+    "country": "Spain",
+    "year": "2026",
+    "dates": "22 October 2026 — 31 October 2026",
+    "startDate": "2026-10-22",
+    "endDate": "2026-10-31",
+    "dateSource": "exhibition",
+    "artists": [
+      "Leo Pum"
+    ],
+    "curator": "Ana Duijm Chávarri",
+    "photographer": "Sofia Rozen",
+    "exhibitionText": "Ana Duijm Chávarri",
+    "description": "Leo Pum transforms the dismantling of a motorcycle into a live encounter between desire, machinery and sound. An improvised system made from recovered vehicle components and car audio equipment amplifies the work of tools on metal. The object’s associations with speed and power give way to direct physical contact and irreversible change. Developed after a residency at SOLO Castanedo, the project connects sculptural action with the collective intensity of rave culture. What remains is both a disassembled vehicle and the audible record of its transformation.\n\nLive sound: Nina Emocional\nSound curation: Le Cluf\nSound technician: Alex Vidal, IRL Estudios\nLighting programming: Marco Ferreira\nTechnical assistant: Dylan Melendez\nMaterial provision: Laboratorio de Luz (LABOLUZ), Universitat Politècnica de València\nStyling: ACOR\nAccessories: DURO DURISIMO\nVideo: AMARGO",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/01.webp",
+    "previewImage": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/01.webp",
+    "heroImage": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/01.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/02.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/03.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/03.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/04.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/05.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/06.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/07.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/07.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/08.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/09.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/09.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/10.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/10.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/11.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/11.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/12.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/12.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/13.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/13.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/14.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/14.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/15.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/15.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/16.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/16.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/17.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/17.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/18.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/18.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/19.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/19.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/20.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/20.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/21.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/21.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/22.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/22.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/23.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/23.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/24.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/24.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/25.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/25.jpg",
+        "orientation": "horizontal",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      },
+      {
+        "src": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/26.webp",
+        "originalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/26.jpg",
+        "orientation": "vertical",
+        "caption": "Desire Dissection, SOLO CONTEMPORARY, Madrid, 2026. Exhibition documentation. Photo: Sofia Rozen."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Leo Pum transforms the dismantling of a motorcycle into a live encounter between desire, machinery and sound. An improvised system made from recovered vehicle components and car audio equipment amplifies the work of tools on metal. The object’s associations with speed and power give way to direct physical contact and irreversible change. Developed after a residency at SOLO Castanedo, the project connects sculptural action with the collective intensity of rave culture. What remains is both a disassembled vehicle and the audible record of its transformation.",
+      "artists": [
+        {
+          "name": "Leo Pum"
+        }
+      ],
+      "gallery": {
+        "name": "SOLO CONTEMPORARY"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Ana Duijm Chávarri"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Ana Duijm Chávarri"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Sofia Rozen"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "SOLO CONTEMPORARY"
+            }
+          ]
+        },
+        {
+          "role": "Live sound",
+          "people": [
+            {
+              "name": "Nina Emocional"
+            }
+          ]
+        },
+        {
+          "role": "Sound curation",
+          "people": [
+            {
+              "name": "Le Cluf"
+            }
+          ]
+        },
+        {
+          "role": "Sound technician",
+          "people": [
+            {
+              "name": "Alex Vidal, IRL Estudios"
+            }
+          ]
+        },
+        {
+          "role": "Lighting programming",
+          "people": [
+            {
+              "name": "Marco Ferreira"
+            }
+          ]
+        },
+        {
+          "role": "Technical assistant",
+          "people": [
+            {
+              "name": "Dylan Melendez"
+            }
+          ]
+        },
+        {
+          "role": "Material provision",
+          "people": [
+            {
+              "name": "Laboratorio de Luz (LABOLUZ), Universitat Politècnica de València"
+            }
+          ]
+        },
+        {
+          "role": "Styling",
+          "people": [
+            {
+              "name": "ACOR"
+            }
+          ]
+        },
+        {
+          "role": "Accessories",
+          "people": [
+            {
+              "name": "DURO DURISIMO"
+            }
+          ]
+        },
+        {
+          "role": "Video",
+          "people": [
+            {
+              "name": "AMARGO"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/desire-dissection-leo-pum-solo-contemporary-madrid-2026/originals/01.jpg"
+    }
+  },
+  // AI_INGEST_END: desire-dissection-leo-pum-solo-contemporary-madrid-2026
+  // AI_INGEST_START: tearing-field-betty-russ-passage-sydney-2026
+  {
+    "slug": "tearing-field-betty-russ-passage-sydney-2026",
+    "title": "Tearing Field",
+    "venue": "Passage Gallery",
+    "gallery": "Passage Gallery",
+    "city": "Sydney",
+    "country": "Australia",
+    "year": "2026",
+    "dates": "31 July 2026 — 21 September 2026",
+    "startDate": "2026-07-31",
+    "endDate": "2026-09-21",
+    "dateSource": "exhibition",
+    "artists": [
+      "Betty Russ"
+    ],
+    "photographer": "Document Photography",
+    "exhibitionText": "Passage Gallery",
+    "description": "Betty Russ builds an enclosed ecology in which organic life and constructed support systems continuously affect one another. Water, air, plants and fungi circulate among plastic surfaces and translucent tubes. The installation takes botanical mutation as a starting point for considering adaptation beyond familiar categories of nature and technology. Its atmosphere changes through ongoing exchanges rather than remaining a stable arrangement of objects. Looking into the space becomes an encounter with a living process that persists independently of the viewer’s presence.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/01.webp",
+    "previewImage": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/01.webp",
+    "heroImage": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/01.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/02.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/03.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/03.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/04.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/05.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/06.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/07.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/07.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/08.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/09.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/09.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/10.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/10.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/11.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/11.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/12.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/12.jpg",
+        "orientation": "vertical",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/13.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/13.jpg",
+        "orientation": "vertical",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/14.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/14.jpg",
+        "orientation": "vertical",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/15.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/15.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/16.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/16.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/17.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/17.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/18.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/18.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      },
+      {
+        "src": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/19.webp",
+        "originalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/19.jpg",
+        "orientation": "horizontal",
+        "caption": "Tearing Field, Passage Gallery, Sydney, 2026. Exhibition documentation. Photo: Document Photography."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Betty Russ builds an enclosed ecology in which organic life and constructed support systems continuously affect one another. Water, air, plants and fungi circulate among plastic surfaces and translucent tubes. The installation takes botanical mutation as a starting point for considering adaptation beyond familiar categories of nature and technology. Its atmosphere changes through ongoing exchanges rather than remaining a stable arrangement of objects. Looking into the space becomes an encounter with a living process that persists independently of the viewer’s presence.",
+      "artists": [
+        {
+          "name": "Betty Russ"
+        }
+      ],
+      "gallery": {
+        "name": "Passage Gallery"
+      },
+      "credits": [
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Passage Gallery"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Document Photography"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Passage Gallery"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/tearing-field-betty-russ-passage-sydney-2026/originals/01.jpg"
+    }
+  },
+  // AI_INGEST_END: tearing-field-betty-russ-passage-sydney-2026
+  // AI_INGEST_START: five-heads-marlon-de-azambuja-rerum-livorno-2026
+  {
+    "slug": "five-heads-marlon-de-azambuja-rerum-livorno-2026",
+    "title": "Five Heads",
+    "venue": "rerum",
+    "gallery": "rerum",
+    "city": "Livorno",
+    "country": "Italy",
+    "year": "2026",
+    "dates": "14 November 2026 — 16 January 2027",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-16",
+    "dateSource": "exhibition",
+    "artists": [
+      "Marlon de Azambuja"
+    ],
+    "curator": "Sandra Recio",
+    "photographer": "Pamela Bralia",
+    "exhibitionText": "rerum",
+    "description": "Marlon de Azambuja reworks the spaces of rerum through sculptural objects made from fallen chandeliers. Their altered position and damaged forms turn gravity into an agent of transformation. The exhibition recalls Livorno’s famous 1984 discovery of purported Modigliani heads, later exposed as a hoax, without reconstructing that episode. Instead, the installation explores how objects generate stories and unsettle confidence in what appears familiar. Architecture, debris and imagined histories combine into an environment that visitors experience through movement and shifting points of view.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/01.webp",
+    "previewImage": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/01.webp",
+    "heroImage": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/01.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/02.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/03.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/03.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/04.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/05.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/06.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/07.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/07.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/08.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/09.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/09.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/10.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/10.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/11.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/11.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/12.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/12.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/13.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/13.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/14.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/14.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/15.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/15.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/16.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/16.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/17.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/17.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/18.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/18.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/19.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/19.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/20.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/20.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/21.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/21.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/22.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/22.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/23.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/23.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/24.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/24.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/25.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/25.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/26.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/26.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/27.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/27.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/28.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/28.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/29.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/29.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/30.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/30.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/31.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/31.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/32.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/32.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/33.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/33.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/34.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/34.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/35.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/35.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/36.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/36.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/37.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/37.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/38.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/38.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/39.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/39.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/40.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/40.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/41.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/41.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/42.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/42.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/43.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/43.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/44.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/44.jpg",
+        "orientation": "vertical",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      },
+      {
+        "src": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/45.webp",
+        "originalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/45.jpg",
+        "orientation": "horizontal",
+        "caption": "Five Heads, rerum, Livorno, 2026. Exhibition documentation. Photo: Pamela Bralia."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Marlon de Azambuja reworks the spaces of rerum through sculptural objects made from fallen chandeliers. Their altered position and damaged forms turn gravity into an agent of transformation. The exhibition recalls Livorno’s famous 1984 discovery of purported Modigliani heads, later exposed as a hoax, without reconstructing that episode. Instead, the installation explores how objects generate stories and unsettle confidence in what appears familiar. Architecture, debris and imagined histories combine into an environment that visitors experience through movement and shifting points of view.",
+      "artists": [
+        {
+          "name": "Marlon de Azambuja"
+        }
+      ],
+      "gallery": {
+        "name": "rerum"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Sandra Recio"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "rerum"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Pamela Bralia"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "rerum"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/five-heads-marlon-de-azambuja-rerum-livorno-2026/originals/01.jpg"
+    }
+  },
+  // AI_INGEST_END: five-heads-marlon-de-azambuja-rerum-livorno-2026
+  // AI_INGEST_START: the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026
+  {
+    "slug": "the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026",
+    "title": "The Heart of My Machine is Golden Lead",
+    "venue": "Secession",
+    "gallery": "Secession",
+    "city": "Vienna",
+    "country": "Austria",
+    "year": "2026",
+    "dates": "26 June 2026 — 30 August 2026",
+    "startDate": "2026-06-26",
+    "endDate": "2026-08-30",
+    "dateSource": "exhibition",
+    "artists": [
+      "Mire Lee"
+    ],
+    "curator": "Haris Giannouras",
+    "photographer": "Iris Ranzinger",
+    "exhibitionText": "Haris Giannouras",
+    "description": "Mire Lee turns the exhibition room into a strained mechanical environment of circulation, residue and decay. A modified cement mixer drives a viscous mixture through tubing, bringing industrial processes into an uneasy relationship with bodily functions. Surfaces gather deposits as the apparatus continues to operate. Reused exhibition banners and metallic materials connect ornament with heat, toxicity and the persistence of matter. Rather than promising technological efficiency, the installation exposes labouring mechanisms and unstable materials that act on the visitor through sound, atmosphere and physical proximity.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/06.webp",
+    "previewImage": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/06.webp",
+    "heroImage": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/01.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/02.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/03.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/03.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/04.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/05.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/06.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/06.jpg",
+        "orientation": "vertical",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/07.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/07.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/08.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/08.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      },
+      {
+        "src": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/09.webp",
+        "originalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/09.jpg",
+        "orientation": "horizontal",
+        "caption": "The Heart of My Machine is Golden Lead, Secession, Vienna, 2026. Exhibition documentation. Photo: Iris Ranzinger."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Mire Lee turns the exhibition room into a strained mechanical environment of circulation, residue and decay. A modified cement mixer drives a viscous mixture through tubing, bringing industrial processes into an uneasy relationship with bodily functions. Surfaces gather deposits as the apparatus continues to operate. Reused exhibition banners and metallic materials connect ornament with heat, toxicity and the persistence of matter. Rather than promising technological efficiency, the installation exposes labouring mechanisms and unstable materials that act on the visitor through sound, atmosphere and physical proximity.",
+      "artists": [
+        {
+          "name": "Mire Lee"
+        }
+      ],
+      "gallery": {
+        "name": "Secession"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Haris Giannouras"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Haris Giannouras"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Iris Ranzinger"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Secession"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026/originals/06.jpg"
+    }
+  },
+  // AI_INGEST_END: the-heart-of-my-machine-is-golden-lead-mire-lee-secession-2026
+  // AI_INGEST_START: dream-cafe-alta-art-space-malmo-2026
+  {
+    "slug": "dream-cafe-alta-art-space-malmo-2026",
+    "title": "dream café",
+    "venue": "Alta Art Space",
+    "gallery": "Alta Art Space",
+    "city": "Malmö",
+    "country": "Sweden",
+    "year": "2026",
+    "dates": "13 November 2026 — 15 November 2026",
+    "startDate": "2026-11-13",
+    "endDate": "2026-11-15",
+    "dateSource": "exhibition",
+    "artists": [
+      "Julia Sjölin",
+      "Judith Hopf",
+      "Siri Derkert",
+      "Selma Sjöstedt"
+    ],
+    "description": "Paintings, moving images and a concrete relief share the improvised setting of dream café at Alta Art Space. Works by Julia Sjölin, Judith Hopf, Siri Derkert and Selma Sjöstedt bring different generations and forms of artistic attention into a temporary gathering. Derkert’s Bird, previously shown at the 1962 Venice Biennale, appears alongside contemporary work in a space with successive industrial, culinary and workshop uses. The exhibition adopts the loose rhythm of a chance meeting, letting images, objects and the character of the room form provisional connections.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/04.webp",
+    "previewImage": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/04.webp",
+    "heroImage": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/01.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/01.jpeg",
+        "orientation": "horizontal",
+        "caption": "Julia Sjölin, Stellectric Signs: under-cover virgin, with Cæcilie Trier, Soho Rezanejad & Karin Lindstén. 4K video, sound, 29:06, min, 2024. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/02.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/02.jpeg",
+        "orientation": "horizontal",
+        "caption": "Selma Sjöstedt, No title, spray paint, hide, glue and pigments on cotton, 2016. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/03.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/03.jpeg",
+        "orientation": "horizontal",
+        "caption": "Selma Sjöstedt, No title, spray paint, hide, glue and pigments on cotton, 2016. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/04.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/04.jpeg",
+        "orientation": "horizontal",
+        "caption": "Selma Sjöstedt, No title yet, egg oil tempera and oil on linen, 2026. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/05.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/05.jpeg",
+        "orientation": "horizontal",
+        "caption": "installation view, dream café, Alta Art Space, Malmö, Sweden. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/06.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/06.jpeg",
+        "orientation": "vertical",
+        "caption": "Selma Sjöstedt, Untitled, oil and spray paint on linen, 2016 and No title yet, egg oil tempera and oil on linen, 2026. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/07.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/07.jpeg",
+        "orientation": "horizontal",
+        "caption": "Selma Sjöstedt, Untitled, oil and spray paint on linen, 2016 and No title yet, egg oil tempera and oil on linen, 2026. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/08.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/08.jpeg",
+        "orientation": "horizontal",
+        "caption": "installation view, dream café, Alta Art Space, Malmö, Sweden. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/09.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/09.jpeg",
+        "orientation": "vertical",
+        "caption": "Judith Hopf, Some End Of Things: The Conception of Youth, video 3,26 min, 2011. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/10.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/10.jpeg",
+        "orientation": "horizontal",
+        "caption": "Judith Hopf, Some End Of Things: The Conception of Youth, video 3,26 min, 2011. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/11.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/11.jpeg",
+        "orientation": "vertical",
+        "caption": "Siri Derkert, Bird, concrete and wood, 1960. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/12.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/12.jpeg",
+        "orientation": "vertical",
+        "caption": "Siri Derkert, Bird, concrete and wood, 1960. Photo: Alta."
+      },
+      {
+        "src": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/13.webp",
+        "originalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/13.jpeg",
+        "orientation": "horizontal",
+        "caption": "Siri Derkert, Bird, concrete and wood, 1960. Photo: Alta."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 2,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Paintings, moving images and a concrete relief share the improvised setting of dream café at Alta Art Space. Works by Julia Sjölin, Judith Hopf, Siri Derkert and Selma Sjöstedt bring different generations and forms of artistic attention into a temporary gathering. Derkert’s Bird, previously shown at the 1962 Venice Biennale, appears alongside contemporary work in a space with successive industrial, culinary and workshop uses. The exhibition adopts the loose rhythm of a chance meeting, letting images, objects and the character of the room form provisional connections.",
+      "artists": [
+        {
+          "name": "Julia Sjölin",
+          "instagram": {
+            "handle": "@jubbin",
+            "verified": true
+          }
+        },
+        {
+          "name": "Judith Hopf",
+          "instagram": {
+            "handle": "@judith_hopf",
+            "verified": true
+          }
+        },
+        {
+          "name": "Siri Derkert"
+        },
+        {
+          "name": "Selma Sjöstedt",
+          "instagram": {
+            "handle": "@selmasjostedt",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Alta Art Space",
+        "instagram": {
+          "handle": "@altaartspace",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Alta"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Alta Art Space"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/dream-cafe-alta-art-space-malmo-2026/originals/04.jpeg"
+    }
+  },
+  // AI_INGEST_END: dream-cafe-alta-art-space-malmo-2026
+  // AI_INGEST_START: lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026
+  {
+    "slug": "lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026",
+    "title": "Lore Lorn Husks",
+    "venue": "Marc Bibiloni",
+    "gallery": "Marc Bibiloni",
+    "city": "Madrid",
+    "country": "Spain",
+    "year": "2026",
+    "dates": "13 June 2026 — 31 July 2026",
+    "startDate": "2026-06-13",
+    "endDate": "2026-07-31",
+    "dateSource": "exhibition",
+    "artists": [
+      "Eetu Sihvonen"
+    ],
+    "photographer": "Juan Borgognoni",
+    "exhibitionText": "Laura Subirats",
+    "description": "Exploring the Fissures\n\nTo access what it contains, it needs to be cracked open. You need to find an entrance to explore what it holds. Throughout the exhibition, sculptures operate as openings into this world that can never be fully experienced. Fragments of landscapes emerge through carved surfaces and printed layers. Each work functions like a fissure into an expanding ecosystem where fiction and simulation continuously overlap. Walking through the gallery space, you are encountered with windows, from where you can see through. You’ll navigate life fragments of the egg character, unnamed.\n\n● Capture.\n\n● Frozen frames.\n\nSpecific assets are being performed at the instant that the screen was shot. Each sculpture offers a crack. An open fissure. Looking through a hole. Peephole effect. Multiple layers are being performed.\n\nDigital Topographies\n\nThrough processes of digital modeling, image capture, scanning, carving, burning, stiching and reconstruction, Eetu transforms photographs and memories into speculative spatial forms. Personal images are translated into vertex maps, rendered environments and sculptural fragments, generating new topographies that oscillate between documentation, and invention. The digital medium allows reality to be continuously modified, extended, and rewritten: new information can always be added, surfaces can mutate, the world can expand. Virtuality offers this complex and singular capacity to build upon realities. Capable to reimagine places that may have once existed, or not. Taking a picture, a ritual known for saving a memory. An image has the power to translate what was once lived. And reactivate it. An algorithm generates reconstructions, then nonexistent points grow around. The digital does not simply reproduce what was there; it adds information, creates gaps, invents new points, and allows mutation.\n\n● How are these points being carved?\n\n● What does it mean to modify and build upon what once was?\n\nEetu world-builds as a means of exploring alternative narratives and realities. To imagine is to perform a certain degree of familiarization and alienation. The landscape is infinite, yet not like our capacity to experience it. The topographic map where the egg is found is only one of multiple realities coexisting.\n\nThe Carrier Bag Theory\n\nHow is it to hold on to a story? Rematerializing in all of the possible directions. A vessel. The egg, that holds on to their own life, becomes the new hero, as Ursula K. Le Guin puts it: “a container for the things contained.” In The Carrier Bag Theory of Fiction, Le Guin states that before the tool that forces energy outward: cuts, attacks, or conquers. We made tools that hold: a bag, a vessel, a shell. Something made to gather things and bring them home. In this sense, Sihvonen’s sculptures can be understood as containers. They are not\n\nthe world, yet they carry its different fragments. Hard as wood but delicate and translucit. The sculptures are built on their own case to be preserved and protected.\n\nMateriality and the Machine\n\nEetu’s work is a continual conversation between fingers and hands. The digital medium offers him the capacity to mimic what once was broken. Offering an opening to what is being protected from light. Printed in parts, then assembled and treated, weightless. Memories exposed. How the character lives inside the world? The egg has different forms and can mutate. Materiality collides:\n\n● Wood: textured, layered, like 3D printed models.\n\n● Resin: soft and photosensitive.\n\n● Polylactic acid: light but valuable.\n\nThe work also holds the labour and intensity of facing the unexpected when working with machines. Printing does not remove care from the process; it displaces it. The equipment must be maintained, adjusted, cleaned, watched. It requires attention, patience, and a constant negotiation with error. Mechanic choreography. Unexpected issues. The machine demands attention. The wood, once rooted and grounded, it becomes the structure that holds these fragile digital reconstructions together. Surfaces oscillate between organic textures and layered computational aesthetics.\n\nRematerialization\n\nAt the end, the image of all is what will stay. Rematerialization on loop. To one way or another. Does not matter anymore. Viewers are players and get to discover the world Eetu’s imagined. The work appears through this choreography between hand, tool, file, and error. Inviting you to look through the cracks. To enter through shells. To discover fragments of the world. This parallel reality where the egg lives. Each sculpture contains partial glimpses into a world that remain unresolved. At the end, what remains are not complete stories, but material traces of their rematerialization.",
+    "coverImage": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/10.webp",
+    "previewImage": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/10.webp",
+    "heroImage": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/01.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/01.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/02.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/02.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/03.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/03.jpg",
+        "orientation": "vertical",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/04.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/04.jpg",
+        "orientation": "horizontal",
+        "caption": "Origin IV, 2025, 3D prints, 50 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/05.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/05.jpg",
+        "orientation": "horizontal",
+        "caption": "Origin IV, 2025, 3D prints, 50 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/06.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/06.jpg",
+        "orientation": "horizontal",
+        "caption": "Origin IV, 2025, 3D prints, 50 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/07.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/07.jpg",
+        "orientation": "vertical",
+        "caption": "Origin II, 2025, Hand-carved pine wood, 3D prints, 100 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/08.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/08.jpg",
+        "orientation": "vertical",
+        "caption": "Origin II, 2025, Hand-carved pine wood, 3D prints, 100 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/09.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/09.jpg",
+        "orientation": "vertical",
+        "caption": "Origin II, 2025, Hand-carved pine wood, 3D prints, 100 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/10.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/10.jpg",
+        "orientation": "vertical",
+        "caption": "Origin I, 2025, Hand-carved pine wood, 3D prints, 150 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/11.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/11.jpg",
+        "orientation": "vertical",
+        "caption": "Origin I, 2025, Hand-carved pine wood, 3D prints, 150 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/12.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/12.jpg",
+        "orientation": "vertical",
+        "caption": "Origin I, 2025, Hand-carved pine wood, 3D prints, 150 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/13.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/13.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/14.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/14.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/15.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/15.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk V, 2026, Hand-carved pine wood, 3D prints, 150 × 70 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/16.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/16.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk V, 2026, Hand-carved pine wood, 3D prints, 150 × 70 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/17.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/17.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk V, 2026, Hand-carved pine wood, 3D prints, 150 × 70 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/18.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/18.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk IV, 2026, Hand-carved pine wood, 3D prints, 120 × 40 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/19.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/19.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk IV, 2026, Hand-carved pine wood, 3D prints, 120 × 40 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/20.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/20.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk III, 2026, Hand-carved pine wood, 3D prints, 150 × 60 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/21.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/21.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk III, 2026, Hand-carved pine wood, 3D prints, 150 × 60 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/22.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/22.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk II, 2026, Hand-carved pine wood, 3D prints, 120 × 70 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/23.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/23.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk II, 2026, Hand-carved pine wood, 3D prints, 120 × 70 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/24.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/24.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk II, 2026, Hand-carved pine wood, 3D prints, 120 × 70 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/25.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/25.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk I, 2026, Hand-carved pine wood, 3D prints, 120 × 40 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/26.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/26.jpg",
+        "orientation": "vertical",
+        "caption": "Lore Lorn Husk I, 2026, Hand-carved pine wood, 3D prints, 120 × 40 × 20 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/27.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/27.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/28.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/28.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/29.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/29.jpg",
+        "orientation": "vertical",
+        "caption": "Origin III, 2025, Hand-carved pine wood, 3D prints, 200 × 350 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/30.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/30.jpg",
+        "orientation": "horizontal",
+        "caption": "Origin III, 2025, Hand-carved pine wood, 3D prints, 200 × 350 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/31.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/31.jpg",
+        "orientation": "vertical",
+        "caption": "Origin III, 2025, Hand-carved pine wood, 3D prints, 200 × 350 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/32.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/32.jpg",
+        "orientation": "vertical",
+        "caption": "Origin III, 2025, Hand-carved pine wood, 3D prints, 200 × 350 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/33.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/33.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/34.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/34.jpg",
+        "orientation": "vertical",
+        "caption": "Origin VI, 2026, Hand-carved pine wood, 3D prints, 150 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/35.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/35.jpg",
+        "orientation": "vertical",
+        "caption": "Origin VI, 2026, Hand-carved pine wood, 3D prints, 150 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/36.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/36.jpg",
+        "orientation": "vertical",
+        "caption": "Origin VI, 2026, Hand-carved pine wood, 3D prints, 150 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/37.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/37.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/38.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/38.jpg",
+        "orientation": "vertical",
+        "caption": "Origin V, 2026, Hand-carved pine wood, 3D prints, 130 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/39.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/39.jpg",
+        "orientation": "horizontal",
+        "caption": "Exhibition view. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/40.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/40.jpg",
+        "orientation": "vertical",
+        "caption": "Origin VII, 2026, Hand-carved pine wood, 3D prints, 350 × 80 × 80 cm. Photo: Juan Borgognoni."
+      },
+      {
+        "src": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/41.webp",
+        "originalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/41.jpg",
+        "orientation": "vertical",
+        "caption": "Origin VII, 2026, Hand-carved pine wood, 3D prints, 350 × 80 × 80 cm. Photo: Juan Borgognoni."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 2,
+      "language": "en",
+      "excerpt": "To access what it contains, it needs to be cracked open. You need to find an entrance to explore what it holds. Throughout the exhibition, sculptures operate as openings into this world that can never be fully experienced. Fragments of landscapes emerge through carved surfaces and printed layers. Each work functions like a fissure into an expanding ecosystem where fiction and simulation continuously overlap.",
+      "artists": [
+        {
+          "name": "Eetu Sihvonen",
+          "instagram": {
+            "handle": "@uwubeibi",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Marc Bibiloni",
+        "instagram": {
+          "handle": "@marcbibiloni",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Laura Subirats",
+              "instagram": {
+                "handle": "@laurasubi_",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Juan Borgognoni",
+              "instagram": {
+                "handle": "@juanborgognoni",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Marc Bibiloni"
+            }
+          ]
+        }
+      ],
+      "coverOriginalSrc": "/exhibitions/lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026/originals/10.jpg"
+    }
+  },
+  // AI_INGEST_END: lore-lorn-husks-eetu-sihvonen-marc-bibiloni-madrid-2026
+
   // AI_INGEST_START: thinking-through-your-cracks-and-veins-hamburg-2026
   {
     "slug": "thinking-through-your-cracks-and-veins-hamburg-2026",
@@ -1258,8 +4436,8 @@ const exhibitionSeeds: ExhibitionSeed[] = [
     "description": "Kristyan Nicholson and Aske Hyldborg Jensen present TONERR at AGA Basement. The exhibition approaches loss through changes in material and image, considering how something can return in an altered and unfamiliar form.\n\nAn accompanying text by Ed Atkins frames these returns as unstable transformations rather than faithful recoveries. The project places disappearance alongside the persistence of objects, inviting attention to what remains and what is changed by its reappearance.",
     "descriptionKind": "overview",
     "sourceUrl": "https://saliva.live/exhibitions/f9143195",
-    "coverImage": "/exhibitions/tonerr-aga-basement-copenhagen-2026/01.webp",
-    "previewImage": "/exhibitions/tonerr-aga-basement-copenhagen-2026/01.webp",
+    "coverImage": "/exhibitions/tonerr-aga-basement-copenhagen-2026/09.webp",
+    "previewImage": "/exhibitions/tonerr-aga-basement-copenhagen-2026/09.webp",
     "heroImage": "/exhibitions/tonerr-aga-basement-copenhagen-2026/01.webp",
     "images": [
       {
@@ -1385,7 +4563,7 @@ const exhibitionSeeds: ExhibitionSeed[] = [
     ],
     "social": {
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "language": "en",
       "captionFormat": "editorial-overview",
       "excerpt": "Kristyan Nicholson and Aske Hyldborg Jensen present TONERR at AGA Basement. The exhibition approaches loss through changes in material and image, considering how something can return in an altered and unfamiliar form.\n\nAn accompanying text by Ed Atkins frames these returns as unstable transformations rather than faithful recoveries. The project places disappearance alongside the persistence of objects, inviting attention to what remains and what is changed by its reappearance.",
