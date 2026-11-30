@@ -54,6 +54,44 @@ test('resume-only refuses a new delivery and retains confirmed caption/TXT acros
   await ledger.close();
 });
 
+test('explicit oversized album rejection falls back to files and resumes confirmed uploads', async () => {
+  const ledger = new FileLedger(await mkdtemp(path.join(tmpdir(), 'findart-large-album-'))); await ledger.load();
+  const files = [{ filename: 'first.jpg' }, { filename: 'second.jpg' }];
+  const pack = { id: 'exhibition:large', revisionHash: 'unchanged', ready: true, status: 'published', steps: [
+    { method: 'sendMessage', text: 'caption' }, { method: 'sendMediaGroup', mediaType: 'document', files },
+  ] };
+  const calls = []; let rejectSecond = true;
+  const client = { chatId: '123', verifyPrivateChat: async () => {}, request: async (method, fields, items) => {
+    calls.push(method === 'sendMessage' ? fields.text : items.map(file => file.filename).join(','));
+    if (method === 'sendMediaGroup' || (rejectSecond && items[0]?.filename === 'second.jpg')) {
+      const error = new Error('Telegram rejected the request (413): Request Entity Too Large'); error.ambiguous = false; throw error;
+    }
+    return { message_id: calls.length, text: fields.text, document: items[0] ? { file_name: items[0].filename } : undefined };
+  } };
+  await assert.rejects(deliver(pack, { client, ledger, resendId: 'same-run', sleep: async () => {} }), /413/);
+  rejectSecond = false; const before = calls.length;
+  await deliver(pack, { client, ledger, resendId: 'same-run', resumeOnly: true, sleep: async () => {} });
+  assert.deepEqual(calls.slice(before), ['second.jpg']);
+  assert.equal(calls.filter(value => value === 'caption').length, 1);
+  assert.equal(calls.filter(value => value === 'first.jpg').length, 1);
+  await ledger.close();
+});
+
+test('an uncertain oversized album response never triggers individual uploads', async () => {
+  const ledger = new FileLedger(await mkdtemp(path.join(tmpdir(), 'findart-uncertain-album-'))); await ledger.load();
+  const pack = { id: 'exhibition:uncertain-large', revisionHash: 'unchanged', ready: true, status: 'published', steps: [
+    { method: 'sendMediaGroup', mediaType: 'document', files: [{ filename: 'first.jpg' }, { filename: 'second.jpg' }] },
+  ] };
+  const calls = [];
+  const client = { chatId: '123', verifyPrivateChat: async () => {}, request: async method => {
+    calls.push(method); const error = new Error('Non-JSON response (413)'); error.ambiguous = true; throw error;
+  } };
+  await assert.rejects(deliver(pack, { client, ledger, resendId: 'same-run', sleep: async () => {} }), /413/);
+  assert.deepEqual(calls, ['sendMediaGroup']);
+  await assert.rejects(deliver(pack, { client, ledger, resendId: 'same-run', resumeOnly: true }), /may already have been delivered/);
+  assert.equal(calls.length, 1); await ledger.close();
+});
+
 test('manual permission never enables automatic delivery', () => {
   const env = { TELEGRAM_DELIVERY_ENABLED: 'false', TELEGRAM_MANUAL_DELIVERY_ENABLED: 'true' };
   assert.equal(liveDeliveryAllowed({ automatic: true }, env), false);

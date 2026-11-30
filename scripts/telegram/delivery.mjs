@@ -114,10 +114,10 @@ export async function deliver(pack, { client, ledger, resendId, resumeOnly = fal
       else {
         try { receipts = receiptsFor(await client.request(step.method, step.text === undefined ? {} : { text: step.text }, step.files || [], step.mediaType)); }
         catch (error) {
-          // A definite attachment-resolution rejection delivered no album.
+          // A definite attachment or request-size rejection delivered no album.
           // Preserve source bytes/order and journal every individual file.
-          if (step.method !== 'sendMediaGroup' || error.ambiguous !== false || !/\(400\).*Wrong file identifier\/HTTP URL/i.test(error.message)) throw error;
-          console.log(`Telegram step ${index + 1}: album attachment rejected; using individually checkpointed files.`);
+          if (step.method !== 'sendMediaGroup' || error.ambiguous !== false || !(/\(400\).*Wrong file identifier\/HTTP URL/i.test(error.message) || /\(413\)/.test(error.message))) throw error;
+          console.log(`Telegram step ${index + 1}: album rejected; using individually checkpointed files.`);
           receipts = await individualFiles(step, index);
         }
       }
