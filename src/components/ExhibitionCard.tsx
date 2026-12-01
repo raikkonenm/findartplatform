@@ -154,7 +154,7 @@ export function ExhibitionCard({
     // stays markup-only — no wrapper margins here.
     <article className="group relative">
       <Link href={`/exhibitions/${exhibition.slug}`} prefetch={false} className="block">
-        <div className={`relative ${aspect} overflow-hidden rounded bg-neutral-100 md:rounded-none`}>
+        <div className={`archive-card-media relative ${aspect} overflow-hidden bg-neutral-100`}>
           {!desktopSlideshow && <Image
             src={exhibition.coverImage ?? exhibition.previewImage}
             alt={`${title} exhibition view`}

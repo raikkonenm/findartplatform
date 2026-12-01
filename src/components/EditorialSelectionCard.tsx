@@ -2,12 +2,23 @@ import Image from "next/image";
 import Link from "next/link";
 import type { EditorialSelectionCardData } from "@/data/editorialSelections";
 import { authorHref } from "@/lib/entitySlugs";
+import { ArchiveCard } from "@/components/ContentArchive";
 
-export function EditorialSelectionCard({ selection, sizes = "(min-width: 1024px) 22vw, (min-width: 640px) 30vw, 48vw", feed = false }: {
+export function EditorialSelectionCard({ selection, sizes = "(min-width: 1024px) 22vw, (min-width: 640px) 30vw, 48vw", feed = false, archive = false }: {
   selection: EditorialSelectionCardData;
   sizes?: string;
   feed?: boolean;
+  archive?: boolean;
 }) {
+  if (archive) {
+    return <ArchiveCard variant="editorial" href={`/editorial/${selection.slug}`} title={selection.title}
+      image={{ src: selection.image, alt: `${selection.title} — cover image` }}
+      sizes="(min-width: 1536px) 330px, (min-width: 1280px) 23vw, (min-width: 1024px) 30vw, (min-width: 641px) 46vw, calc((100vw - 32px) / 2)"
+      meta={selection.kind === "interview" ? selection.format ?? "Interview" : selection.kind === "essay" ? "Essay" : selection.kind === "opportunities" ? "Opportunities" : "Selection"}
+      description={selection.subtitle}
+      attribution={selection.author && <>By <Link href={authorHref(selection.author)} className="underline decoration-neutral-300 underline-offset-4 hover:opacity-60">{selection.author}</Link></>}
+    />;
+  }
   return (
     <article className="group min-w-0">
       <Link href={`/editorial/${selection.slug}`} className="block" scroll={false}>

@@ -11,7 +11,7 @@ import { LatestOpportunities } from "@/components/LatestOpportunities";
 import { editorialArtists } from "@/data/editorial";
 import type { EditorialSelectionCardData } from "@/data/editorialSelections";
 import { HeartIcon } from "@/components/SavedExhibitions";
-import { LayoutGlyphs, LayoutSection, MobileFilterSheet } from "@/components/MobileFilterSheet";
+import { LayoutGlyphs, LayoutSection, MobileArchiveBar, MobileFilterSheet, SingleSelectFilterSection } from "@/components/MobileFilterSheet";
 import { MobileNavigationMenu } from "@/components/MobileNavigationMenu";
 import { useSearchPanel } from "@/components/SearchPanelContext";
 import { SearchBar } from "@/components/SearchBar";
@@ -1305,37 +1305,8 @@ export default function HomePageClient({
           field is the row above. */}
       <div className="bg-white px-5 py-4 md:px-8 md:py-3 lg:px-12">
         <div className="space-y-3">
-          {/* Exhibitions mobile: page title left, FILTERS text right. */}
-          {!showFeaturedBanners && (
-            <div className="flex items-center justify-between md:hidden">
-              <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-neutral-900">
-                EXHIBITIONS
-              </span>
-              <button
-                type="button"
-                onClick={() => setMobileExhibFiltersOpen(true)}
-                className="text-[11px] font-medium uppercase tracking-[0.18em] text-neutral-700 transition-opacity hover:opacity-60"
-              >
-                FILTERS
-              </button>
-            </div>
-          )}
-
-          {/* Homepage mobile: single EXPLORE / FILTERS row — same drawer as /exhibitions. */}
-          {showFeaturedBanners && (
-            <div className="flex items-center justify-between md:hidden">
-              <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-neutral-900">
-                EXPLORE
-              </span>
-              <button
-                type="button"
-                onClick={() => setMobileExhibFiltersOpen(true)}
-                className="text-[11px] font-medium uppercase tracking-[0.18em] text-neutral-700 transition-opacity hover:opacity-60"
-              >
-                FILTERS
-              </button>
-            </div>
-          )}
+          <MobileArchiveBar title={showFeaturedBanners ? "EXPLORE" : "EXHIBITIONS"} onOpen={() => setMobileExhibFiltersOpen(true)}
+            activeCount={Number(tag !== "ALL") + Number(location.kind !== "all") + Number(year !== "All") + Number(onViewOnly)} />
 
           {/* Desktop filter labels switch the horizontal option rail on hover. */}
           <div className="hidden items-center gap-3 md:flex">
@@ -1380,7 +1351,7 @@ export default function HomePageClient({
                   {tagOptions.map((option) => (
                     <RailOption
                       key={option}
-                      label={option === "ALL" ? "Tags" : option}
+                      label={option === "ALL" ? "All" : option}
                       active={tag === option}
                       onClick={() => selectTag(option)}
                     />
@@ -1503,7 +1474,7 @@ export default function HomePageClient({
           {/* TAGS — pill-chip row */}
           <section className="border-t border-neutral-200 pt-6">
             <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-neutral-500">Tags</p>
-            <div className="scrollbar-none -mx-1 flex gap-2 overflow-x-auto pb-1 px-1">
+            <div className="flex flex-wrap gap-2 pb-1" data-exhibition-tags>
               {tagOptions.map((option) => {
                 const active = tag === option;
                 return (
@@ -1511,9 +1482,9 @@ export default function HomePageClient({
                     key={option}
                     type="button"
                     onClick={() => selectTag(option)}
-                    className={`whitespace-nowrap rounded-full border px-3.5 py-1.5 text-[12px] transition-colors ${active ? "border-neutral-900 bg-neutral-900 text-white" : "border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-300"}`}
+                    className={`shrink-0 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-[12px] transition-colors ${active ? "border-neutral-900 bg-neutral-900 text-white" : "border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-300"}`}
                   >
-                    {option === "ALL" ? "Tags" : option}
+                    {option === "ALL" ? "All" : option}
                   </button>
                 );
               })}
@@ -1521,36 +1492,9 @@ export default function HomePageClient({
           </section>
 
           {/* LOCATION — country list; tap to toggle country filter */}
-          <section className="border-t border-neutral-200 pt-6">
-            <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-neutral-500">Location</p>
-            <ul>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => setLocation({ kind: "all" })}
-                  className={`flex w-full items-center justify-between px-3 py-3 text-[14px] transition-colors ${location.kind === "all" ? "rounded-md bg-neutral-100 text-neutral-900" : "text-neutral-600 hover:text-neutral-900"}`}
-                >
-                  <span>All locations</span>
-                  {location.kind === "all" && <span className="h-2 w-2 rounded-full bg-neutral-900" aria-hidden="true" />}
-                </button>
-              </li>
-              {locationTree.map(({ country }) => {
-                const active = location.kind !== "all" && location.country === country;
-                return (
-                  <li key={country}>
-                    <button
-                      type="button"
-                      onClick={() => setLocation({ kind: "country", country })}
-                      className={`flex w-full items-center justify-between px-3 py-3 text-[14px] transition-colors ${active ? "rounded-md bg-neutral-100 text-neutral-900" : "text-neutral-600 hover:text-neutral-900"}`}
-                    >
-                      <span>{country}</span>
-                      {active && <span className="h-2 w-2 rounded-full bg-neutral-900" aria-hidden="true" />}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
+          <SingleSelectFilterSection title="Location" value={location.kind === "all" ? "ALL" : location.country}
+            options={[{ value: "ALL", label: "All locations" }, ...locationTree.map(({ country }) => ({ value: country, label: country }))]}
+            onChange={country => setLocation(country === "ALL" ? { kind: "all" } : { kind: "country", country })} />
 
           {/* YEAR */}
           <section className="border-t border-neutral-200 pt-6">

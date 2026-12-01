@@ -10,6 +10,7 @@ import { SubmitAdCard } from "./SubmitAdCard";
 import { EditorialSelectionCard } from "./EditorialSelectionCard";
 import type { EditorialSelectionCardData } from "@/data/editorialSelections";
 import { interleaveEditorialItems, type EditorialFeedItem } from "@/lib/homeEditorialFeed";
+import { ArchiveGridLayout } from "./ArchiveGridLayout";
 
 export type MasonryDensity = "normal" | "dense";
 
@@ -255,7 +256,7 @@ export function MasonryGrid({
   const virtualized = initialVisibleCount !== undefined && visibleCount < items.length;
   return (
     <>
-      <div className="archive-card-grid masonry-rows">
+      <ArchiveGridLayout>
         {columns.map((column, colIdx) => (
           <div className="masonry-col" key={colIdx}>
             {colIdx === columnCount - 1 ? (
@@ -267,7 +268,7 @@ export function MasonryGrid({
             ) : column.map(renderItem)}
           </div>
         ))}
-      </div>
+      </ArchiveGridLayout>
       {virtualized ? (
         <div ref={sentinelRef} aria-hidden="true" className="h-8 w-full" />
       ) : null}

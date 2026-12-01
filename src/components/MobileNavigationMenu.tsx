@@ -165,19 +165,16 @@ export function MobileNavigationMenu({ inverted = false }: { inverted?: boolean 
                 </Link>
               </div>
 
-              <div className="mt-12 flex flex-col items-start gap-5">
-                <a href="https://www.artcnomad.com/" onClick={() => setOpen(false)}>
-                  By Artnomad Curators &#8599;
-                </a>
-                {SHOW_PRACTICE_NAV && (
+              {SHOW_PRACTICE_NAV && (
+                <div className="mt-12 flex flex-col items-start gap-5">
                   <a
                     href="https://www.artcnomad.com/practice"
                     onClick={() => setOpen(false)}
                   >
                     Practice &#8599;
                   </a>
-                )}
-              </div>
+                </div>
+              )}
 
               <div className="mt-10">
                 <Link

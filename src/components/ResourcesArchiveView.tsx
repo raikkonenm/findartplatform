@@ -1,52 +1,49 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
-import Link from "next/link";
 import { Header } from "./Header";
 import { resources, RESOURCE_FILTERS, type ResourceFilter } from "@/data/resources";
+import { ArchiveCard, ArchiveGrid, ArchiveLead, ArchiveTabs } from "@/components/ContentArchive";
+import { MobileArchiveBar, MobileFilterSheet, SingleSelectFilterSection } from "./MobileFilterSheet";
+import { useArchiveTypeFilter } from "@/lib/useArchiveTypeFilter";
+
+const resourceValues = RESOURCE_FILTERS.map(item => item.value);
+const resourcePaths = ["/resources"];
 
 export function ResourcesArchiveView({ initialCategory = "all" }: { initialCategory?: ResourceFilter }) {
-  const [category, setCategory] = useState<ResourceFilter>(initialCategory);
+  const [category, setCategory] = useArchiveTypeFilter(initialCategory, resourceValues, resourcePaths);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const visible = resources.filter(resource => category === "all" || resource.category === category);
 
   return (
     <main className="min-h-screen bg-white px-5 pb-24 pt-[65px] text-neutral-900 md:px-8 lg:px-12">
       <Header />
       <div className="mx-auto max-w-[1440px]">
-        <header className="pb-10 pt-12 md:pb-14 md:pt-20">
-          <p className="text-[13px] uppercase tracking-[0.18em] text-neutral-500">Resources</p>
-          <h1 className="editorial-serif mt-4 max-w-[960px] text-[clamp(2.1rem,4.5vw,4.5rem)] leading-[1.08] tracking-[-0.03em]">Resources for your artistic practice</h1>
-          <p className="mt-6 max-w-[760px] text-[16px] leading-7 text-neutral-600 md:text-[18px] md:leading-8">Digital tools, practical resources and curatorial guidance for artists working internationally.</p>
+        <header className="content-archive-resource-intro pb-7 pt-8 md:pb-8 md:pt-[52px]">
+          <ArchiveLead>Digital tools, practical resources and curatorial guidance for artists working internationally.</ArchiveLead>
         </header>
-        <div role="group" aria-label="Resource category" className="flex flex-wrap gap-x-8 gap-y-4 border-b border-neutral-200 pb-5">
-          {RESOURCE_FILTERS.map(item => (
-            <button key={item.value} type="button" aria-pressed={category === item.value} onClick={() => setCategory(item.value)} aria-controls="resources-grid"
-              className={`min-h-11 border-b py-2 text-[14px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 ${category === item.value ? "border-neutral-900 text-neutral-900" : "border-transparent text-neutral-500 hover:text-neutral-900"}`}>
-              {item.label}
-            </button>
-          ))}
-        </div>
-        <div id="resources-grid" className="mt-9 grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-9">
+        <MobileArchiveBar title="RESOURCES" onOpen={() => setFiltersOpen(true)} activeCount={category === "all" ? 0 : 1} compact hideTitle />
+        <ArchiveTabs label="Resource category" controls="resources-grid" items={RESOURCE_FILTERS.map(item => ({
+          id: item.value, label: item.label, active: category === item.value, onSelect: () => setCategory(item.value),
+        }))} />
+        <ArchiveGrid id="resources-grid" variant="resources" className="mt-6">
           {visible.map(resource => (
-            <article key={resource.slug} className="group min-w-0" data-resource-card={resource.slug}>
-              <Link href={`/resources/${resource.slug}`} scroll={false} className="block focus-visible:outline-2 focus-visible:outline-offset-4">
-                <div className={`relative aspect-[4/3] overflow-hidden ${resource.category === "digital-products" ? "bg-white" : "bg-neutral-100"}`}>
-                  <Image src={resource.image.src} alt={resource.image.alt} fill sizes="(min-width: 1024px) 30vw, (min-width: 640px) 46vw, calc(100vw - 40px)"
-                    className={`object-cover transition-transform duration-500 group-hover:scale-[1.02]`} />
-                </div>
-                <div className="pt-5">
-                  <p className="text-[12px] leading-5 text-neutral-500">Art Curatorial Nomads</p>
-                  <h2 className="editorial-serif mt-2 text-[26px] leading-tight tracking-[-0.02em]">{resource.title}</h2>
-                  <p className="mt-3 text-[16px] leading-7 text-neutral-600">{resource.summary}</p>
-                  <div className="mt-5 flex flex-wrap items-baseline justify-between gap-x-5 gap-y-3 text-[14px] leading-6">
-                    <span>{resource.price}</span><span className="underline decoration-neutral-400 underline-offset-4">View details</span>
-                  </div>
-                </div>
-              </Link>
-            </article>
+            <li key={resource.slug}>
+              <ArchiveCard variant="resources" href={`/resources/${resource.slug}`} resourceSlug={resource.slug} title={resource.title}
+                image={resource.image}
+                sizes="(min-width: 1536px) 454px, (min-width: 1024px) 30vw, (min-width: 641px) 46vw, calc((100vw - 32px) / 2)"
+                imageBackground={resource.category === "digital-products" ? "bg-white" : "bg-neutral-100"}
+                mobileLabel={resource.category === "digital-products" ? "Digital product" : "Individual guidance"}
+                meta={<>{resource.category === "digital-products" ? "Digital product" : "Individual guidance"} · Art Curatorial Nomads</>}
+                description={resource.summary}
+                footer={<><span className="text-neutral-900">{resource.price}</span><span className="content-archive-card__details font-medium text-neutral-900 underline decoration-neutral-400 underline-offset-4">View details</span></>}
+              />
+            </li>
           ))}
-        </div>
+        </ArchiveGrid>
+        <MobileFilterSheet open={filtersOpen} onClose={() => setFiltersOpen(false)} onClearAll={() => setCategory("all")} clearAllDisabled={category === "all"} mobileMaxWidth={640}>
+          <SingleSelectFilterSection title="TYPE" value={category} onChange={setCategory} options={RESOURCE_FILTERS} />
+        </MobileFilterSheet>
       </div>
     </main>
   );

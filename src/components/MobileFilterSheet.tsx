@@ -15,6 +15,7 @@ type MobileFilterSheetProps = {
   searchPlaceholder?: string;
   resultCount?: number;
   actionLabel?: string;
+  mobileMaxWidth?: 640 | 767;
   children: ReactNode;
 };
 
@@ -29,6 +30,7 @@ export function MobileFilterSheet({
   searchPlaceholder = "Search",
   resultCount,
   actionLabel,
+  mobileMaxWidth = 767,
   children,
 }: MobileFilterSheetProps) {
   useEffect(() => {
@@ -39,11 +41,15 @@ export function MobileFilterSheet({
       if (event.key === "Escape") onClose();
     };
     window.addEventListener("keydown", onKeyDown);
+    const viewport = window.matchMedia(`(max-width: ${mobileMaxWidth}px)`);
+    const onResize = () => { if (!viewport.matches) onClose(); };
+    viewport.addEventListener("change", onResize);
     return () => {
       document.body.style.overflow = previous;
       window.removeEventListener("keydown", onKeyDown);
+      viewport.removeEventListener("change", onResize);
     };
-  }, [open, onClose]);
+  }, [open, onClose, mobileMaxWidth]);
 
   if (!open) return null;
 
@@ -54,7 +60,7 @@ export function MobileFilterSheet({
       : "Done");
 
   return (
-    <div className="fixed inset-0 z-[80] md:hidden" role="dialog" aria-modal="true" aria-label={title}>
+    <div className={`fixed inset-0 z-[80] ${mobileMaxWidth === 640 ? "mobile-filter-sheet--compact" : "md:hidden"}`} role="dialog" aria-modal="true" aria-label={title}>
       <button
         type="button"
         aria-label="Close filters"
@@ -111,6 +117,44 @@ export function MobileFilterSheet({
       </aside>
     </div>
   );
+}
+
+/** The Exhibitions/Explore mobile bar, also used by the content archives. */
+export function MobileArchiveBar({ title, onOpen, activeCount = 0, compact = false, hideTitle = false }: {
+  title: string; onOpen: () => void; activeCount?: number; compact?: boolean; hideTitle?: boolean;
+}) {
+  return <div className={`mobile-archive-bar flex items-center justify-between ${compact ? "mobile-archive-bar--compact" : "md:hidden"}`}>
+    {!hideTitle && <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-neutral-900">{title}</span>}
+    <button type="button" onClick={onOpen} aria-haspopup="dialog"
+      className={`${hideTitle ? "ml-auto " : ""}text-[11px] font-medium uppercase tracking-[0.18em] text-neutral-700 transition-opacity hover:opacity-60`}>
+      FILTERS{activeCount > 0 ? ` · ${activeCount}` : ""}
+    </button>
+  </div>;
+}
+
+/** Single-select rows extracted from the Exhibitions Location section. */
+export function SingleSelectFilterSection<V extends string>({ title, options, value, onChange }: {
+  title: string;
+  options: Array<{ value: V; label: string; count?: number }>;
+  value: V;
+  onChange: (value: V) => void;
+}) {
+  return <section className="border-t border-neutral-200 pt-6" aria-label={title}>
+    <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-neutral-500">{title}</p>
+    <ul>{options.map(option => {
+      const active = option.value === value;
+      return <li key={option.value}>
+        <button type="button" onClick={() => onChange(option.value)} aria-pressed={active}
+          className={`flex w-full items-center justify-between gap-3 px-3 py-3 text-left text-[14px] transition-colors ${active ? "rounded-md bg-neutral-100 text-neutral-900" : "text-neutral-600 hover:text-neutral-900"}`}>
+          <span>{option.label}</span>
+          <span className="flex shrink-0 items-center gap-3">
+            {active && <span className="h-2 w-2 rounded-full bg-neutral-900" aria-hidden="true" />}
+            {option.count !== undefined && <span className="text-[12px] text-neutral-400">{option.count}</span>}
+          </span>
+        </button>
+      </li>;
+    })}</ul>
+  </section>;
 }
 
 type LayoutOption<V extends string | number> = {
