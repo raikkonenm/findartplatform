@@ -59,6 +59,13 @@ const nextConfig: NextConfig = {
       { source: "/directory", destination: "/index", permanent: true },
     ];
   },
+  async rewrites() {
+    return {
+      // Keep /index as a public alias without emitting index.html, which
+      // Vercel also serves for /. The physical page stays under /directory.
+      beforeFiles: [{ source: "/index", destination: "/directory" }],
+    };
+  },
   // Long-term immutable Cache-Control on every static image + video
   // under public/. Vercel's default is max-age=0 must-revalidate, so
   // every browser reload conditionally re-validates all 589 <img>
