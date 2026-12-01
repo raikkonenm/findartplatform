@@ -6,21 +6,30 @@ export type EditorialFeedItem = {
   flatIdx: number;
 };
 
-// Features and ads do not count towards the three-exhibition interval.
-// Insert each Editorial card once, preserving the existing feed order.
+// Count exhibitions only: interviews start after the third exhibition,
+// then appear every seven; other Editorial formats appear every three.
+// At a shared interval the interview takes the slot;
+// the next ordinary Editorial card stays queued for the next interval.
 export function interleaveEditorialItems<T extends { kind: string; flatIdx: number }>(
   items: T[], selections: EditorialSelectionCardData[],
 ): Array<T | EditorialFeedItem> {
   const result: Array<T | EditorialFeedItem> = [];
+  const interviews = selections.filter(selection => selection.kind === "interview");
+  const otherArticles = selections.filter(selection => selection.kind !== "interview");
   let exhibitionCount = 0;
+  let interviewIndex = 0;
   let selectionIndex = 0;
   for (const item of items) {
     result.push(item);
     if (item.kind !== "exhibition") continue;
     exhibitionCount++;
-    if (exhibitionCount % 3 === 0 && selectionIndex < selections.length) {
-      result.push({ kind: "editorial-selection", selection: selections[selectionIndex++], flatIdx: result.length });
+    let selection: EditorialSelectionCardData | undefined;
+    if (exhibitionCount >= 3 && (exhibitionCount - 3) % 7 === 0 && interviewIndex < interviews.length) {
+      selection = interviews[interviewIndex++];
+    } else if (exhibitionCount % 3 === 0 && selectionIndex < otherArticles.length) {
+      selection = otherArticles[selectionIndex++];
     }
+    if (selection) result.push({ kind: "editorial-selection", selection, flatIdx: result.length });
   }
   return result;
 }

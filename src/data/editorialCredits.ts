@@ -1,3 +1,5 @@
+import { artcnomadInterviewCredits } from "./artcnomadInterviewCredits";
+
 export type EditorialContributorKind = "author" | "artist" | "curator" | "photographer" | "gallery";
 
 export type EditorialCreditEntity = {
@@ -15,6 +17,7 @@ export type EditorialCredit = {
 // Keep identities separate from article bodies so navigation does not ship
 // full essays to the homepage's client-side feed.
 export const editorialEssayCredits: Record<string, EditorialCredit[]> = {
+  ...artcnomadInterviewCredits,
   "alpha-omega-and-dandelions-dayneris-brito": [
     { label: "Text", value: "Dayneris Brito", entities: [{ kind: "author", name: "Dayneris Brito" }] },
     { label: "Photography", value: "Anna Iwanczuk", entities: [{ kind: "photographer", name: "Anna Iwanczuk" }] },

@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { exhibitions } from "@/data/exhibitions";
 import { editorialArtists } from "@/data/editorial";
 import { editorialSelections } from "@/data/editorialSelections";
+import { EDITORIAL_CATEGORIES } from "@/lib/editorialCategories";
+import { resources } from "@/data/resources";
 import { OPPORTUNITIES } from "@/data/opportunities";
 import {
   ENTITY_ROUTE_SEGMENT,
@@ -31,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/` },
     { url: `${SITE_URL}/exhibitions` },
     { url: `${SITE_URL}/opportunities` },
+    { url: `${SITE_URL}/resources` },
     { url: `${SITE_URL}/about` },
     { url: `${SITE_URL}/submit` },
   ];
@@ -106,6 +109,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticPages,
+    ...resources.map(resource => ({ url: `${SITE_URL}/resources/${resource.slug}` })),
     ...exhibitionPages,
     ...galleryPages,
     ...artistPages,
@@ -121,6 +125,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...opportunityTaxonomyPages,
     ...authorPages,
     ...editorialIndex,
+    ...EDITORIAL_CATEGORIES.filter(category => category.id !== "all").map(category => ({ url: `${SITE_URL}${category.href}` })),
     ...editorialSelectionPages,
   ];
 }

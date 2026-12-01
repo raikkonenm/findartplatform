@@ -20,6 +20,7 @@ export function editorialSelectionsForContributor(kind: EditorialContributorKind
     if (selection.kind === "essay" && kind === "author" && matches(selection.author)) return true;
     if (selection.kind === "essay" && kind === "artist" && selection.artistName && matches(selection.artistName)) return true;
     if ((editorialEssayCredits[selection.slug] ?? []).some(credit => credit.entities?.some(entity => entity.kind === kind && matches(entity.name)))) return true;
+    if (selection.kind === "interview") return false;
     if (selection.kind === "artists" && kind === "artist" && selection.selectedArtists.some(artist => matches(artist.artistName))) return true;
     const slugs = selection.kind === "exhibitions" ? selection.exhibitionSlugs
       : selection.kind === "artists" ? selection.selectedArtists.flatMap(artist => artist.featuredExhibitionSlug ? [artist.featuredExhibitionSlug] : [])

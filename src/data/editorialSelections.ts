@@ -4,6 +4,7 @@ import { submittedEditorialEssays } from "./submittedEditorialEssays";
 import type { EditorialCredit } from "./editorialCredits";
 import { OPPORTUNITIES } from "./opportunities";
 import { submittedOpportunitySelections } from "./submittedOpportunitySelections";
+import { artcnomadInterviews } from "./artcnomadInterviews";
 
 // A curated Editorial article that groups existing exhibitions from the
 // FindArt database under a shared theme. Everything except the intro
@@ -88,7 +89,17 @@ export type OpportunityEditorialSelection = EditorialSelectionBase & {
   opportunitySlugs: string[];
 };
 
-export type EditorialSelection = ExhibitionEditorialSelection | ArtistEditorialSelection | EssayEditorialSelection | OpportunityEditorialSelection;
+export type InterviewEditorialSelection = EditorialSelectionBase & {
+  kind: "interview";
+  interviewees: string[];
+  format: "Interview" | "Dialogue";
+  publisher: string;
+  sourceUrl: string;
+  sourcePublishedAtDisplay: string;
+  coverImage: EditorialEssayImage;
+};
+
+export type EditorialSelection = ExhibitionEditorialSelection | ArtistEditorialSelection | EssayEditorialSelection | OpportunityEditorialSelection | InterviewEditorialSelection;
 
 export type EditorialSelectionCardData = {
   slug: string;
@@ -97,9 +108,11 @@ export type EditorialSelectionCardData = {
   kind: EditorialSelection["kind"];
   image: string;
   author?: string;
+  format?: "Interview" | "Dialogue";
 };
 
 export const editorialSelections: EditorialSelection[] = [
+  ...artcnomadInterviews,
   ...submittedOpportunitySelections,
   {
     kind: "opportunities",
@@ -290,13 +303,28 @@ export function getOrderedEditorialSelections(): EditorialSelection[] {
   const followingKenji = ordered.filter(selection => submittedSlugs.has(selection.slug));
   const remaining = ordered.filter(selection => !submittedSlugs.has(selection.slug));
   const kenjiIndex = remaining.findIndex(selection => selection.slug === "critical-essay-on-kenji-sakai");
-  if (kenjiIndex < 0) return ordered;
-  remaining.splice(kenjiIndex + 1, 0, ...followingKenji);
-  return remaining;
+  if (kenjiIndex >= 0) remaining.splice(kenjiIndex + 1, 0, ...followingKenji);
+  const arranged = kenjiIndex >= 0 ? remaining : ordered;
+  const interviews = arranged.filter(selection => selection.kind === "interview");
+  const otherArticles = arranged.filter(selection => selection.kind !== "interview");
+  const mixed: EditorialSelection[] = [];
+  let interviewIndex = 0;
+  let otherIndex = 0;
+  // Stable, evenly spaced formats; keep the order within each group.
+  // Do not shuffle during rendering, so SSR and hydration use the same order.
+  while (interviewIndex < interviews.length || otherIndex < otherArticles.length) {
+    if (interviewIndex < interviews.length && (otherIndex === otherArticles.length ||
+      interviewIndex * otherArticles.length <= otherIndex * interviews.length)) {
+      mixed.push(interviews[interviewIndex++]);
+    } else {
+      mixed.push(otherArticles[otherIndex++]);
+    }
+  }
+  return mixed;
 }
 
 export function getEditorialSelectionCoverImage(selection: EditorialSelection): string | undefined {
-  if (selection.kind === "opportunities") return selection.coverImage.src;
+  if (selection.kind === "opportunities" || selection.kind === "interview") return selection.coverImage.src;
   if (selection.kind === "artists") {
     return getEditorialArtist(selection.coverArtistSlug)?.coverImage.src;
   }
@@ -317,6 +345,7 @@ export function getEditorialSelectionCard(selection: EditorialSelection): Editor
   const image = getEditorialSelectionCoverImage(selection);
   if (!image) return null;
   return { slug: selection.slug, title: selection.title, subtitle: selection.subtitle, kind: selection.kind, image,
+    ...(selection.kind === "interview" ? { format: selection.format } : {}),
     ...(selection.kind === "essay" ? { author: selection.author } : {}) };
 }
 
@@ -328,6 +357,13 @@ export function getEditorialSelectionCards(): EditorialSelectionCardData[] {
 // Validate at build time — a missing exhibition slug should fail loudly
 // rather than render a broken article.
 for (const selection of editorialSelections) {
+  if (selection.kind === "interview") {
+    const source = new URL(selection.sourceUrl);
+    if (source.origin !== "https://www.artcnomad.com" || !source.pathname.startsWith("/interviews/") || !selection.interviewees.length || !selection.coverImage.src) {
+      throw new Error(`Editorial interview "${selection.slug}" has incomplete source information.`);
+    }
+    continue;
+  }
   if (selection.kind === "opportunities") {
     const missing = selection.opportunitySlugs.filter(slug => !OPPORTUNITIES.some(opportunity => opportunity.slug === slug));
     if (missing.length) throw new Error(`Editorial selection "${selection.slug}" references missing opportunities: ${missing.join(", ")}`);

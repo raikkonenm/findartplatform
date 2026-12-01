@@ -16,7 +16,7 @@ export function EditorialSelectionCard({ selection, sizes = "(min-width: 1024px)
             className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]" />
         </div>
         <div className={feed ? "archive-card-copy pt-5" : "pt-3"}>
-          <p className="text-[10px] uppercase tracking-[0.22em] text-neutral-500">{feed || selection.kind !== "essay" ? "Editorial" : "Essay"}</p>
+          <p className="text-[10px] uppercase tracking-[0.22em] text-neutral-500">{feed ? "Editorial" : selection.kind === "interview" ? selection.format ?? "Interview" : selection.kind === "essay" ? "Essay" : selection.kind === "opportunities" ? "Opportunities" : "Selection"}</p>
           <h2 className="editorial-serif mt-2 break-words text-[clamp(0.95rem,1.7vw,1.2rem)] leading-[1.15] tracking-[-0.02em]">{selection.title}</h2>
           <p className={`mt-2 text-[12.5px] leading-[1.5] text-neutral-600 ${feed ? "line-clamp-3" : ""}`}>{selection.subtitle}</p>
         </div>

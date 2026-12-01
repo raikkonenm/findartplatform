@@ -136,11 +136,11 @@ export function MobileNavigationMenu({ inverted = false }: { inverted?: boolean 
                   Exhibitions
                 </Link>
                 <Link
-                  href="/features"
+                  href="/resources"
                   onClick={() => setOpen(false)}
-                  className={pathname.startsWith("/features") ? "font-semibold" : ""}
+                  className={pathname.startsWith("/resources") ? "font-semibold" : ""}
                 >
-                  Features
+                  Resources
                 </Link>
                 <Link
                   href="/opportunities"

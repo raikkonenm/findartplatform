@@ -83,8 +83,14 @@ function jsonLd(slug: string) {
       url: SITE_URL,
     },
     image: absoluteImage ? [absoluteImage] : undefined,
+    ...(selection.kind === "interview" ? {
+      articleSection: "Interviews",
+      isBasedOn: selection.sourceUrl,
+    } : {}),
     mainEntityOfPage: canonical,
-    about: selection.kind === "artists"
+    about: selection.kind === "interview"
+      ? selection.interviewees.map(name => ({ "@type": "Person", name }))
+      : selection.kind === "artists"
       ? selection.selectedArtists.map((artist) => ({
           "@type": "Person",
           name: artist.artistName,
