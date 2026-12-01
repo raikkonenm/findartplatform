@@ -18,6 +18,13 @@ export type EditorialCredit = {
 // full essays to the homepage's client-side feed.
 export const editorialEssayCredits: Record<string, EditorialCredit[]> = {
   ...artcnomadInterviewCredits,
+  "becoming-a-body-of-others-mayari-granados": [
+    { label: "Text", value: "Dr Mayarí Granados", entities: [{ kind: "author", name: "Dr Mayarí Granados" }] },
+    { label: "Artist", value: "Linda Marwan", entities: [{ kind: "artist", name: "Linda Marwan" }] },
+    { label: "Curator", value: "Dr Mayarí Granados", entities: [{ kind: "curator", name: "Dr Mayarí Granados" }] },
+    { label: "Photography", value: "Benno Sattler and Linda Marwan (collective exhibition credit)", entities: [{ kind: "photographer", name: "Benno Sattler" }, { kind: "photographer", name: "Linda Marwan" }] },
+    { label: "Exhibition", value: "Becoming a Body of Others, Robert Koepke Haus, Schieder-Schwalenberg, Germany, 4 October–1 November 2026", entities: [{ kind: "gallery", name: "Robert Koepke Haus" }] },
+  ],
   "alpha-omega-and-dandelions-dayneris-brito": [
     { label: "Text", value: "Dayneris Brito", entities: [{ kind: "author", name: "Dayneris Brito" }] },
     { label: "Photography", value: "Anna Iwanczuk", entities: [{ kind: "photographer", name: "Anna Iwanczuk" }] },

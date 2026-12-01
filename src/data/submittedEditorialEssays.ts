@@ -1,8 +1,10 @@
 import { editorialEssayCredits } from "./editorialCredits";
 import type { EssayEditorialSelection } from "./editorialSelections";
+import { mayariGranadosEssay } from "./mayariGranadosEssay";
 
 // User-supplied essays, author and image credits verified against the submitted materials.
 export const submittedEditorialEssays: EssayEditorialSelection[] = [
+  mayariGranadosEssay,
   {
     "kind": "essay",
     "status": "published",
