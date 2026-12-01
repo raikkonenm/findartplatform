@@ -1,5 +1,8 @@
 "use client";
 
+import { OPPORTUNITIES } from "@/data/opportunities";
+import { getOpenOpportunities, isOpportunityLinkOpen } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -22,12 +25,6 @@ const COLLECT_LATEST: SearchItem[] = [
   { id: "collect-3", section: "collect", title: "Artwork", subtitle: "Collect", href: "/collect", thumb: "/example/3.jpg" },
   { id: "collect-4", section: "collect", title: "Artwork", subtitle: "Collect", href: "/collect", thumb: "/example/4.jpg" },
   { id: "collect-5", section: "collect", title: "Artwork", subtitle: "Collect", href: "/collect", thumb: "/example/5.jpg" },
-];
-
-const OPPORTUNITIES_LATEST: SearchItem[] = [
-  { id: "opp-industra", section: "opportunities", title: "Industra Art Open Call 2027", subtitle: "31 AUG · Brno", href: "/opportunities", thumb: "/banner/blue.webp" },
-  { id: "opp-minsk", section: "opportunities", title: "Culinary Residency", subtitle: "05 SEP · Potsdam", href: "/opportunities", thumb: "/banner/banner1.webp" },
-  { id: "opp-ctm", section: "opportunities", title: "In Listening 2027", subtitle: "06 SEP · Berlin", href: "/opportunities", thumb: "/banner/banner3.webp" },
 ];
 
 const INDEX_LATEST: SearchItem[] = [
@@ -143,6 +140,8 @@ export function MobileGlobalSearch() {
   const [query, setQuery] = useState("");
   const [recent, setRecent] = useState<SearchItem[]>([]);
   const overlayInputRef = useRef<HTMLInputElement>(null);
+  const now = useOpportunityClock();
+  const visibleRecent = recent.filter(item => isOpportunityLinkOpen(item.href, OPPORTUNITIES, now));
 
   useEffect(() => {
     if (!open) return;
@@ -174,10 +173,14 @@ export function MobileGlobalSearch() {
           );
     return {
       collect: filterList(COLLECT_LATEST),
-      opportunities: filterList(OPPORTUNITIES_LATEST),
+      opportunities: filterList(getOpenOpportunities(OPPORTUNITIES, now).map(opportunity => ({
+        id: `opp-${opportunity.slug}`, section: "opportunities", title: opportunity.title,
+        subtitle: `${opportunity.deadline} · ${opportunity.location}`,
+        href: `/opportunities/${opportunity.slug}`, thumb: "/banner/blue.webp",
+      }))).slice(0, 3),
       index: filterList(INDEX_LATEST),
     };
-  }, [query]);
+  }, [query, now]);
 
   const onNavigate = (item: SearchItem) => {
     pushRecent(item);
@@ -224,7 +227,7 @@ export function MobileGlobalSearch() {
           </div>
 
           <div className="scrollbar-none flex-1 overflow-y-auto px-4 pb-10 pt-2">
-            <SectionRow label="Recent" items={recent} onNavigate={onNavigate} />
+            <SectionRow label="Recent" items={visibleRecent} onNavigate={onNavigate} />
             <SectionRow label="Collect" items={filtered.collect} onNavigate={onNavigate} />
             <SectionRow label="Opportunities" items={filtered.opportunities} onNavigate={onNavigate} />
             <SectionRow label="Index" items={filtered.index} onNavigate={onNavigate} />

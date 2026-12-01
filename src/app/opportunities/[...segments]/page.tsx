@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { isOpportunityOpen } from "@/lib/opportunityAvailability";
+
+export const revalidate = 60;
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { OpportunityDetailContent } from "@/components/OpportunityDetailContent";
@@ -93,6 +96,7 @@ export async function generateMetadata({
     title: { absolute: title },
     description,
     alternates: { canonical },
+    robots: isOpportunityOpen(resolved.opportunity) ? undefined : { index: false, follow: true },
     openGraph: { type: "article", url: canonical, title, description },
     twitter: { card: "summary_large_image", title, description },
   };
@@ -106,16 +110,18 @@ export default async function OpportunityRoutePage({
   const { segments } = await params;
   const resolved = resolveRoute(segments);
   if (!resolved) return notFound();
+  // eslint-disable-next-line react-hooks/purity -- ISR captures the server snapshot; the client clock then advances it.
+  const now = Date.now();
 
   if (resolved.type === "taxonomy") {
-    return <OpportunityTaxonomyPage entry={resolved.entry} />;
+    return <OpportunityTaxonomyPage entry={resolved.entry} initialNow={now} />;
   }
 
   return (
     <main className="min-h-screen bg-[var(--background)] pt-[65px] text-[var(--foreground)]">
       <Header />
       <article className="mx-auto max-w-[1120px]">
-        <OpportunityDetailContent opportunity={resolved.opportunity} headingLevel="h1" />
+        <OpportunityDetailContent opportunity={resolved.opportunity} initialNow={now} headingLevel="h1" />
       </article>
     </main>
   );

@@ -1,3 +1,7 @@
+"use client";
+
+import { isOpportunityOpen } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Opportunity } from "@/data/opportunities";
@@ -11,15 +15,20 @@ import {
 
 type OpportunityDetailContentProps = {
   opportunity: Opportunity;
+  initialNow?: number;
   closeButton?: ReactNode;
   headingLevel?: "h1" | "h2";
 };
 
 export function OpportunityDetailContent({
   opportunity,
+  initialNow,
   closeButton,
   headingLevel = "h2",
 }: OpportunityDetailContentProps) {
+  const now = useOpportunityClock(initialNow);
+  const open = now > 0 && isOpportunityOpen(opportunity, now);
+  const upcoming = opportunity.opensAt && now < Date.parse(opportunity.opensAt);
   const Heading = headingLevel;
   const locationParts = opportunityLocationParts(opportunity);
   const isFree = opportunity.applicationFee.trim().toUpperCase() === "FREE";
@@ -35,6 +44,7 @@ export function OpportunityDetailContent({
       <Heading className="editorial-serif max-w-[760px] break-words text-[clamp(1.6rem,5vw,2.2rem)] leading-[1.02] tracking-[-0.035em] md:text-[clamp(2rem,3vw,3rem)] md:leading-[1.02]">
         {opportunityDisplayTitle(opportunity.title)}
       </Heading>
+      {!open && <p role="status" className="mt-6 border-y border-[var(--border)] py-4 text-[14px]">{upcoming ? "Applications are not open yet." : "Applications closed."}</p>}
       <dl className="my-10 grid gap-5 border-y border-[var(--border)] py-6 text-[13px] md:grid-cols-4">
         <div>
           <dt className="mb-2 text-[9px] uppercase tracking-[0.2em] text-neutral-500">
@@ -130,14 +140,14 @@ export function OpportunityDetailContent({
             );
           })}
         </div>
-        <a
+        {open ? <a
           href={opportunity.applyUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="border border-[var(--foreground)] bg-transparent px-8 py-4 text-[11px] font-semibold uppercase tracking-[0.22em] text-[var(--foreground)] transition-opacity hover:opacity-55"
         >
           {opportunity.availability === "closed" || opportunity.availability === "unconfirmed" ? "Programme details" : "Apply"} <ExternalArrowIcon />
-        </a>
+        </a> : <span className="text-[12px] uppercase tracking-[0.14em] text-neutral-500">{upcoming ? "Opening soon" : "Applications closed"}</span>}
       </div>
     </div>
   );

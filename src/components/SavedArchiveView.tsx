@@ -1,5 +1,7 @@
 "use client";
 
+import { isOpportunityOpen } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Exhibition } from "@/data/exhibitions";
@@ -37,6 +39,7 @@ export function SavedArchiveView({
   artworkImages: string[];
 }) {
   const { savedSlugs } = useSavedExhibitions();
+  const now = useOpportunityClock();
   const [selectedCategory, setSelectedCategory] = useState<SavedCategory | null>(null);
   const artworks = useMemo(() => buildCollectArtworks(artworkImages), [artworkImages]);
 
@@ -44,7 +47,7 @@ export function SavedArchiveView({
   const savedEditorial = artists.filter((artist) => savedSlugs.has(editorialSavedKey(artist.slug)));
   const savedArtworks = artworks.filter((artwork) => savedSlugs.has(artworkSavedKey(artwork.src)));
   const savedOpportunities: Opportunity[] = OPPORTUNITIES.filter((opportunity) =>
-    savedSlugs.has(opportunitySavedKey(opportunity.slug)),
+    savedSlugs.has(opportunitySavedKey(opportunity.slug)) && isOpportunityOpen(opportunity, now),
   );
   const defaultCategory: SavedCategory = savedExhibitions.length
     ? "exhibitions"

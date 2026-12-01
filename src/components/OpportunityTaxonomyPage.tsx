@@ -1,3 +1,7 @@
+"use client";
+
+import { getOpenOpportunities } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import type { OpportunityTaxonomyEntry } from "@/lib/opportunityTaxonomy";
@@ -13,7 +17,9 @@ import {
 const LIST_ROW_COLS =
   "md:grid-cols-[minmax(0,2.4fr)_110px_110px_minmax(0,1.1fr)_minmax(0,1.3fr)_120px]";
 
-export function OpportunityTaxonomyPage({ entry }: { entry: OpportunityTaxonomyEntry }) {
+export function OpportunityTaxonomyPage({ entry, initialNow }: { entry: OpportunityTaxonomyEntry; initialNow: number }) {
+  const now = useOpportunityClock(initialNow);
+  const opportunities = getOpenOpportunities(entry.opportunities, now);
   return (
     <main className="min-h-screen bg-[var(--background)] pt-[65px] text-[var(--foreground)]">
       <Header />
@@ -26,8 +32,8 @@ export function OpportunityTaxonomyPage({ entry }: { entry: OpportunityTaxonomyE
             {entry.heading}
           </h1>
           <p className="mt-4 text-[13px] uppercase tracking-[0.24em] text-neutral-500">
-            {entry.opportunities.length}{" "}
-            {entry.opportunities.length === 1 ? "OPPORTUNITY" : "OPPORTUNITIES"}
+            {opportunities.length}{" "}
+            {opportunities.length === 1 ? "OPPORTUNITY" : "OPPORTUNITIES"}
           </p>
 
           <div className="mt-10">
@@ -41,7 +47,7 @@ export function OpportunityTaxonomyPage({ entry }: { entry: OpportunityTaxonomyE
               <span>For</span>
               <span>Application Fee</span>
             </div>
-            {entry.opportunities.map((opportunity) => {
+            {opportunities.map((opportunity) => {
               const primaryType = opportunityPrimaryType(opportunity);
               const locationParts = opportunityLocationParts(opportunity);
               return (

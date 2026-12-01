@@ -1,4 +1,7 @@
 import type { MetadataRoute } from "next";
+import { getOpenOpportunities, isOpportunityOpen } from "@/lib/opportunityAvailability";
+
+export const revalidate = 60;
 import { exhibitions } from "@/data/exhibitions";
 import { editorialArtists } from "@/data/editorial";
 import { editorialSelections } from "@/data/editorialSelections";
@@ -34,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/exhibitions` },
     { url: `${SITE_URL}/opportunities` },
     { url: `${SITE_URL}/resources` },
+    { url: `${SITE_URL}/index` },
     { url: `${SITE_URL}/about` },
     { url: `${SITE_URL}/submit` },
   ];
@@ -87,10 +91,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Opportunity detail pages and standalone canonical taxonomies. Legacy
   // /opportunities/location/* URLs redirect and are intentionally omitted.
-  const opportunityPages = OPPORTUNITIES.map((opportunity) => ({
+  const opportunityPages = getOpenOpportunities(OPPORTUNITIES).map((opportunity) => ({
     url: `${SITE_URL}${opportunityUrl(opportunity)}`,
   }));
-  const opportunityTaxonomyPages = allOpportunityTaxonomyEntries().map((entry) => ({
+  const opportunityTaxonomyPages = allOpportunityTaxonomyEntries().filter(entry => entry.opportunities.some(opportunity => isOpportunityOpen(opportunity))).map((entry) => ({
     url: `${SITE_URL}${entry.path}`,
   }));
 

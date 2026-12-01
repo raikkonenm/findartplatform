@@ -2,6 +2,8 @@
 // server-only helpers (opportunityLocations, generateStaticParams) can
 // consume the same data. Must stay a plain (non-"use client") module.
 
+import { ORGANIZER_OPPORTUNITIES } from "./organizerOpportunities";
+
 export type Opportunity = {
   slug: string;
   organizer: string;
@@ -10,6 +12,7 @@ export type Opportunity = {
   deadlineDate: string;
   deadlineAt?: string; // Exact organizer deadline, when documented.
   deadlineTimeZone?: string;
+  opensAt?: string; // Scheduled opening, with an explicit UTC offset.
   location: string;
   audience: string;
   audiences: string[];
@@ -3880,7 +3883,7 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
     ],
     applyUrl: "https://bernheim.slideroom.com/#/login/program/91457/KgcqN2GQZJ",
   },
-  // --- ArtRabbit refresh 2026-11-01: 23 new residencies, prizes, jobs and open calls not already in the list ---
+  // --- Organiser calls checked 2026-11-01: 23 new residencies, prizes, jobs and open calls not already in the list ---
   {
     slug: "cica-11th-new-media-art-2026", organizer: "CICA Museum", title: "11th CICA New Media Art Conference & Exhibitions 2026",
     deadline: "4 November 2026", deadlineDate: "2026-11-04", location: "Gimpo, South Korea",
@@ -3912,8 +3915,10 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
     applyUrl: "https://estnordest.org/en/artist-residency/artist-residency-regular/",
   },
   {
+    deadlineTimeZone: "Asia/Riyadh",
+    deadlineAt: "2026-12-06T23:59:00+03:00",
     slug: "tuwaiq-sculpture-2027", organizer: "Riyadh Art", title: "Tuwaiq Sculpture 2027 — Open Call for Artists",
-    deadline: "8 November 2026", deadlineDate: "2026-11-08", location: "Riyadh, Saudi Arabia",
+    deadline: "6 December 2026, 23:59 GMT+3", deadlineDate: "2026-12-06", location: "Riyadh, Saudi Arabia",
     audience: "Sculptors with ≥3 years of professional practice, 3+ completed sculptural commissions and public exhibition experience; from Saudi Arabia and abroad",
     audiences: ["Individual artists", "Mid-career / established artists"], type: ["Open Calls", "Commissions"],
     fields: ["Sculpture", "Public Art"], rewards: ["Funding", "Travel", "Accommodation", "Production"],
@@ -4903,13 +4908,15 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
   },
   // --- User curated batch 2026-11-09: 4 further prizes/awards/commissions ---
   {
+    deadlineTimeZone: "Europe/London",
+    deadlineAt: "2026-12-01T22:00:00Z",
     slug: "npg-herbert-smith-freehills-kramer-portrait-award-2027", organizer: "National Portrait Gallery (Herbert Smith Freehills Kramer)",
     title: "Herbert Smith Freehills Kramer Portrait Award 2027",
-    deadline: "1 December 2026", deadlineDate: "2026-12-01", location: "London, United Kingdom",
+    deadline: "1 December 2026, 22:00 UK time", deadlineDate: "2026-12-01", location: "London, United Kingdom",
     audience: "Artists aged 18+ worldwide working in painting, specifically contemporary portraiture; works painted from life or photographic reference in the last year",
     audiences: ["Individual artists"], type: ["Awards & Prizes", "Exhibitions", "Open Calls"],
     fields: ["Painting", "Portrait"], rewards: ["Cash Prize", "Exhibition"],
-    rewardSummary: "£35,000 First Prize + NPG exhibition", applicationFee: "See website",
+    rewardSummary: "£35,000 First Prize + NPG exhibition", applicationFee: "£40; concessions and exemptions available",
     tags: ["PRIZE", "PORTRAIT", "PAINTING", "LONDON"],
     intro: ["The Herbert Smith Freehills Kramer Portrait Award is one of the most prestigious international portrait painting prizes, culminating in an annual exhibition at the National Portrait Gallery in London. The 2027 edition offers a £35,000 First Prize plus commission opportunities and additional awards."],
     sections: [
@@ -4969,7 +4976,7 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
   },
 ];
 
-type ArtRabbitKind =
+type ImportedOpportunityKind =
   | "open-call"
   | "residency"
   | "grant"
@@ -4980,8 +4987,8 @@ type ArtRabbitKind =
   | "fellowship"
   | "development";
 
-const ART_RABBIT_PROFILES: Record<
-  ArtRabbitKind,
+const IMPORTED_OPPORTUNITY_PROFILES: Record<
+  ImportedOpportunityKind,
   Pick<Opportunity, "type" | "fields" | "rewards" | "tags">
 > = {
   "open-call": {
@@ -5040,12 +5047,13 @@ const ART_RABBIT_PROFILES: Record<
   },
 };
 
-function artRabbitOpportunity(
+function importedOpportunity(
   input: Pick<
     Opportunity,
     "slug" | "organizer" | "title" | "deadline" | "deadlineDate" | "location" | "audience" | "intro" | "applyUrl"
   > & {
-    kind: ArtRabbitKind;
+    kind: ImportedOpportunityKind;
+    availability?: Opportunity["availability"];
     audiences?: string[];
     applicationFee?: string;
     rewardSummary?: string;
@@ -5053,13 +5061,14 @@ function artRabbitOpportunity(
     fields?: string[];
   },
 ): Opportunity {
-  const profile = ART_RABBIT_PROFILES[input.kind];
+  const profile = IMPORTED_OPPORTUNITY_PROFILES[input.kind];
   return {
     slug: input.slug,
     organizer: input.organizer,
     title: input.title,
     deadline: input.deadline,
     deadlineDate: input.deadlineDate,
+    availability: input.availability,
     location: input.location,
     audience: input.audience,
     audiences: input.audiences ?? ["Individual artists"],
@@ -5084,27 +5093,27 @@ function artRabbitOpportunity(
   };
 }
 
-// Public opportunities sourced from ArtRabbit's Artist Opportunities index on
-// 23 August 2026. Existing matching records above are intentionally excluded.
-const ART_RABBIT_OPPORTUNITIES: Opportunity[] = [
-  artRabbitOpportunity({ slug: "francois-daulte-research-grant-2026", organizer: "Fabre Museum", title: "François Daulte Research Grant 2026", deadline: "30 November 2026", deadlineDate: "2026-11-30", location: "Montpellier, France", audience: "Postdoctoral researchers working in art history and related fields", kind: "grant", tags: ["RESEARCH", "ART HISTORY"], fields: ["Research", "Writing"], rewardSummary: "€10,000 research grant", applicationFee: "FREE", intro: ["The Fabre Museum supports original postdoctoral art-historical research engaging its collections and archives."], applyUrl: "https://www.museefabre.fr/appel-candidature-bourse-francois-daulte" }),
-  artRabbitOpportunity({ slug: "saikoneon-artist-residence-2026", organizer: "SAIKONEON", title: "SAIKONEON Artist-in-Residence 2026", deadline: "1 December 2026", deadlineDate: "2026-12-01", location: "Yamanashi, Japan", audience: "Individuals and groups across visual art, design, literature, performance, music and manga", audiences: ["Individual artists", "Collectives / groups"], kind: "residency", tags: ["ASIA", "INTERDISCIPLINARY"], applicationFee: "See website", intro: ["A year-round residency near Lake Saiko and Mount Fuji supporting research, creation and exchange across disciplines."], applyUrl: "https://saikoneon.com/apply/" }),
-  artRabbitOpportunity({ slug: "global-open-call-season-4-belonging", organizer: "Art Coordinate", title: "Global open call- Season 4 Belonging", deadline: "1 December 2026", deadlineDate: "2026-12-01", location: "International", audience: "Teenagers aged 13–17 working across art, culture and innovation", kind: "prize", tags: ["YOUTH", "EDUCATION", "PERFORMANCE"], fields: ["Visual Arts", "Performance", "Digital"], intro: ["An international open call around belonging for young artists, with education, workshops, exhibitions, awards and public dialogue."], applyUrl: "https://teenartawards.com/" }),
-  artRabbitOpportunity({ slug: "future-focus-artist-call-out-2026", organizer: "Positive Life Workshops CIC", title: "Artist Call-Out: Future Focus", deadline: "20 December 2026", deadlineDate: "2026-12-20", location: "St Helens, United Kingdom", audience: "Artists and community groups able to lead inclusive creative workshops", audiences: ["Individual artists", "Collectives / groups"], kind: "collaboration", tags: ["COMMUNITY", "SOCIAL PRACTICE"], fields: ["Social Practice", "Interdisciplinary"], rewardSummary: "£750 for three sessions", intro: ["Positive Life Workshops seeks artists to lead creative workshops exploring wellbeing, resilience and community connection."], applyUrl: "https://forms.gle/StgcyHH92Ut2asxP9" }),
-  artRabbitOpportunity({ slug: "nars-international-residency-2026", organizer: "NARS Foundation", title: "NARS International Residency Program", deadline: "31 December 2026", deadlineDate: "2026-12-31", location: "Brooklyn, United States", audience: "Emerging and mid-career artists working in any discipline", kind: "residency", tags: ["STUDIO SPACE", "MENTORSHIP", "EXHIBITION"], rewardSummary: "Studio, curatorial support and public programming", applicationFee: "US$35", intro: ["NARS Foundation offers three-, six- and twelve-month residencies with studio access, studio visits and an international artistic community."], applyUrl: "https://www.narsfoundation.org/residencies" }),
-  artRabbitOpportunity({ slug: "nicola-arts-open-call-2026", organizer: "NICOLA Arts", title: "Open Call for Artists", deadline: "31 December 2026", deadlineDate: "2026-12-31", location: "United Kingdom", audience: "Artists and creatives proposing workshops, talks, performances, readings and participatory events", kind: "open-call", tags: ["COMMUNITY", "PERFORMANCE", "WORKSHOPS"], fields: ["Performance", "Social Practice"], intro: ["NICOLA Arts invites proposals for intimate creative and participatory events in its gallery space."], applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScIAvU10bkVmU6kS3BBxELNpqLby-dbD_PwSxKE5dhiEi-mIw/viewform?usp=publish-editor" }),
+// Additional organiser calls. Existing matching records above are excluded.
+const IMPORTED_OPPORTUNITIES: Opportunity[] = [
+  importedOpportunity({ slug: "francois-daulte-research-grant-2026", organizer: "Fabre Museum", title: "François Daulte Research Grant 2026", deadline: "30 November 2026", deadlineDate: "2026-11-30", location: "Montpellier, France", audience: "Postdoctoral researchers working in art history and related fields", kind: "grant", tags: ["RESEARCH", "ART HISTORY"], fields: ["Research", "Writing"], rewardSummary: "€10,000 research grant", applicationFee: "FREE", intro: ["The Fabre Museum supports original postdoctoral art-historical research engaging its collections and archives."], applyUrl: "https://www.museefabre.fr/appel-candidature-bourse-francois-daulte" }),
+  importedOpportunity({
+    availability: "rolling", slug: "saikoneon-artist-residence-2026", organizer: "SAIKONEON", title: "SAIKONEON Artist-in-Residence 2026", deadline: "Rolling applications throughout the year", deadlineDate: "", location: "Yamanashi, Japan", audience: "Individuals and groups across visual art, design, literature, performance, music and manga", audiences: ["Individual artists", "Collectives / groups"], kind: "residency", tags: ["ASIA", "INTERDISCIPLINARY"], applicationFee: "See website", intro: ["A year-round residency near Lake Saiko and Mount Fuji supporting research, creation and exchange across disciplines."], applyUrl: "https://saikoneon.com/apply/" }),
+  importedOpportunity({ slug: "global-open-call-season-4-belonging", organizer: "Art Coordinate", title: "Global open call- Season 4 Belonging", deadline: "1 December 2026", deadlineDate: "2026-12-01", location: "International", audience: "Teenagers aged 13–17 working across art, culture and innovation", kind: "prize", tags: ["YOUTH", "EDUCATION", "PERFORMANCE"], fields: ["Visual Arts", "Performance", "Digital"], intro: ["An international open call around belonging for young artists, with education, workshops, exhibitions, awards and public dialogue."], applyUrl: "https://teenartawards.com/" }),
+  importedOpportunity({ slug: "future-focus-artist-call-out-2026", organizer: "Positive Life Workshops CIC", title: "Artist Call-Out: Future Focus", deadline: "20 December 2026", deadlineDate: "2026-12-20", location: "St Helens, United Kingdom", audience: "Artists and community groups able to lead inclusive creative workshops", audiences: ["Individual artists", "Collectives / groups"], kind: "collaboration", tags: ["COMMUNITY", "SOCIAL PRACTICE"], fields: ["Social Practice", "Interdisciplinary"], rewardSummary: "£750 for three sessions", intro: ["Positive Life Workshops seeks artists to lead creative workshops exploring wellbeing, resilience and community connection."], applyUrl: "https://forms.gle/StgcyHH92Ut2asxP9" }),
+  importedOpportunity({ slug: "nars-international-residency-2026", organizer: "NARS Foundation", title: "NARS International Residency Program", deadline: "31 December 2026", deadlineDate: "2026-12-31", location: "Brooklyn, United States", audience: "Emerging and mid-career artists working in any discipline", kind: "residency", tags: ["STUDIO SPACE", "MENTORSHIP", "EXHIBITION"], rewardSummary: "Studio, curatorial support and public programming", applicationFee: "US$35", intro: ["NARS Foundation offers three-, six- and twelve-month residencies with studio access, studio visits and an international artistic community."], applyUrl: "https://www.narsfoundation.org/residencies" }),
+  importedOpportunity({ slug: "nicola-arts-open-call-2026", organizer: "NICOLA Arts", title: "Open Call for Artists", deadline: "31 December 2026", deadlineDate: "2026-12-31", location: "United Kingdom", audience: "Artists and creatives proposing workshops, talks, performances, readings and participatory events", kind: "open-call", tags: ["COMMUNITY", "PERFORMANCE", "WORKSHOPS"], fields: ["Performance", "Social Practice"], intro: ["NICOLA Arts invites proposals for intimate creative and participatory events in its gallery space."], applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScIAvU10bkVmU6kS3BBxELNpqLby-dbD_PwSxKE5dhiEi-mIw/viewform?usp=publish-editor" }),
   // Pollock-Krasner accepts applications year-round — there is no fixed
-  // submission deadline per the foundation's own `how-to-apply` page. The
-  // deadlineDate is set to end of 2027 so the entry stays in the active
-  // feed without claiming a specific due date.
-  artRabbitOpportunity({ slug: "pollock-krasner-artist-grants", organizer: "Pollock-Krasner Foundation", title: "Pollock-Krasner Foundation Artist Grants", deadline: "Rolling applications — no fixed deadline", deadlineDate: "2027-12-31", location: "International", audience: "Professional visual artists working in painting, sculpture or works on paper with an active exhibition record", kind: "grant", tags: ["PAINTING", "SCULPTURE", "FUNDING", "ROLLING"], fields: ["Painting", "Sculpture"], rewardSummary: "Grants up to $50,000", applicationFee: "FREE", intro: ["Pollock-Krasner Foundation provides unrestricted grants for professional visual artists' materials, studios, exhibitions and living expenses. Applications are accepted on a rolling basis throughout the year — there is no fixed submission deadline."], applyUrl: "https://www.pkf.org/how-to-apply/" }),
-  artRabbitOpportunity({ slug: "revart-artist-interview-2026", organizer: "RevArt", title: "RevArt Artist Interview 2026", deadline: "31 December 2026", deadlineDate: "2026-12-31", location: "Online", audience: "Artists of all backgrounds and career stages", kind: "collaboration", tags: ["PUBLICATION", "EDITORIAL"], fields: ["Writing", "Visual Arts"], rewardSummary: "Featured interview and promotion", intro: ["RevArt invites artists to share their creative journeys through a featured interview on its website, newsletter and social channels."], applyUrl: "https://airtable.com/appVBqyF9L6JTM6EI/pagh1TfE1JhIXQEjV/form" }),
-  artRabbitOpportunity({ slug: "international-mute-photo-festival-2027", organizer: "Photonisos Arts & Culture NPO", title: "International Mute Photo Festival", deadline: "30 April 2027", deadlineDate: "2027-04-30", location: "Europe", audience: "Photographers worldwide working with children's thermal print cameras", kind: "open-call", tags: ["PHOTOGRAPHY", "EXHIBITION"], fields: ["Photography"], intro: ["The first International Mute Photo Festival invites photographic series made exclusively with children's thermal print cameras under the theme Nature ate the pixels."], applyUrl: "https://linktr.ee/mutephotofestival" }),
-  // --- ArtRabbit ingest batch 2026-09-11 (7 new records from artist-opportunities index) ---
-  // --- ArtRabbit ingest batch 2 (13 records, Sep 28 – Oct 31 2026 deadlines) ---
+  // submission deadline per the foundation's own `how-to-apply` page.
+  importedOpportunity({
+    availability: "rolling", slug: "pollock-krasner-artist-grants", organizer: "Pollock-Krasner Foundation", title: "Pollock-Krasner Foundation Artist Grants", deadline: "Rolling applications — no fixed deadline", deadlineDate: "", location: "International", audience: "Professional visual artists working in painting, sculpture or works on paper with an active exhibition record", kind: "grant", tags: ["PAINTING", "SCULPTURE", "FUNDING", "ROLLING"], fields: ["Painting", "Sculpture"], rewardSummary: "Grants up to $50,000", applicationFee: "FREE", intro: ["Pollock-Krasner Foundation provides unrestricted grants for professional visual artists' materials, studios, exhibitions and living expenses. Applications are accepted on a rolling basis throughout the year — there is no fixed submission deadline."], applyUrl: "https://www.pkf.org/how-to-apply/" }),
+  importedOpportunity({ slug: "revart-artist-interview-2026", organizer: "RevArt", title: "RevArt Artist Interview 2026", deadline: "31 December 2026", deadlineDate: "2026-12-31", location: "Online", audience: "Artists of all backgrounds and career stages", kind: "collaboration", tags: ["PUBLICATION", "EDITORIAL"], fields: ["Writing", "Visual Arts"], rewardSummary: "Featured interview and promotion", intro: ["RevArt invites artists to share their creative journeys through a featured interview on its website, newsletter and social channels."], applyUrl: "https://airtable.com/appVBqyF9L6JTM6EI/pagh1TfE1JhIXQEjV/form" }),
+  importedOpportunity({ slug: "international-mute-photo-festival-2027", organizer: "Photonisos Arts & Culture NPO", title: "International Mute Photo Festival", deadline: "30 April 2027", deadlineDate: "2027-04-30", location: "Europe", audience: "Photographers worldwide working with children's thermal print cameras", kind: "open-call", tags: ["PHOTOGRAPHY", "EXHIBITION"], fields: ["Photography"], intro: ["The first International Mute Photo Festival invites photographic series made exclusively with children's thermal print cameras under the theme Nature ate the pixels."], applyUrl: "https://linktr.ee/mutephotofestival" }),
+  // --- Additional organiser batch 2026-09-11 (7 new records from artist-opportunities index) ---
+  // --- Additional organiser batch 2 (13 records, Sep 28 – Oct 31 2026 deadlines) ---
 ];
 
 export const OPPORTUNITIES: Opportunity[] = [
   ...CURATED_OPPORTUNITIES,
-  ...ART_RABBIT_OPPORTUNITIES,
+  ...IMPORTED_OPPORTUNITIES,
+  ...ORGANIZER_OPPORTUNITIES,
 ];

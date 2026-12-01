@@ -1,10 +1,11 @@
 "use client";
 
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo } from "react";
 import { OPPORTUNITIES, type Opportunity } from "@/data/opportunities";
-import { getLatestOpportunities, opportunityToday } from "@/lib/latestOpportunities";
+import { getLatestOpportunities } from "@/lib/latestOpportunities";
 import {
   opportunityDeadlineLabel,
   opportunityDisplayTitle,
@@ -13,25 +14,14 @@ import {
 } from "@/lib/opportunityTaxonomy";
 import { OpportunityDetail } from "./OpportunityDetail";
 
-export function LatestOpportunities({ initialToday, mobilePreview = false }: { initialToday: string; mobilePreview?: boolean }) {
-  const [today, setToday] = useState(initialToday);
+export function LatestOpportunities({ initialNow, mobilePreview = false }: { initialNow: number; mobilePreview?: boolean }) {
+  const now = useOpportunityClock(initialNow);
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const selectedSlug = searchParams.get("opp");
   const selectedOpportunity = OPPORTUNITIES.find((opportunity) => opportunity.slug === selectedSlug);
-  const opportunities = useMemo(() => getLatestOpportunities(today).slice(0, mobilePreview ? 3 : 4), [today, mobilePreview]);
-
-  useEffect(() => {
-    const refresh = () => setToday(opportunityToday());
-    refresh();
-    const interval = window.setInterval(refresh, 60_000);
-    window.addEventListener("focus", refresh);
-    return () => {
-      window.clearInterval(interval);
-      window.removeEventListener("focus", refresh);
-    };
-  }, []);
+  const opportunities = useMemo(() => getLatestOpportunities(now).slice(0, mobilePreview ? 3 : 4), [now, mobilePreview]);
 
   // Use the archive's shareable ?opp=slug convention on the current feed.
   const openOpportunity = useCallback((opportunity: Opportunity | null) => {
@@ -69,7 +59,7 @@ export function LatestOpportunities({ initialToday, mobilePreview = false }: { i
                   <div className="mt-2 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1 text-neutral-500">
                     <p className="text-[10px] uppercase leading-[1.4] tracking-[0.16em]">{opportunityPrimaryTypeLabel(opportunity)}</p>
                     <time dateTime={opportunity.deadlineDate} aria-label={`Deadline: ${opportunity.deadline}`} className="ml-auto text-[11px] uppercase leading-[1.4]">
-                      {opportunityDeadlineLabel(opportunity.deadlineDate).split(" ").slice(0, 2).join(" ").toUpperCase()}
+                      {(opportunity.deadlineDate ? opportunityDeadlineLabel(opportunity.deadlineDate) : opportunity.deadline).split(" ").slice(0, 2).join(" ").toUpperCase()}
                     </time>
                   </div>
                 ) : (
@@ -77,7 +67,7 @@ export function LatestOpportunities({ initialToday, mobilePreview = false }: { i
                     <p className="mt-1 text-[9px] uppercase leading-[1.4] tracking-[0.18em] text-neutral-500">{opportunityPrimaryTypeLabel(opportunity)}</p>
                     <div className="mt-1.5 flex flex-wrap justify-between gap-x-3 gap-y-1 text-[11px] leading-[1.4] text-neutral-500">
                       <span className="min-w-0 break-words">{opportunity.location}</span>
-                      <time dateTime={opportunity.deadlineDate} className="ml-auto shrink-0">{opportunityDeadlineLabel(opportunity.deadlineDate)}</time>
+                      <time dateTime={opportunity.deadlineDate} className="ml-auto shrink-0">{(opportunity.deadlineDate ? opportunityDeadlineLabel(opportunity.deadlineDate) : opportunity.deadline)}</time>
                     </div>
                   </>
                 )}

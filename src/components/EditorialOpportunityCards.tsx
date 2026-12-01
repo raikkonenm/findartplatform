@@ -1,11 +1,16 @@
 "use client";
 
+import { getOpenOpportunities } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
+import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import type { Opportunity } from "@/data/opportunities";
 import { OpportunityDetailContent } from "./OpportunityDetailContent";
 import { opportunityDisplayTitle } from "@/lib/opportunityTaxonomy";
 
-export function EditorialOpportunityCards({ opportunities }: { opportunities: Opportunity[] }) {
+export function EditorialOpportunityCards({ opportunities, initialNow }: { opportunities: Opportunity[]; initialNow?: number }) {
+  const now = useOpportunityClock(initialNow);
+  const openOpportunities = getOpenOpportunities(opportunities, now);
   const dialog = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const [selected, setSelected] = useState<Opportunity | null>(null);
@@ -28,9 +33,10 @@ export function EditorialOpportunityCards({ opportunities }: { opportunities: Op
 
   return (
     <section aria-labelledby={titleId} className="min-w-0">
-      <h2 id={titleId} className="text-[14px] uppercase tracking-[0.2em]">Explore the {opportunities.length} programmes</h2>
+      <h2 id={titleId} className="text-[14px] uppercase tracking-[0.2em]">Explore the {openOpportunities.length} open programmes</h2>
+      {openOpportunities.length === 0 && <p className="mt-5 text-[14px] text-neutral-600">Applications for this selection have closed. <Link href="/opportunities" className="underline underline-offset-4">Browse current opportunities</Link>.</p>}
       <ol className="mt-5 space-y-4">
-        {opportunities.map(opportunity => (
+        {openOpportunities.map(opportunity => (
           <li key={opportunity.slug} className="min-w-0">
             <a href={`/opportunities/${opportunity.slug}`} data-opportunity={opportunity.slug} onClick={event => {
               if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -62,8 +68,7 @@ export function EditorialOpportunityCards({ opportunities }: { opportunities: Op
         }
       }} onClick={event => { if (event.target === event.currentTarget) setSelected(null); }} className="fixed inset-0 m-0 h-[100dvh] max-h-none w-screen max-w-none bg-transparent p-0 text-[var(--foreground)] backdrop:bg-black/25">
         {selected && <aside className="ml-auto h-full w-full overflow-y-auto overscroll-contain bg-[var(--background)] text-[var(--foreground)] shadow-[-12px_0_35px_rgba(0,0,0,0.12)] md:w-[72vw] lg:w-[62vw] lg:max-w-[1050px]">
-          {selected.availability === "closed" && <p role="status" className="border-b border-neutral-200 px-5 py-4 text-[14px] md:px-10 lg:px-14">Applications closed. Deadline: {selected.deadline}.</p>}
-          <OpportunityDetailContent opportunity={selected} closeButton={<button type="button" aria-label="Close opportunity" onClick={() => setSelected(null)} className="flex h-11 w-11 shrink-0 items-center justify-center text-[28px] leading-none hover:opacity-60">×</button>} />
+          <OpportunityDetailContent opportunity={selected} initialNow={now} closeButton={<button type="button" aria-label="Close opportunity" onClick={() => setSelected(null)} className="flex h-11 w-11 shrink-0 items-center justify-center text-[28px] leading-none hover:opacity-60">×</button>} />
         </aside>}
       </dialog>
     </section>

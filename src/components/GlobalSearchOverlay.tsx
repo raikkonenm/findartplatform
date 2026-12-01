@@ -1,5 +1,7 @@
 "use client";
 
+import { isOpportunityLinkOpen } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { exhibitions } from "@/data/exhibitions";
@@ -104,6 +106,8 @@ export function GlobalSearchOverlay() {
   const [query, setQuery] = useState("");
   const [recent, setRecent] = useState<SearchItem[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
+  const now = useOpportunityClock();
+  const visibleRecent = recent.filter(item => isOpportunityLinkOpen(item.href, OPPORTUNITIES, now));
 
   useEffect(() => {
     if (!open) return;
@@ -196,10 +200,10 @@ export function GlobalSearchOverlay() {
     if (!q) return null;
     const matches = fullIndex.filter((item) => {
       const pool = `${item.title} ${item.subtitle} ${item.haystack ?? ""}`.toLowerCase();
-      return pool.includes(q);
+      return pool.includes(q) && isOpportunityLinkOpen(item.href, OPPORTUNITIES, now);
     });
     return matches.slice(0, 60);
-  }, [query, fullIndex]);
+  }, [query, fullIndex, now]);
 
   const onNavigate = (item: SearchItem) => {
     pushRecent(item);
@@ -249,19 +253,19 @@ export function GlobalSearchOverlay() {
         <div className="scrollbar-none flex-1 overflow-y-auto px-5 pb-6 pt-2">
           {results === null ? (
             <>
-              {recent.length > 0 && (
+              {visibleRecent.length > 0 && (
                 <section className="mt-4">
                   <p className="mb-2 text-[10px] uppercase tracking-[0.24em] text-neutral-500">
                     Recent
                   </p>
                   <div>
-                    {recent.map((item) => (
+                    {visibleRecent.map((item) => (
                       <ResultRow key={item.id} item={item} onNavigate={() => onNavigate(item)} />
                     ))}
                   </div>
                 </section>
               )}
-              {recent.length === 0 && (
+              {visibleRecent.length === 0 && (
                 <p className="mt-10 text-center text-[12px] text-neutral-400">
                   Start typing to search exhibitions, features, opportunities and the index.
                 </p>

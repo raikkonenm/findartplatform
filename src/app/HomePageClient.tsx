@@ -1060,14 +1060,14 @@ export default function HomePageClient({
   showFeaturedBanners = true,
   showEditorialPromo = true,
   initialDensity,
-  opportunitiesToday,
+  opportunitiesNow,
   editorialCards,
 }: {
   initialIsMobile: boolean;
   showFeaturedBanners?: boolean;
   showEditorialPromo?: boolean;
   initialDensity?: MasonryDensity;
-  opportunitiesToday?: string;
+  opportunitiesNow?: number;
   editorialCards?: EditorialSelectionCardData[];
 }) {
   const router = useRouter();
@@ -1253,7 +1253,7 @@ export default function HomePageClient({
             <Link href="/editorial" className={navLinkClass("/editorial")}>
               EDITORIAL
             </Link>
-            <Link href="/directory" className={navLinkClass("/directory")}>
+            <Link href="/index" className={navLinkClass("/index")}>
               INDEX
             </Link>
             <Link
@@ -1445,9 +1445,9 @@ export default function HomePageClient({
             interleavedArtists={showFeaturedBanners ? editorialArtists : undefined}
             interleavedEditorials={showFeaturedBanners ? editorialCards : undefined}
             pinSubmitAd={showFeaturedBanners}
-            latestOpportunities={opportunitiesToday ? (isMobile) => (
+            latestOpportunities={opportunitiesNow ? (isMobile) => (
               <Suspense fallback={null}>
-                <LatestOpportunities initialToday={opportunitiesToday} mobilePreview={isMobile} />
+                <LatestOpportunities initialNow={opportunitiesNow} mobilePreview={isMobile} />
               </Suspense>
             ) : undefined}
             // Cut SSR DOM from ~220 <img> to ~50 — the rest stream in via

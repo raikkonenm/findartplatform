@@ -1,6 +1,5 @@
 import { headers } from "next/headers";
 import HomePageClient from "./HomePageClient";
-import { opportunityToday } from "@/lib/latestOpportunities";
 import { getEditorialSelectionCards } from "@/data/editorialSelections";
 
 // Coarse UA-based viewport hint. Used only to seed the initial
@@ -17,5 +16,7 @@ function isMobileUserAgent(ua: string): boolean {
 export default async function HomePage() {
   const userAgent = (await headers()).get("user-agent") ?? "";
   const initialIsMobile = isMobileUserAgent(userAgent);
-  return <HomePageClient initialIsMobile={initialIsMobile} opportunitiesToday={opportunityToday()} editorialCards={getEditorialSelectionCards()} />;
+  // eslint-disable-next-line react-hooks/purity -- Server request timestamp passed to the live opportunity list.
+  const opportunitiesNow = Date.now();
+  return <HomePageClient initialIsMobile={initialIsMobile} opportunitiesNow={opportunitiesNow} editorialCards={getEditorialSelectionCards()} />;
 }

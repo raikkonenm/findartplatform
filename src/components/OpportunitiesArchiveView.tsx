@@ -1,5 +1,7 @@
 ﻿"use client";
 
+import { getOpenOpportunities, isOpportunityOpen } from "@/lib/opportunityAvailability";
+import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -45,7 +47,7 @@ function renderLocationLinks(opportunity: Opportunity, stopRowClick = false) {
 }
 
 const FILTERS = {
-  type: ["Types", "Residencies", "Awards & Prizes", "Calls for Curators", "Collaborations", "Commissions", "Education", "Grants & Stipends", "Jobs", "Open Calls"],
+  type: ["Types", "Residencies", "Awards & Prizes", "Calls for Curators", "Collaborations", "Commissions", "Education", "Exhibitions", "Grants & Stipends", "Jobs", "Open Calls"],
   field: ["All fields", "Applied Arts", "Architecture", "Curating", "Dance", "Design", "Digital", "Drawing", "Education", "Fashion", "Film", "Installation", "Interdisciplinary", "Painting", "Performance", "Photography", "Printmaking", "Public Art", "Research", "Sculpture", "Social Practice", "Sound Art", "Textiles", "Video", "Visual Arts", "Writing"],
   reward: ["All rewards", "Accommodation", "Cash Prize", "Exhibition", "Funding", "Production", "Publication", "Travel", "Studio Space", "Equipment", "Meals", "Education", "Other"],
 } as const;
@@ -561,7 +563,10 @@ function MobileFiltersDrawer({ open, onClose, selectedFilters, setSelectedFilter
 
 type DesktopMode = "type" | "fee" | "location" | "audience" | "tags";
 
-export function OpportunitiesArchiveView() {
+export function OpportunitiesArchiveView({ initialNow }: { initialNow: number }) {
+  const now = useOpportunityClock(initialNow);
+  const today = useMemo(() => new Date(now), [now]);
+  const openOpportunities = useMemo(() => getOpenOpportunities(OPPORTUNITIES, now), [now]);
   const [selectedFilters, setSelectedFilters] = useState<Record<FilterMode, string>>({ type: FILTERS.type[0], field: FILTERS.field[0], reward: FILTERS.reward[0] });
   const [feeFilter, setFeeFilter] = useState<FeeFilter>("all");
   const [selectedLocation, setSelectedLocation] = useState("All");
@@ -571,7 +576,6 @@ export function OpportunitiesArchiveView() {
   const [viewMode, setViewMode] = useState<ViewMode>("list");
   const [sortDirection, setSortDirection] = useState<SortDirection>("asc");
   const { isSaved: isSavedGlobal, toggleSaved: toggleSavedGlobal } = useSavedExhibitions();
-  const [today, setToday] = useState<Date | null>(null);
   const [selectedOpportunity, setSelectedOpportunityState] = useState<Opportunity | null>(null);
   const [query, setQuery] = useState("");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
@@ -612,11 +616,6 @@ export function OpportunitiesArchiveView() {
   const railManualScrollRef = useRef<number | null>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
-
-  useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setToday(new Date());
-  }, []);
 
   const updateRailArrows = useCallback(() => {
     const rail = optionsRailRef.current;
@@ -673,7 +672,7 @@ export function OpportunitiesArchiveView() {
   // "Remote").
   const locationTree = useMemo(() => {
     const byCountry = new Map<string, Set<string>>();
-    for (const opp of OPPORTUNITIES) {
+    for (const opp of openOpportunities) {
       const raw = opp.location.trim();
       const commaIndex = raw.lastIndexOf(",");
       const country = commaIndex >= 0 ? raw.slice(commaIndex + 1).trim() : raw;
@@ -684,30 +683,21 @@ export function OpportunitiesArchiveView() {
     return Array.from(byCountry.entries())
       .map(([country, cities]) => ({ country, cities: Array.from(cities).sort() }))
       .sort((a, b) => a.country.localeCompare(b.country));
-  }, []);
+  }, [openOpportunities]);
   const [hoveredCountry, setHoveredCountry] = useState<string | null>(null);
   const audienceOptions = useMemo(
     () => ["All", ...AUDIENCE_OPTIONS],
     [],
   );
   const tagOptions = useMemo(
-    () => ["All", ...Array.from(new Set(OPPORTUNITIES.flatMap((o) => o.tags))).sort()],
-    [],
+    () => ["All", ...Array.from(new Set(openOpportunities.flatMap((o) => o.tags))).sort()],
+    [openOpportunities],
   );
 
   const visibleOpportunities = useMemo(() => {
     const q = query.trim().toLowerCase();
-    // Drop opportunities whose deadline has already passed. During SSR
-    // and the first render `today` is null so nothing is dropped —
-    // filtering kicks in after mount, avoiding a hydration mismatch.
-    const todayISO = today
-      ? `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`
-      : null;
     const filtered = OPPORTUNITIES.filter((opportunity) => {
-      const notExpired = opportunity.availability === "closed" ? false
-        : opportunity.availability === "rolling" || opportunity.availability === "unconfirmed"
-          || !todayISO || opportunity.deadlineDate >= todayISO;
-      if (!notExpired) return false;
+      if (!isOpportunityOpen(opportunity, now)) return false;
       const typeMatches = selectedFilters.type === FILTERS.type[0] || opportunity.type.includes(selectedFilters.type);
       const fieldMatches = selectedFilters.field === FILTERS.field[0] || opportunity.fields.includes(selectedFilters.field);
       const rewardMatches = selectedFilters.reward === FILTERS.reward[0] || opportunity.rewards.includes(selectedFilters.reward);
@@ -735,7 +725,7 @@ export function OpportunitiesArchiveView() {
       });
     }
     return filtered;
-  }, [selectedFilters, feeFilter, selectedLocation, selectedAudience, selectedTag, viewMode, sortDirection, query, today]);
+  }, [selectedFilters, feeFilter, selectedLocation, selectedAudience, selectedTag, viewMode, sortDirection, query, now]);
 
   const activeFilterCount = (selectedFilters.type !== FILTERS.type[0] ? 1 : 0) + (selectedFilters.field !== FILTERS.field[0] ? 1 : 0) + (selectedFilters.reward !== FILTERS.reward[0] ? 1 : 0) + (feeFilter !== "all" ? 1 : 0) + (selectedLocation !== "All" ? 1 : 0) + (selectedAudience !== "All" ? 1 : 0) + (selectedTag !== "All" ? 1 : 0);
   const resetMobileFilters = () => {

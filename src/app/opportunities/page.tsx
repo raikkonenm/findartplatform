@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { getOpenOpportunities } from "@/lib/opportunityAvailability";
+
+export const revalidate = 60;
 import Link from "next/link";
 import { Suspense } from "react";
 import { OpportunitiesArchiveView } from "@/components/OpportunitiesArchiveView";
@@ -13,11 +16,11 @@ export const metadata: Metadata = {
 };
 
 // Server-rendered index rendered inside the layout but visually hidden.
-// Ensures Google / Bingbot receive the full opportunity list in the
+// Ensures Google / Bingbot receive the current opportunity list in the
 // initial HTML — the interactive client shell renders on top after
 // hydration. Without this, the client Suspense boundary meant the page
 // shipped ~30KB of empty markup for crawlers.
-function OpportunitiesSSRIndex() {
+function OpportunitiesSSRIndex({ now }: { now: number }) {
   return (
     <div className="sr-only" aria-hidden="true">
       <h1>Art Opportunities, Open Calls & Residencies</h1>
@@ -26,7 +29,7 @@ function OpportunitiesSSRIndex() {
         for artists, curators and cultural practitioners.
       </p>
       <ul>
-        {OPPORTUNITIES.map((opp) => (
+        {getOpenOpportunities(OPPORTUNITIES, now).map((opp) => (
           <li key={opp.slug}>
             <Link href={opportunityUrl(opp)}>
               {opp.title} — {opp.organizer}
@@ -41,11 +44,13 @@ function OpportunitiesSSRIndex() {
 }
 
 export default function OpportunitiesPage() {
+  // eslint-disable-next-line react-hooks/purity -- ISR captures one server timestamp for HTML and hydration.
+  const now = Date.now();
   return (
     <>
-      <OpportunitiesSSRIndex />
+      <OpportunitiesSSRIndex now={now} />
       <Suspense fallback={null}>
-        <OpportunitiesArchiveView />
+        <OpportunitiesArchiveView initialNow={now} />
       </Suspense>
     </>
   );

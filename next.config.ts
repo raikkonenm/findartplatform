@@ -56,6 +56,7 @@ const nextConfig: NextConfig = {
       { source: "/curator/:slug", destination: "/curators/:slug", permanent: true },
       { source: "/photographer/:slug", destination: "/photographers/:slug", permanent: true },
       { source: "/gallery/:slug", destination: "/venues/:slug", permanent: true },
+      { source: "/directory", destination: "/index", permanent: true },
     ];
   },
   // Long-term immutable Cache-Control on every static image + video

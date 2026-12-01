@@ -71,7 +71,7 @@ export function Header({ overlay = false }: HeaderProps) {
           <Link href="/editorial" className={navLinkClass("/editorial")}>
             EDITORIAL
           </Link>
-          <Link href="/directory" className={navLinkClass("/directory")}>
+          <Link href="/index" className={navLinkClass("/index")}>
             INDEX
           </Link>
           <Link

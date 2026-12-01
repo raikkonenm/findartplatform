@@ -157,9 +157,9 @@ export function MobileNavigationMenu({ inverted = false }: { inverted?: boolean 
                   Editorial
                 </Link>
                 <Link
-                  href="/directory"
+                  href="/index"
                   onClick={() => setOpen(false)}
-                  className={pathname.startsWith("/directory") ? "font-semibold" : ""}
+                  className={pathname.startsWith("/index") ? "font-semibold" : ""}
                 >
                   Index
                 </Link>

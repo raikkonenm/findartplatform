@@ -11,6 +11,8 @@ import { authorHref, entityHref } from "@/lib/entitySlugs";
 
 const SITE_URL = "https://www.findartplatform.com";
 
+export const revalidate = 60;
+
 export function generateStaticParams() {
   return editorialSelections.map((selection) => ({ slug: selection.slug }));
 }
