@@ -42,7 +42,7 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
     deadline: "11 December 2026",
     deadlineDate: "2026-12-11",
     location: "Argyll and Bute, Scotland, United Kingdom",
-    audience: "UK-based artists, researchers, writers and creative practitioners; international applicants from Central or South America or their diaspora. Applicants in formal education are ineligible; consult the full guidelines.",
+    audience: "Artists and creative practitioners based in the UK, Central or South America; Central/South American diaspora in Europe or North America; or applicants born in Scotland living abroad. Current students are ineligible.",
     audiences: ["Individual artists", "Writers", "Researchers"],
     type: ["Residencies"],
     fields: ["Visual Arts", "Interdisciplinary", "Research"],
@@ -52,7 +52,7 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
     tags: ["RESIDENCY", "FUNDED", "RESEARCH", "UNITED KINGDOM"],
     intro: ["Supported time in rural Scotland for research, creative development and new work, across art forms and career stages. Placements last from two weeks to three months between May 2027 and December 2028."],
     sections: [
-      { title: "Who can apply", items: ["UK-based practitioners and international artists from Central or South America or their diaspora; full criteria are in the application guidelines.", "People currently enrolled in formal education cannot apply. Teaching staff and eligible former residents may apply."] },
+      { title: "Who can apply", items: ["Artists and creative practitioners based in the UK, Central or South America; Central/South American diaspora in Europe or North America; or applicants born in Scotland living abroad.", "People currently enrolled in formal full-time or part-time education cannot apply. Teaching staff and eligible former residents may apply."] },
       { title: "Support", items: ["Artist fee, self-catering accommodation, workspace and travel funding.", "Materials, access and visa support when required; confirm individual arrangements with Cove Park.", "Meals are not provided. The application access-support bursary is currently oversubscribed."] },
       { title: "Dates and funding", items: ["Two weeks to three months, May 2027–December 2028; dates and duration are discussed at interview.", "Residencies from 1 April 2028 are contingent on continued funding."] },
       { title: "Application", items: ["Apply by 11 December 2026 using the organiser’s form. Read the linked guidelines and FAQ for eligibility and application requirements."] },
@@ -3337,11 +3337,11 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
     applicationFee: "FREE",
     tags: ["RESIDENCY", "CHINA", "FELLOWSHIP", "FUNDED"],
     intro: [
-      "The fully-funded International Residency Fellowship 2028 at A4 Art Museum in Chengdu — not the self-funded Light Version — offering at least eight weeks of residency with a private studio, accommodation, travel and a production grant, across three cycles from Autumn 2027 to Autumn 2028.",
+      "The International Residency Fellowship 2028 at A4 Art Museum in Chengdu offers at least eight weeks with a private studio, accommodation, travel and a production grant during Spring or Autumn 2028. The 31 December 2026 deadline applies to these 2028 placements; the self-funded Light Version is a separate programme.",
     ],
     sections: [
       { title: "Who can apply", items: ["Multidisciplinary artists, curators, designers, and others with interdisciplinary backgrounds", "No nationality restriction stated", "Apply in English and Chinese by email to a4residency@a4am.cn with CV, portfolio, project proposal and personal photo"] },
-      { title: "What you get", items: ["Residency of not less than 8 weeks", "Private studio and accommodation", "Round-trip economy airfare or 2nd-class train within a set budget", "RMB 10,000 production grant per project", "Cycles: Autumn 2027 (July–October), Spring 2028 (April–June), Autumn 2028 (July–October)"] },
+      { title: "What you get", items: ["Residency of not less than 8 weeks", "Private studio and accommodation", "Round-trip economy airfare or 2nd-class train within a set budget", "RMB 10,000 production grant per project", "2028 cycles: Spring (April–June) or Autumn (July–October). The Autumn 2027 application round closed on 30 June 2026."] },
     ],
     applyUrl: "https://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-recruitment/",
   },
