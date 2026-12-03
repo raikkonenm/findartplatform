@@ -101,7 +101,7 @@ export function OpportunityDetailContent({
         </div>
       </dl>
       <div className="max-w-[720px] space-y-5 text-[15px] leading-[1.7]">
-        {opportunity.participationFee && <p><strong>Participation fee:</strong> {opportunity.participationFee}</p>}
+        {opportunity.participationFee && <p><strong>{opportunity.type.includes("Residencies") ? "Residency fee:" : "Participation fee:"}</strong> {opportunity.participationFee}</p>}
         {opportunity.intro.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}
