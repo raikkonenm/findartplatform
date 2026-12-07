@@ -210,6 +210,7 @@ const AUDIENCE_DISPLAY_NAMES: Record<string, string> = {
 };
 
 const TOPIC_HEADING_OVERRIDES: Record<string, string> = {
+  exhibitions: "Exhibition Opportunities",
   performance: "Performance Art Opportunities",
   mentorship: "Mentorship Opportunities for Artists",
   digital: "Digital Art Opportunities",
@@ -310,7 +311,12 @@ export function opportunityTypeUrl(valueOrSlug: string): string {
 }
 
 export function opportunityTopicUrl(valueOrSlug: string): string {
-  return `/opportunities/topics/${slugifyEntity(valueOrSlug)}`;
+  return `/opportunities/topics/${slugifyEntity(canonicalTopicName(valueOrSlug))}`;
+}
+
+function canonicalTopicName(name: string): string {
+  const slug = slugifyEntity(name);
+  return slug === "exhibition" || slug === "exhibitions" ? "Exhibitions" : name;
 }
 
 export function opportunityRegionUrl(valueOrSlug: string): string {
@@ -429,7 +435,7 @@ function opportunityTopicNames(opportunity: Opportunity): string[] {
     if (REGION_TAG_NAMES.has(upper)) return false;
     if (NON_TOPIC_TAGS.has(slug) || geographySlugs.has(slug)) return false;
     return true;
-  });
+  }).map(canonicalTopicName);
 }
 
 function buildEntries(
@@ -633,7 +639,8 @@ export function getOpportunityTaxonomyEntry(
   kind: OpportunityTaxonomyKind,
   slug: string,
 ): OpportunityTaxonomyEntry | undefined {
-  return collectOpportunityTaxonomy(kind).get(slug);
+  const canonicalSlug = kind === "topics" ? slugifyEntity(canonicalTopicName(slug)) : slug;
+  return collectOpportunityTaxonomy(kind).get(canonicalSlug);
 }
 
 export function opportunityTagUrl(
@@ -660,7 +667,7 @@ export function opportunityTagUrl(
   if (upper === "UK") return opportunityCountryUrl("United Kingdom");
   if (upper === "AUSTRALIA") return opportunityCountryUrl("Australia");
 
-  const topicSlug = slugifyEntity(tag);
+  const topicSlug = slugifyEntity(canonicalTopicName(tag));
   return collectOpportunityTopics().has(topicSlug)
     ? opportunityTopicUrl(topicSlug)
     : undefined;

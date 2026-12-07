@@ -40,6 +40,14 @@ test("rolling calls remain open without a fabricated fixed date", () => {
 test("explicit early closure always wins", () => {
   assert.equal(isOpportunityOpen(call({ availability: "closed", deadlineDate: "2028-01-01" })), false);
 });
+test("on-hold listings are excluded even with future or missing deadlines", () => {
+  const held = call({ availability: "on-hold", deadlineDate: "2028-01-01" });
+  assert.equal(isOpportunityOpen(held, Date.parse("2026-12-07")), false);
+  assert.equal(isOpportunityOpen({ ...held, deadlineDate: "" }), false);
+  assert.deepEqual(getOpenOpportunities([held]), []);
+  assert.equal(isOpportunityLinkOpen("/opportunities/example", [held], Date.now()), false);
+  assert.equal(isOpportunityLinkOpen("/opportunities?opp=example", [held], Date.now()), false);
+});
 test("unconfirmed does not override an expired date", () => {
   assert.equal(isOpportunityOpen(call({ availability: "unconfirmed" }), Date.parse("2026-12-03")), false);
   assert.equal(isOpportunityOpen(call({ availability: "unconfirmed", deadlineDate: "" })), true);

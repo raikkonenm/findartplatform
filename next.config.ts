@@ -57,6 +57,7 @@ const nextConfig: NextConfig = {
       { source: "/photographer/:slug", destination: "/photographers/:slug", permanent: true },
       { source: "/gallery/:slug", destination: "/venues/:slug", permanent: true },
       { source: "/directory", destination: "/index", permanent: true },
+      { source: "/opportunities/topics/exhibition", destination: "/opportunities/topics/exhibitions", permanent: true },
     ];
   },
   async rewrites() {

@@ -44,7 +44,7 @@ export function OpportunityDetailContent({
       <Heading className="editorial-serif max-w-[760px] break-words text-[clamp(1.6rem,5vw,2.2rem)] leading-[1.02] tracking-[-0.035em] md:text-[clamp(2rem,3vw,3rem)] md:leading-[1.02]">
         {opportunityDisplayTitle(opportunity.title)}
       </Heading>
-      {!open && <p role="status" className="mt-6 border-y border-[var(--border)] py-4 text-[14px]">{upcoming ? "Applications are not open yet." : "Applications closed."}</p>}
+      {!open && <p role="status" className="mt-6 border-y border-[var(--border)] py-4 text-[14px]">{opportunity.availability === "on-hold" ? "This opportunity is under review. Application dates and fees are not confirmed." : upcoming ? "Applications are not open yet." : "Applications closed."}</p>}
       <dl className="my-10 grid gap-5 border-y border-[var(--border)] py-6 text-[13px] md:grid-cols-4">
         <div>
           <dt className="mb-2 text-[9px] uppercase tracking-[0.2em] text-neutral-500">

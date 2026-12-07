@@ -160,7 +160,10 @@ function OpportunitiesViewToggle({ viewMode, onChange }: { viewMode: ViewMode; o
   );
 }
 
-function FeeTag({ fee, compact = false, participation = false }: { fee: string; compact?: boolean; participation?: boolean }) {
+function FeeTag({ opportunity, compact = false }: { opportunity: Opportunity; compact?: boolean }) {
+  const fee = opportunity.applicationFee;
+  const participation = !!opportunity.participationFee;
+  const participationLabel = opportunity.type.includes("Residencies") ? "Paid residency" : "Participation fee";
   const isFree = fee.toUpperCase() === "FREE";
   const sizing = compact ? "px-2.5 py-1 text-[10px]" : "px-3 py-1.5 text-[11px]";
   return (
@@ -169,7 +172,7 @@ function FeeTag({ fee, compact = false, participation = false }: { fee: string; 
         isFree ? "free-tag-blink" : ""
       }`}
     >
-      {participation ? "Paid residency" : isFree ? "Free to apply" : compact ? fee : `Application fee ${fee}`}
+      {participation ? participationLabel : isFree ? "Free to apply" : compact ? fee : `Application fee ${fee}`}
     </span>
   );
 }
@@ -191,7 +194,7 @@ function OpportunityCard({ opportunity, onOpen, isSaved, onToggleSaved }: { oppo
       </button>
       <div className="mb-4 flex items-start justify-between gap-2 pr-12 md:mb-8 md:gap-3">
         <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500 md:text-[10px]">{opportunity.organizer}</p>
-        <FeeTag fee={opportunity.participationFee ? "Paid residency" : opportunity.applicationFee} participation={!!opportunity.participationFee} />
+        <FeeTag opportunity={opportunity} />
       </div>
       <Link
         href={opportunityUrl(opportunity)}
@@ -330,14 +333,14 @@ function OpportunityRow({ opportunity, onOpen, isSaved, onToggleSaved, today }: 
 
       {/* APPLICATION FEE — desktop */}
       <span className="hidden md:block">
-        <FeeTag fee={opportunity.applicationFee} compact participation={!!opportunity.participationFee} />
+        <FeeTag opportunity={opportunity} compact />
       </span>
 
       {/* TAGS column intentionally omitted (filter still available above). */}
 
       {/* FEE — mobile bottom-left */}
       <span className="order-4 text-[11px] uppercase tracking-[0.18em] text-neutral-700 md:hidden">
-        <FeeTag fee={opportunity.applicationFee} compact participation={!!opportunity.participationFee} />
+        <FeeTag opportunity={opportunity} compact />
       </span>
 
     </div>

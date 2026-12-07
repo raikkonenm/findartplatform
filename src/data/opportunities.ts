@@ -22,7 +22,7 @@ export type Opportunity = {
   rewardSummary: string;
   applicationFee: string;
   participationFee?: string; // Cost of attending, separate from applying.
-  availability?: "rolling" | "unconfirmed" | "closed";
+  availability?: "rolling" | "unconfirmed" | "closed" | "on-hold";
   tags: string[];
   intro: string[];
   sections: Array<{ title: string; items: string[] }>;
@@ -4638,14 +4638,14 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
   },
   {
     slug: "tbilisi-air-2027", organizer: "Tbilisi AiR", title: "Tbilisi AiR 2027 — Open Call for Applications",
-    deadline: "15 December 2026", deadlineDate: "2026-12-15", location: "Tbilisi, Georgia",
+    deadline: "Rolling intake — apply at least 4 months before your preferred start date", deadlineDate: "", availability: "rolling", location: "Tbilisi, Georgia",
     audience: "Artists, curators and researchers, mainly individual; artistic duos can apply as a joint project",
     audiences: ["Individual artists", "Curators", "Researchers"], type: ["Residencies", "Open Calls"],
     fields: ["Interdisciplinary", "Research", "Curating"], rewards: ["Accommodation"],
     rewardSummary: "Studio, accommodation and local connections (self-funded)", applicationFee: "See website",
     participationFee: "€1,300/month, including studio and accommodation",
     tags: ["RESIDENCY", "GEORGIA", "RESEARCH"],
-    intro: ["Tbilisi AiR is an artist-led residency in Tbilisi that supports interdisciplinary research, experimentation and exchange."],
+    intro: ["Tbilisi AiR is an artist-led residency in Tbilisi that supports interdisciplinary research, experimentation and exchange. Applications are accepted year-round; apply at least four months before your preferred start date."],
     sections: [
       { title: "Who can apply", items: ["Artists, curators and researchers (individual)", "Artistic duos as joint projects"] },
       { title: "What you get", items: ["Dedicated studio and accommodation", "Time and space to develop work", "Connections with local artists and the wider cultural scene", "Travel, daily living expenses, materials and production costs are paid separately"] },
@@ -4759,16 +4759,18 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
   },
   {
     slug: "rentang-art-lab-batch-3-2027", organizer: "Rentang Art Lab", title: "Rentang Art Residency — Batch 3 (Surabaya)",
-    deadline: "25 March 2027", deadlineDate: "2027-03-25", location: "Surabaya, Indonesia",
+    deadline: "Dates under review", deadlineDate: "", availability: "on-hold", location: "Surabaya, Indonesia",
     audience: "Artists, designers, curators, writers, researchers and interdisciplinary practitioners — including Indonesian",
     audiences: ["Individual artists", "Curators", "Writers", "Researchers", "Interdisciplinary practitioners"], type: ["Residencies", "Open Calls"],
     fields: ["Interdisciplinary", "Research", "Curating", "Writing"], rewards: ["Accommodation", "Education"],
-    rewardSummary: "Residency from 1 August 2027", applicationFee: "$735/mo (SE Asia $635/mo)",
+    rewardSummary: "Self-funded residency; current dates and application terms under review", applicationFee: "Not confirmed",
+    participationFee: "$735/month ($635/month for Southeast Asian participants); current terms require confirmation",
     tags: ["RESIDENCY", "INDONESIA", "ASIA"],
     intro: ["Rentang Art Lab's third batch invites makers to spend time in Surabaya and turn its cultural layers into artistic research."],
     sections: [
       { title: "Who can apply", items: ["Artists, designers, curators, writers, researchers", "Interdisciplinary practitioners", "From anywhere, including Indonesia"] },
-      { title: "What you get", items: ["Accommodation", "Curatorial support", "Tour of Surabaya's art ecosystem", "Residency assistant", "Venue for a public programme", "Residency starts 1 August 2027"] },
+      { title: "What you get", items: ["Accommodation", "Curatorial support", "Tour of Surabaya's art ecosystem", "Residency assistant", "Venue for a public programme"] },
+      { title: "Application status", items: ["Batch 3 dates and any separate application fee are being verified. This listing is on hold and is not accepting applications through FindArt.", "Monthly participation costs are separate from any application fee; a free application has not been confirmed."] },
     ],
     applyUrl: "https://rentang.art/residency/",
   },

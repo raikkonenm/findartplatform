@@ -19,7 +19,7 @@ function dateFormatter(zone: string): Intl.DateTimeFormat {
 /** Date-only calls remain open through their closing day in the documented
  * organiser timezone (UTC when none is stated). Exact deadlines take priority. */
 export function isOpportunityOpen(opportunity: Deadline, now: number | Date = Date.now()): boolean {
-  if (opportunity.availability === "closed") return false;
+  if (opportunity.availability === "closed" || opportunity.availability === "on-hold") return false;
   const timestamp = typeof now === "number" ? now : now.getTime();
   if (opportunity.opensAt && timestamp < Date.parse(opportunity.opensAt)) return false;
   if (opportunity.availability === "rolling") return true;
