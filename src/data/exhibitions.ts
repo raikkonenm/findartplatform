@@ -149,6 +149,24 @@ function numberedLocalExhibitionGallery(
 }
 
 const semanticTagAssignments: Record<string, SemanticTag[]> = {
+  "shame-kama-kicinska-hosgallery-warsaw-2026": ["BODY","MEMORY","OBJECTHOOD"],
+  "slumber-igor-hosnedl-hunt-kastner-prague-2026": ["MEMORY","BODY","DREAM LOGIC"],
+  "a-primal-scene-becquante-taburet-brescia-2026": ["MYTH","MATERIALITY","MEMORY"],
+  "soft-luddites-georgi-pirgelis-dusseldorf-2026": ["MATERIALITY","POST-INDUSTRIAL","TRANSFORMATION"],
+  "kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026": ["GROUP SHOW","BODY","DOMESTICITY"],
+  "vessels-engine-room-kolb-martinez-graz-2026": ["SOUND","INSTALLATION","MATERIAL MEMORY"],
+  "the-armour-gives-me-reckless-devotion-maribor-2026": ["BODY","PHOTOGRAPHY","MATERIALITY"],
+  "mithraeum-tranker-keresztesi-asni-riga-2026": ["MYTH","ARCHAEOLOGY","INSTALLATION"],
+  "da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026": ["MEMORY","ANIMALITY","BODY"],
+  "le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026": ["INSTALLATION","OBJECTHOOD"],
+  "men-at-work-bruno-zhu-holstebro-2026": ["BODY","OBJECTHOOD","IDENTITY"],
+  "a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026": ["DIGITAL MYTH","ARCHAEOLOGY","OBJECTHOOD"],
+  "off-season-zhao-rundong-gallery-fractal-shanghai-2026": ["OBJECTHOOD","SIMULATION","MATERIALITY"],
+  "faux-camo-rosie-clements-los-angeles-2026": ["PHOTOGRAPHY","MATERIALITY","TRANSFORMATION"],
+  "les-communards-brussels-2026": ["GROUP SHOW","OBJECTHOOD","FRAGMENT"],
+  "built-for-drifting-spoiler-berlin-2026": ["GROUP SHOW","MATERIALITY","TRANSFORMATION"],
+  "endlessly-drawn-ricardo-meli-winterthur-2026": ["INSTALLATION","SOUND","TECHNOLOGY"],
+  "trespass-group-exhibition-london-2026": ["GROUP SHOW","OBJECTHOOD","SURVEILLANCE"],
   "99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026": ["MATERIALITY","MEMORY","IDENTITY","ARCHAEOLOGY"],
   "model-worker-matteo-cantarella-copenhagen-2026": ["GROUP SHOW","LABOR","DOMESTICITY","MATERIALITY"],
   "sistema-mestre-paulo-wirz-kunstraum-englanderbau-2026": ["INSTALLATION","RITUAL","DOMESTICITY","ORGANIC SYSTEMS"],
@@ -384,6 +402,3769 @@ function tagsForExhibition(exhibition: Pick<ExhibitionSeed, "slug" | "title" | "
 }
 
 const exhibitionSeeds: ExhibitionSeed[] = [
+  // AI_INGEST_START: shame-kama-kicinska-hosgallery-warsaw-2026
+  {
+    "slug": "shame-kama-kicinska-hosgallery-warsaw-2026",
+    "title": "Shame",
+    "venue": "HOS Gallery",
+    "gallery": "HOS Gallery",
+    "city": "Warsaw",
+    "country": "Poland",
+    "year": "2026",
+    "dates": "24 November 2026 — 16 January 2027",
+    "startDate": "24 November 2026",
+    "endDate": "16 January 2027",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Kama Kicińska"
+    ],
+    "curator": "Jacek Sosnowski",
+    "photographer": "Wojciech Skrzypczyński",
+    "exhibitionText": "Jacek Sosnowski",
+    "description": "Kama Kicińska brings sculpture, objects and photography into an exploration of shame and the ways it shapes a person’s relationship with their body and memories. Childhood experiences and learned expectations reappear as physical forms.\n\nCurated by Jacek Sosnowski, the exhibition opens HOSGallery’s Shame–Fear–Hate cycle. It considers how an emotion associated with concealment can also become a starting point for recognition and emancipation.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/01.webp",
+    "previewImage": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/01.webp",
+    "heroImage": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition view Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Penny For Your Thoughts, 2025 e-cigarette cartridges, plastic bag, steel wire 36 x 32 x 31 cm Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition view Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "The World Is Yours, 2026 surfboard, leather, glass 250 x 70 x 120 cm Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition view Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition view Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition view Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition View Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "I Will Swallow, 2026 steel, glass, mixed media, 3D printing 410 x 17 x 17 cm Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "The World Is Yours(detail), 2026 surfboard, leather, glass 250 x 70 x 120 cm Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Feed Me(detail), 2024 aluminum trash can, acrylic paint, dress made of metal and crystal glass, polyurethane, automotive paint 53 x 35 x 30 cm Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "Inheritance, 2026 gas cylinder, glass 35 x 20 x 20 cm Photo: Wojciech Skrzypczyński."
+      },
+      {
+        "src": "/exhibitions/shame-kama-kicinska-hosgallery-warsaw-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Exhibition view Photo: Wojciech Skrzypczyński."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Kama Kicińska brings sculpture, objects and photography into an exploration of shame and the ways it shapes a person’s relationship with their body and memories. Childhood experiences and learned expectations reappear as physical forms.\n\nCurated by Jacek Sosnowski, the exhibition opens HOSGallery’s Shame–Fear–Hate cycle. It considers how an emotion associated with concealment can also become a starting point for recognition and emancipation.",
+      "artists": [
+        {
+          "name": "Kama Kicińska",
+          "instagram": {
+            "handle": "@kama_kicinska",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "HOS Gallery",
+        "instagram": {
+          "handle": "@gallery_hos",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Jacek Sosnowski",
+              "instagram": {
+                "handle": "@curating666",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Jacek Sosnowski",
+              "instagram": {
+                "handle": "@curating666",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Wojciech Skrzypczyński",
+              "instagram": {
+                "handle": "@wojtek_es._",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "HOS Gallery"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: shame-kama-kicinska-hosgallery-warsaw-2026
+  // AI_INGEST_START: slumber-igor-hosnedl-hunt-kastner-prague-2026
+  {
+    "slug": "slumber-igor-hosnedl-hunt-kastner-prague-2026",
+    "title": "Slumber",
+    "venue": "hunt kastner",
+    "gallery": "hunt kastner",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "year": "2026",
+    "dates": "28 November 2026 — 23 January 2027",
+    "startDate": "28 November 2026",
+    "endDate": "23 January 2027",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Igor Hosnedl"
+    ],
+    "photographer": "Jan Kolský",
+    "exhibitionText": "Tevž Logar",
+    "description": "Igor Hosnedl’s paintings inhabit an uncertain space between recollection and dreaming. Familiar objects become organic or mechanical forms, while bodies and landscapes pass into one another.\n\nWorking with handmade pigments and dammar resin, Hosnedl gives these imagined environments a dense material surface. The exhibition at hunt kastner follows the associations that emerge when the recognisable is allowed to become strange.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Autumn 8 AM, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 53,5 x 38,5 cm framed, Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Red Glove, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 24,5 x 33,5 cm framed, ph Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Bedtime, 2026, handmade pigments, glue and damar varnish on canvas, 250 x 185 cm, ph Zdeněk Porcal / Studio Flusser Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Tear Pickers, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 63,5 x 43,5 cm framed, ph Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Moon and Spoon, handmade pigments, dammar varnish, acrylic and glue on canvas, 63,5 x 43,5 cm framed, ph Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "My Flower, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 33,5 x 24,5 cm framed, ph Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Halfsleeper, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 235 x 115 cm framed, ph Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "Yellow Dawn, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 235 x 105 cm framed, ph Michal Czanderle Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/20.webp",
+        "orientation": "vertical",
+        "caption": "My Flower 2, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 33,5 x 24,5 cm framed, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/21.webp",
+        "orientation": "vertical",
+        "caption": "Blue Hand, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 53,5 x 38,5 cm framed, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "Slumber, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 205 x 95 cm framed and Forest, 2026, handmade pigments, dammar varnish, acrylic and glue on canvas, 205 x 75 cm framed, photo Jan Kolský Photo: Jan Kolský."
+      },
+      {
+        "src": "/exhibitions/slumber-igor-hosnedl-hunt-kastner-prague-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "View from the exhibition Igor Hosnedl, Slumber, Hunt Kastner, 2026/2027, photo Jan Kolský Photo: Jan Kolský."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Igor Hosnedl’s paintings inhabit an uncertain space between recollection and dreaming. Familiar objects become organic or mechanical forms, while bodies and landscapes pass into one another.\n\nWorking with handmade pigments and dammar resin, Hosnedl gives these imagined environments a dense material surface. The exhibition at hunt kastner follows the associations that emerge when the recognisable is allowed to become strange.",
+      "artists": [
+        {
+          "name": "Igor Hosnedl",
+          "instagram": {
+            "handle": "@igorhosnedl",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "hunt kastner",
+        "instagram": {
+          "handle": "@huntkastner",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Tevž Logar",
+              "instagram": {
+                "handle": "@logartevz",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Jan Kolský",
+              "instagram": {
+                "handle": "@jankolsky",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "hunt kastner"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: slumber-igor-hosnedl-hunt-kastner-prague-2026
+  // AI_INGEST_START: a-primal-scene-becquante-taburet-brescia-2026
+  {
+    "slug": "a-primal-scene-becquante-taburet-brescia-2026",
+    "title": "(A primal scene?)",
+    "venue": "The Address",
+    "gallery": "The Address",
+    "city": "Brescia",
+    "country": "Italy",
+    "year": "2026",
+    "dates": "28 November 2026 — 7 February 2027",
+    "startDate": "28 November 2026",
+    "endDate": "7 February 2027",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Hannah Becquante",
+      "Félix Taburet"
+    ],
+    "photographer": "Alberto Favara",
+    "exhibitionText": "Guillaume Blanc-Marianne",
+    "description": "Hannah Becquante and Félix Taburet combine mosaic, sculpture and installation in an encounter between ancient narratives and contemporary images of unrest. Marble, limestone and mortar form scenes of falling gods, unstable bodies and a sky that has come down to earth.\n\nRepeated concrete reliefs drawn from protest imagery bring collective action into the same material language. Accompanied by a text by Guillaume Blanc-Marianne, the exhibition examines how an image is built, broken apart and remade.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/06.webp",
+        "orientation": "vertical",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/24.webp",
+        "orientation": "vertical",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/26.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      },
+      {
+        "src": "/exhibitions/a-primal-scene-becquante-taburet-brescia-2026/27.webp",
+        "orientation": "horizontal",
+        "caption": "(A primal scene?), The Address, Brescia, 2026. Exhibition documentation. Photo: Alberto Favara."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Hannah Becquante and Félix Taburet combine mosaic, sculpture and installation in an encounter between ancient narratives and contemporary images of unrest. Marble, limestone and mortar form scenes of falling gods, unstable bodies and a sky that has come down to earth.\n\nRepeated concrete reliefs drawn from protest imagery bring collective action into the same material language. Accompanied by a text by Guillaume Blanc-Marianne, the exhibition examines how an image is built, broken apart and remade.",
+      "artists": [
+        {
+          "name": "Hannah Becquante",
+          "instagram": {
+            "handle": "@hannahbcqt",
+            "verified": true
+          }
+        },
+        {
+          "name": "Félix Taburet",
+          "instagram": {
+            "handle": "@felix.taburet",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "The Address",
+        "instagram": {
+          "handle": "@theaddress_gallery",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Guillaume Blanc-Marianne",
+              "instagram": {
+                "handle": "@maculabulligen",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Alberto Favara",
+              "instagram": {
+                "handle": "@alberto.favara",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "The Address"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: a-primal-scene-becquante-taburet-brescia-2026
+  // AI_INGEST_START: soft-luddites-georgi-pirgelis-dusseldorf-2026
+  {
+    "slug": "soft-luddites-georgi-pirgelis-dusseldorf-2026",
+    "title": "soft luddites",
+    "venue": "FLⒶT$",
+    "gallery": "FLⒶT$",
+    "city": "Düsseldorf",
+    "country": "Germany",
+    "year": "2026",
+    "dates": "27 November 2026 — 10 January 2027",
+    "startDate": "27 November 2026",
+    "endDate": "10 January 2027",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Hans-Jörg Georgi",
+      "Michail Pirgelis"
+    ],
+    "curator": "David Riemer and Lukas Schmenger",
+    "photographer": "Johannes Bendzulla",
+    "exhibitionText": "Lukas Schmenger",
+    "description": "Hans-Jörg Georgi and Michail Pirgelis approach aviation through radically different materials. Georgi constructs elaborate cardboard aircraft, imagining collective journeys and alternative ways of living. Pirgelis retrieves components from aircraft graveyards and brings their industrial surfaces into sculptural arrangements.\n\nAt FLⒶT$, the dialogue connects imaginative construction with the afterlife of an existing machine. Both practices displace familiar functions and give aviation’s forms another possible destination.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Hans-Jörg Georgi, untitled, year unknown, cardboard, glue, plastic, 103 x 101 x 20 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Michail Pirgelis, Seven Springs, 2023, aluminum, titanium, lacquer, 187 x 65 x 8 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "Michail Pirgelis, Seven Springs, 2023, aluminum, titanium, lacquer, 187 x 65 x 8 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Hans-Jörg Georgi, untitled, 2026, cardboard, glue, plastic, 43 x 114 x 101 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Hans-Jörg Georgi, untitled, 2026, cardboard, glue, plastic, 43 x 114 x 101 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Hans-Jörg Georgi, untitled, 2026, cardboard, glue, plastic, 43 x 114 x 101 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Michail Pirgelis, Desert Star, 2026, aluminum, fibreglass, titanium, lacquer, tape, 154 x 408 x 53 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Michail Pirgelis, Desert Star, 2026, aluminum, fibreglass, titanium, lacquer, tape, 154 x 408 x 53 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Michail Pirgelis, Desert Star, 2026, aluminum, fibreglass, titanium, lacquer, tape, 154 x 408 x 53 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Michail Pirgelis, Desert Star, 2026, aluminum, fibreglass, titanium, lacquer, tape, 154 x 408 x 53 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "Michail Pirgelis, Desert Star, 2026, aluminum, fibreglass, titanium, lacquer, tape, 154 x 408 x 53 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Michail Pirgelis, Desert Star, 2026, aluminum, fibreglass, titanium, lacquer, tape, 154 x 408 x 53 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Hans-Jörg Georgi, untitled, year unknown, cardboard, glue, plastic, 135 x 142 x 35 cm Photo: Johannes Bendzulla."
+      },
+      {
+        "src": "/exhibitions/soft-luddites-georgi-pirgelis-dusseldorf-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "soft luddites exhibition view Photo: Johannes Bendzulla."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Hans-Jörg Georgi and Michail Pirgelis approach aviation through radically different materials. Georgi constructs elaborate cardboard aircraft, imagining collective journeys and alternative ways of living. Pirgelis retrieves components from aircraft graveyards and brings their industrial surfaces into sculptural arrangements.\n\nAt FLⒶT$, the dialogue connects imaginative construction with the afterlife of an existing machine. Both practices displace familiar functions and give aviation’s forms another possible destination.",
+      "artists": [
+        {
+          "name": "Hans-Jörg Georgi"
+        },
+        {
+          "name": "Michail Pirgelis",
+          "instagram": {
+            "handle": "@michail_pirgelis",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "FLⒶT$",
+        "instagram": {
+          "handle": "@____flats",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "David Riemer",
+              "instagram": {
+                "handle": "@davidriemer",
+                "verified": true
+              }
+            },
+            {
+              "name": "Lukas Schmenger",
+              "instagram": {
+                "handle": "@lukasschmenger",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Lukas Schmenger"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Johannes Bendzulla"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "FLⒶT$"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: soft-luddites-georgi-pirgelis-dusseldorf-2026
+  // AI_INGEST_START: kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026
+  {
+    "slug": "kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026",
+    "title": "Kein Mensch ist eine Insel, in sich ganz",
+    "venue": "Kunstverein KunstHaus Potsdam",
+    "gallery": "Kunstverein KunstHaus Potsdam",
+    "city": "Potsdam",
+    "country": "Germany",
+    "year": "2026",
+    "dates": "22 November 2026 — 20 December 2026",
+    "startDate": "22 November 2026",
+    "endDate": "20 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Rebekka Benzenberg",
+      "Pascale Birchler",
+      "Laurel Nakadate"
+    ],
+    "curator": "Alexander Pütz and Undine Rietz",
+    "photographer": "Bernd Hiepe",
+    "description": "Rebekka Benzenberg, Pascale Birchler and Laurel Nakadate consider loneliness and the desire for connection. Their works approach intimate experience through the expectations, habits and social structures that surround it.\n\nCurated by Alexander Pütz and Undine Rietz, the exhibition at Kunstverein KunstHaus Potsdam brings together distinct perspectives on vulnerability, proximity and the difficulty of reaching another person. It is presented in cooperation with You Might Also Like e.V.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Pascale Birchler, Da sind wir, losgekettet von der Sonne, 2022, oil on wood, metal frame, plexiglass, 342 × 221 cm (painting); wood, modelling compound, glaze, pigments, synthetic hair, wire and textile, flowers, 132 × 86 × 76 cm (sculpture)  © The artist  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Pascale Birchler, Da sind wir, losgekettet von der Sonne, 2022, oil on wood, metal frame, plexiglass, 342 × 221 cm (painting); wood, modelling compound, glaze, pigments, synthetic hair, wire and textile, flowers, 132 × 86 × 76 cm (sculpture)  © The artist  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Pascale Birchler, Da sind wir, losgekettet von der Sonne, 2022, oil on wood, metal frame, plexiglass, 342 × 221 cm (painting); wood, modelling compound, glaze, pigments, synthetic hair, wire and textile, flowers, 132 × 86 × 76 cm (sculpture)  © The artist  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Pascale Birchler, Da sind wir, losgekettet von der Sonne, 2022, oil on wood, metal frame, plexiglass, 342 × 221 cm (painting); wood, modelling compound, glaze, pigments, synthetic hair, wire and textile, flowers, 132 × 86 × 76 cm (sculpture)  © The artist  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "Pascale Birchler, Da sind wir, losgekettet von der Sonne, 2022, oil on wood, metal frame, plexiglass, 342 × 221 cm (painting); wood, modelling compound, glaze, pigments, synthetic hair, wire and textile, flowers, 132 × 86 × 76 cm (sculpture)  © The artist  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Rebekka Benzenberg, Pascale Birchler, Laurel Nakadate, Installation view, Kein Mensch ist eine Insel, in sich ganz, 2026, at Kunstverein KunstHaus Potsdam e.V. in cooperation with You Might Also Like e.V.  © The artists  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Pascale Birchler, Da sind wir, losgekettet von der Sonne, 2022, oil on wood, metal frame, plexiglass, 342 × 221 cm (painting); wood, modelling compound, glaze, pigments, synthetic hair, wire and textile, flowers, 132 × 86 × 76 cm (sculpture)  © The artist  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Laurel Nakadate, The Kingdom, 2018, 34 photographs (C-prints), 37.3 × 30.3 × 2 cm each (framed)  © The artist and Galerie Tanja Wagner  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "Laurel Nakadate, The Kingdom, 2018, 34 photographs (C-prints), 37.3 × 30.3 × 2 cm each (framed)  © The artist and Galerie Tanja Wagner  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Laurel Nakadate, The Kingdom, 2018, 34 photographs (C-prints), 37.3 × 30.3 × 2 cm each (framed)  © The artist and Galerie Tanja Wagner  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Laurel Nakadate, The Kingdom, 2018, 34 photographs (C-prints), 37.3 × 30.3 × 2 cm each (framed)  © The artist and Galerie Tanja Wagner  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Laurel Nakadate, The Kingdom, 2018, 34 photographs (C-prints), 37.3 × 30.3 × 2 cm each (framed)  © The artist and Galerie Tanja Wagner  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/13.webp",
+        "orientation": "vertical",
+        "caption": "Laurel Nakadate, The Kingdom, 2018, 34 photographs (C-prints), 37.3 × 30.3 × 2 cm each (framed)  © The artist and Galerie Tanja Wagner  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "Rebekka Benzenberg, Pascale Birchler, Laurel Nakadate, Installation view, Kein Mensch ist eine Insel, in sich ganz, 2026, at Kunstverein KunstHaus Potsdam e.V. in cooperation with You Might Also Like e.V.  © The artists  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/15.webp",
+        "orientation": "vertical",
+        "caption": "Rebekka Benzenberg, I Need Sugar, 2025, wood, plexiglas, mattress, sheet, dress, heat patches, sunglasses, carrier bag, packaging, cardboard boxes, waste and false eyelashes among other, 200 × 140 × 10 cm  © The artist and Galerie Anton Janizewski  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Rebekka Benzenberg, I Need Sugar, 2025, wood, plexiglas, mattress, sheet, dress, heat patches, sunglasses, carrier bag, packaging, cardboard boxes, waste and false eyelashes among other, 200 × 140 × 10 cm  © The artist and Galerie Anton Janizewski  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "Rebekka Benzenberg, I Need Sugar, 2025 & Or don’t you know what to look for?, 2025, Installation view, Kein Mensch ist eine Insel, in sich ganz, 2026, at Kunstverein KunstHaus Potsdam e.V. in cooperation with You Might Also Like e.V.  © The artist and Galerie Anton Janizewski  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/18.webp",
+        "orientation": "vertical",
+        "caption": "Rebekka Benzenberg, Or don’t you know what to look for?, 2025, loudspeakers, lampshades, cables and amplifier, 150 × 150 × 80 cm  © The artist and Galerie Anton Janizewski  Photo: Bernd Hiepe"
+      },
+      {
+        "src": "/exhibitions/kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Rebekka Benzenberg, Or don’t you know what to look for?, 2025, loudspeakers, lampshades, cables and amplifier, 150 × 150 × 80 cm  © The artist and Galerie Anton Janizewski  Photo: Bernd Hiepe"
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Rebekka Benzenberg, Pascale Birchler and Laurel Nakadate consider loneliness and the desire for connection. Their works approach intimate experience through the expectations, habits and social structures that surround it.\n\nCurated by Alexander Pütz and Undine Rietz, the exhibition at Kunstverein KunstHaus Potsdam brings together distinct perspectives on vulnerability, proximity and the difficulty of reaching another person. It is presented in cooperation with You Might Also Like e.V.",
+      "artists": [
+        {
+          "name": "Rebekka Benzenberg",
+          "instagram": {
+            "handle": "@rebekka.benzenberg",
+            "verified": true
+          }
+        },
+        {
+          "name": "Pascale Birchler",
+          "instagram": {
+            "handle": "@pascalebirchler",
+            "verified": true
+          }
+        },
+        {
+          "name": "Laurel Nakadate",
+          "instagram": {
+            "handle": "@laurelnakadate",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Kunstverein KunstHaus Potsdam",
+        "instagram": {
+          "handle": "@kunsthaus_potsdam",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Alexander Pütz",
+              "instagram": {
+                "handle": "@alex.puetz_",
+                "verified": true
+              }
+            },
+            {
+              "name": "Undine Rietz",
+              "instagram": {
+                "handle": "@un_di_ne",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Bernd Hiepe"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Kunstverein KunstHaus Potsdam"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: kein-mensch-ist-eine-insel-kunsthaus-potsdam-2026
+  // AI_INGEST_START: vessels-engine-room-kolb-martinez-graz-2026
+  {
+    "slug": "vessels-engine-room-kolb-martinez-graz-2026",
+    "title": "Vessels: Engine Room",
+    "venue": "TROST",
+    "gallery": "TROST",
+    "city": "Graz",
+    "country": "Austria",
+    "year": "2026",
+    "dates": "1 October 2026 — 15 October 2026",
+    "startDate": "1 October 2026",
+    "endDate": "15 October 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Jakob Kolb",
+      "Lluís Martínez"
+    ],
+    "curator": "Markus Sworcik and René Stiegler",
+    "photographer": "Tom Biela and Martin Guevara Kunerth",
+    "description": "Jakob Kolb and Lluís Martínez turn Kunstraum TROST into an environment of steel, glass, light and sound. Live performance and recorded material enter a feedback system in which an acoustic memory can be repeated, altered and gradually worn away.\n\nPresented in collaboration with steirischer herbst ’26, the installation approaches an engine room as a place where materials and signals act on one another. Its changing sounds make time and decay part of the work.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/02.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/06.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/13.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/15.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/18.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/21.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      },
+      {
+        "src": "/exhibitions/vessels-engine-room-kolb-martinez-graz-2026/22.webp",
+        "orientation": "vertical",
+        "caption": "Vessels: Engine Room, TROST, Graz, 2026. Exhibition documentation. Photo: Tom Biela and Martin Guevara Kunerth."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Jakob Kolb and Lluís Martínez turn Kunstraum TROST into an environment of steel, glass, light and sound. Live performance and recorded material enter a feedback system in which an acoustic memory can be repeated, altered and gradually worn away.\n\nPresented in collaboration with steirischer herbst ’26, the installation approaches an engine room as a place where materials and signals act on one another. Its changing sounds make time and decay part of the work.",
+      "artists": [
+        {
+          "name": "Jakob Kolb",
+          "instagram": {
+            "handle": "@on_bells",
+            "verified": true
+          }
+        },
+        {
+          "name": "Lluís Martínez",
+          "instagram": {
+            "handle": "@luisdeprimaveras",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "TROST",
+        "instagram": {
+          "handle": "@trost.spc",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Markus Sworcik",
+              "instagram": {
+                "handle": "@markus.sworcik",
+                "verified": true
+              }
+            },
+            {
+              "name": "René Stiegler",
+              "instagram": {
+                "handle": "@rene_stiegler",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Tom Biela",
+              "instagram": {
+                "handle": "@atelier_biela",
+                "verified": true
+              }
+            },
+            {
+              "name": "Martin Guevara Kunerth",
+              "instagram": {
+                "handle": "@martin.guevarakunerth",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "TROST"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: vessels-engine-room-kolb-martinez-graz-2026
+  // AI_INGEST_START: the-armour-gives-me-reckless-devotion-maribor-2026
+  {
+    "slug": "the-armour-gives-me-reckless-devotion-maribor-2026",
+    "title": "The Armour Gives Me Reckless Devotion",
+    "venue": "Tkalka Gallery",
+    "gallery": "Tkalka Gallery",
+    "city": "Maribor",
+    "country": "Slovenia",
+    "year": "2026",
+    "dates": "13 November 2026 — 4 December 2026",
+    "startDate": "13 November 2026",
+    "endDate": "4 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Anastazija Pirnat"
+    ],
+    "curator": "Tina Gerlec",
+    "photographer": "Gregor Salobir",
+    "exhibitionText": "Tina Gerlec",
+    "description": "Anastazija Pirnat examines the uncertain boundary between protection and restriction. Photographic and digital images meet construction materials and automotive components, giving intimacy an industrial surface.\n\nCurated by Tina Gerlec at Tkalka Gallery, the exhibition treats armour as both a support and a limit. Its assembled forms consider the ways a vulnerable body can seek safety while remaining exposed to the structures that promise to protect it.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/18.webp",
+        "orientation": "vertical",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/26.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/27.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/28.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      },
+      {
+        "src": "/exhibitions/the-armour-gives-me-reckless-devotion-maribor-2026/29.webp",
+        "orientation": "horizontal",
+        "caption": "The Armour Gives Me Reckless Devotion, Tkalka Gallery, Maribor, 2026. Exhibition documentation. Photo: Gregor Salobir."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Anastazija Pirnat examines the uncertain boundary between protection and restriction. Photographic and digital images meet construction materials and automotive components, giving intimacy an industrial surface.\n\nCurated by Tina Gerlec at Tkalka Gallery, the exhibition treats armour as both a support and a limit. Its assembled forms consider the ways a vulnerable body can seek safety while remaining exposed to the structures that promise to protect it.",
+      "artists": [
+        {
+          "name": "Anastazija Pirnat",
+          "instagram": {
+            "handle": "@anastazijapirnat",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "Tkalka Gallery",
+        "instagram": {
+          "handle": "@tkalka_gallery",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Tina Gerlec",
+              "instagram": {
+                "handle": "@eviltinax",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Tina Gerlec",
+              "instagram": {
+                "handle": "@eviltinax",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Gregor Salobir",
+              "instagram": {
+                "handle": "@gregor_salobir",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Tkalka Gallery"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: the-armour-gives-me-reckless-devotion-maribor-2026
+  // AI_INGEST_START: mithraeum-tranker-keresztesi-asni-riga-2026
+  {
+    "slug": "mithraeum-tranker-keresztesi-asni-riga-2026",
+    "title": "Mithraeum",
+    "venue": "ASNI gallery",
+    "gallery": "ASNI gallery",
+    "city": "Riga",
+    "country": "Latvia",
+    "year": "2026",
+    "dates": "20 November 2026 — 9 January 2027",
+    "startDate": "20 November 2026",
+    "endDate": "9 January 2027",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Kata Tranker",
+      "Botond Keresztesi"
+    ],
+    "curator": "Péter Bencze",
+    "photographer": "Kristīne Madjare",
+    "exhibitionText": "Péter Bencze",
+    "description": "Kata Tranker and Botond Keresztesi transform ASNI gallery into an imagined meeting place between ancient ritual and technological speculation. Paintings, sculptural forms and reliefs evoke a cave-like cosmos associated with the mysteries of Mithras.\n\nCurated by Péter Bencze, the exhibition approaches archaeology as a way to invent connections across time. Historical symbols and unfamiliar objects coexist as fragments of a world that may belong equally to the past and the future.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/13.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/15.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/18.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/20.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/23.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/25.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/26.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/27.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/28.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/29.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/30.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/31.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/32.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/33.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/34.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/35.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/36.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/37.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/38.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/39.webp",
+        "orientation": "vertical",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      },
+      {
+        "src": "/exhibitions/mithraeum-tranker-keresztesi-asni-riga-2026/40.webp",
+        "orientation": "horizontal",
+        "caption": "Mithraeum, ASNI gallery, Riga, 2026. Exhibition documentation. Photo: Kristīne Madjare."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Kata Tranker and Botond Keresztesi transform ASNI gallery into an imagined meeting place between ancient ritual and technological speculation. Paintings, sculptural forms and reliefs evoke a cave-like cosmos associated with the mysteries of Mithras.\n\nCurated by Péter Bencze, the exhibition approaches archaeology as a way to invent connections across time. Historical symbols and unfamiliar objects coexist as fragments of a world that may belong equally to the past and the future.",
+      "artists": [
+        {
+          "name": "Kata Tranker",
+          "instagram": {
+            "handle": "@kttrnkr",
+            "verified": true
+          }
+        },
+        {
+          "name": "Botond Keresztesi",
+          "instagram": {
+            "handle": "@keresztesibotond",
+            "verified": true
+          }
+        }
+      ],
+      "gallery": {
+        "name": "ASNI gallery",
+        "instagram": {
+          "handle": "@galerija_asni",
+          "verified": true
+        }
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Péter Bencze",
+              "instagram": {
+                "handle": "@everybodyneedsart",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Péter Bencze",
+              "instagram": {
+                "handle": "@everybodyneedsart",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Kristīne Madjare",
+              "instagram": {
+                "handle": "@kristinemadjare",
+                "verified": true
+              }
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "ASNI gallery"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: mithraeum-tranker-keresztesi-asni-riga-2026
+  // AI_INGEST_START: da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026
+  {
+    "slug": "da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026",
+    "title": "Dá-me uma gotinha de água",
+    "venue": "Balcony Gallery",
+    "gallery": "Balcony Gallery",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "year": "2026",
+    "dates": "9 October 2026 — 27 November 2026",
+    "startDate": "9 October 2026",
+    "endDate": "27 November 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Tiago Alexandre"
+    ],
+    "curator": "Domenico de Chirico",
+    "photographer": "Carbonara Studio",
+    "exhibitionText": "Domenico de Chirico",
+    "description": "Tiago Alexandre returns to childhood memories of Alentejo through turtles, water, clay, bronze and candlelight. Taking its title from a traditional song asking for a drop of water, the exhibition connects a dry landscape with a need for care and affection.\n\nCurated by Domenico de Chirico, the works hold tenderness alongside more difficult recollections. Vulnerable animal bodies and empty shells become a way to examine the contradictions carried within an intimate memory.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/01.webp",
+    "previewImage": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/01.webp",
+    "heroImage": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/02.webp",
+    "images": [
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/01.webp",
+        "orientation": "vertical",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/26.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/27.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/28.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/29.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/30.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/31.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/32.webp",
+        "orientation": "horizontal",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/33.webp",
+        "orientation": "vertical",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/34.webp",
+        "orientation": "vertical",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      },
+      {
+        "src": "/exhibitions/da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026/35.webp",
+        "orientation": "vertical",
+        "caption": "Tiago Alexandre at Balcony Gallery, Lisbon artwork Photo: Carbonara Studio."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Tiago Alexandre returns to childhood memories of Alentejo through turtles, water, clay, bronze and candlelight. Taking its title from a traditional song asking for a drop of water, the exhibition connects a dry landscape with a need for care and affection.\n\nCurated by Domenico de Chirico, the works hold tenderness alongside more difficult recollections. Vulnerable animal bodies and empty shells become a way to examine the contradictions carried within an intimate memory.",
+      "artists": [
+        {
+          "name": "Tiago Alexandre"
+        }
+      ],
+      "gallery": {
+        "name": "Balcony Gallery"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Domenico de Chirico"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Domenico de Chirico"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Carbonara Studio"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Balcony Gallery"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: da-me-uma-gotinha-de-agua-tiago-alexandre-lisbon-2026
+  // AI_INGEST_START: le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026
+  {
+    "slug": "le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026",
+    "title": "Le Syndrome de Warsprong",
+    "venue": "City Galerie Wien",
+    "gallery": "City Galerie Wien",
+    "city": "Vienna",
+    "country": "Austria",
+    "year": "2026",
+    "dates": "24 October 2026 — 6 December 2026",
+    "startDate": "24 October 2026",
+    "endDate": "6 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Jos de Gruyter",
+      "Harald Thys"
+    ],
+    "description": "Jos de Gruyter and Harald Thys present Le Syndrome de Warsprong at City Galerie Wien. This gallery of installation views and individual works documents the exhibition in Vienna, held from 24 October to 6 December 2026.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/02.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/15.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/21.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/22.webp",
+        "orientation": "vertical",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/26.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      },
+      {
+        "src": "/exhibitions/le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026/27.webp",
+        "orientation": "horizontal",
+        "caption": "Jos de Gruyter & Harald Thys at City Galerie Wien, Vienna Courtesy City Galerie Wien."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Jos de Gruyter and Harald Thys present Le Syndrome de Warsprong at City Galerie Wien. This gallery of installation views and individual works documents the exhibition in Vienna, held from 24 October to 6 December 2026.",
+      "artists": [
+        {
+          "name": "Jos de Gruyter"
+        },
+        {
+          "name": "Harald Thys"
+        }
+      ],
+      "gallery": {
+        "name": "City Galerie Wien"
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "City Galerie Wien"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "City Galerie Wien"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026
+  // AI_INGEST_START: men-at-work-bruno-zhu-holstebro-2026
+  {
+    "slug": "men-at-work-bruno-zhu-holstebro-2026",
+    "title": "Men at Work",
+    "venue": "Huset for Kunst & Design",
+    "gallery": "Huset for Kunst & Design",
+    "city": "Holstebro",
+    "country": "Denmark",
+    "year": "2026",
+    "dates": "12 September 2026 — 14 February 2027",
+    "startDate": "12 September 2026",
+    "endDate": "14 February 2027",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Bruno Zhu"
+    ],
+    "photographer": "David Stjernholm (day) and Mikkel Kaldal (night)",
+    "description": "Bruno Zhu turns a corridor at Huset for Kunst & Design into a procession of fashion images and traffic cones. Male models from Dolce & Gabbana campaigns appear as life-sized cut-outs on gift-wrapped sandwich boards, paired with cones that echo their poses.\n\nThe installation draws a connection between highly visible bodies and anonymous functional objects. It considers how strength, display and supporting roles shape representations of masculinity, in dialogue with Zhu’s concurrent exhibition Women Upstairs in Copenhagen.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/02.webp",
+    "images": [
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/01.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/06.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/15.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      },
+      {
+        "src": "/exhibitions/men-at-work-bruno-zhu-holstebro-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Bruno Zhu at Huset for Kunst & Design, Holstebro Photo: David Stjernholm (day) and Mikkel Kaldal (night)."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Bruno Zhu turns a corridor at Huset for Kunst & Design into a procession of fashion images and traffic cones. Male models from Dolce & Gabbana campaigns appear as life-sized cut-outs on gift-wrapped sandwich boards, paired with cones that echo their poses.\n\nThe installation draws a connection between highly visible bodies and anonymous functional objects. It considers how strength, display and supporting roles shape representations of masculinity, in dialogue with Zhu’s concurrent exhibition Women Upstairs in Copenhagen.",
+      "artists": [
+        {
+          "name": "Bruno Zhu"
+        }
+      ],
+      "gallery": {
+        "name": "Huset for Kunst & Design"
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "David Stjernholm (day) and Mikkel Kaldal (night)"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Huset for Kunst & Design"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: men-at-work-bruno-zhu-holstebro-2026
+  // AI_INGEST_START: a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026
+  {
+    "slug": "a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026",
+    "title": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future",
+    "venue": "PrivatePrint",
+    "gallery": "PrivatePrint",
+    "city": "Skopje",
+    "country": "North Macedonia",
+    "year": "2026",
+    "dates": "20 November 2026 — 11 December 2026",
+    "startDate": "20 November 2026",
+    "endDate": "11 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Gjorgji Despodov"
+    ],
+    "curator": "Ilija Prokopiev and Marija Hristova",
+    "photographer": "Aleksandra Kostadinovska",
+    "description": "Gjorgji Despodov imagines an institute studying the recent future through the remains of internet culture and consumer desire. A Labubu fountain, a computer resembling a doll’s house and a furry relief become artefacts in a speculative display.\n\nCurated by Ilija Prokopiev and Marija Hristova, the exhibition at PrivatePrint connects cuteness, technological objects and the production of collective memory. Familiar commodities are treated as archaeological evidence from a world whose chronology has become unstable.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/cover-user-20261210.webp",
+    "previewImage": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/cover-user-20261210.webp",
+    "heroImage": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      },
+      {
+        "src": "/exhibitions/a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "A Bright Past Is Ahead of Us: Institute for Post-Labubu Studies: A User’s Guide to the Recent Future, PrivatePrint, Skopje, 2026. Exhibition documentation. Photo: Aleksandra Kostadinovska."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Gjorgji Despodov imagines an institute studying the recent future through the remains of internet culture and consumer desire. A Labubu fountain, a computer resembling a doll’s house and a furry relief become artefacts in a speculative display.\n\nCurated by Ilija Prokopiev and Marija Hristova, the exhibition at PrivatePrint connects cuteness, technological objects and the production of collective memory. Familiar commodities are treated as archaeological evidence from a world whose chronology has become unstable.",
+      "artists": [
+        {
+          "name": "Gjorgji Despodov"
+        }
+      ],
+      "gallery": {
+        "name": "PrivatePrint"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Ilija Prokopiev and Marija Hristova"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Aleksandra Kostadinovska"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "PrivatePrint"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: a-bright-past-is-ahead-of-us-gjorgji-despodov-skopje-2026
+  // AI_INGEST_START: off-season-zhao-rundong-gallery-fractal-shanghai-2026
+  {
+    "slug": "off-season-zhao-rundong-gallery-fractal-shanghai-2026",
+    "title": "Off-Season",
+    "venue": "Gallery Fractal",
+    "gallery": "Gallery Fractal",
+    "city": "Shanghai",
+    "country": "China",
+    "year": "2026",
+    "dates": "10 November 2026 — 12 December 2026",
+    "startDate": "10 November 2026",
+    "endDate": "12 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Zhao Rundong"
+    ],
+    "description": "Zhao Rundong brings the visual language of souvenirs, tourist displays and mass-produced objects into Gallery Fractal. Sculptural arrangements move between the shop, the warehouse and the parking area, connecting images circulating online with the materials of industrial reproduction.\n\nOff-Season considers the unstable status of the original and the replica. Objects appear suspended between their promised destination and a quieter afterlife, when a familiar attraction becomes an unfamiliar thing.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/01.webp",
+    "previewImage": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/01.webp",
+    "heroImage": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/03.webp",
+    "images": [
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/01.webp",
+        "orientation": "vertical",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/02.webp",
+        "orientation": "vertical",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      },
+      {
+        "src": "/exhibitions/off-season-zhao-rundong-gallery-fractal-shanghai-2026/22.webp",
+        "orientation": "horizontal",
+        "caption": "Off-Season, Gallery Fractal, Shanghai, 2026. Exhibition documentation. Courtesy Gallery Fractal."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Zhao Rundong brings the visual language of souvenirs, tourist displays and mass-produced objects into Gallery Fractal. Sculptural arrangements move between the shop, the warehouse and the parking area, connecting images circulating online with the materials of industrial reproduction.\n\nOff-Season considers the unstable status of the original and the replica. Objects appear suspended between their promised destination and a quieter afterlife, when a familiar attraction becomes an unfamiliar thing.",
+      "artists": [
+        {
+          "name": "Zhao Rundong"
+        }
+      ],
+      "gallery": {
+        "name": "Gallery Fractal"
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Gallery Fractal"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Gallery Fractal"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: off-season-zhao-rundong-gallery-fractal-shanghai-2026
+  // AI_INGEST_START: faux-camo-rosie-clements-los-angeles-2026
+  {
+    "slug": "faux-camo-rosie-clements-los-angeles-2026",
+    "title": "Faux Camo",
+    "venue": "Megan Mulrooney Gallery",
+    "gallery": "Megan Mulrooney Gallery",
+    "city": "Los Angeles",
+    "country": "United States",
+    "year": "2026",
+    "dates": "7 November 2026 — 19 December 2026",
+    "startDate": "7 November 2026",
+    "endDate": "19 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Rosie Clements"
+    ],
+    "description": "Rosie Clements prints photographs of crowds and flowers directly onto bubble wrap. The regular cells fragment each image into small raised units: recognisable at a distance, increasingly abstract when viewed close up.\n\nIn Faux Camo, older photographs of people meet recent floral images through colour, blur and overlapping forms. Clear plexiglass enclosures preserve the works’ tactile surfaces while interrupting the urge to touch them, making the physical act of looking part of the exhibition.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/01.webp",
+    "previewImage": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/01.webp",
+    "heroImage": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/02.webp",
+        "orientation": "vertical",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/07.webp",
+        "orientation": "horizontal",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/08.webp",
+        "orientation": "horizontal",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      },
+      {
+        "src": "/exhibitions/faux-camo-rosie-clements-los-angeles-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Faux Camo, Megan Mulrooney Gallery, Los Angeles, 2026. Exhibition documentation. Courtesy Megan Mulrooney Gallery."
+      }
+    ],
+    "social": {
+      "status": "published",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Rosie Clements prints photographs of crowds and flowers directly onto bubble wrap. The regular cells fragment each image into small raised units: recognisable at a distance, increasingly abstract when viewed close up.\n\nIn Faux Camo, older photographs of people meet recent floral images through colour, blur and overlapping forms. Clear plexiglass enclosures preserve the works’ tactile surfaces while interrupting the urge to touch them, making the physical act of looking part of the exhibition.",
+      "artists": [
+        {
+          "name": "Rosie Clements"
+        }
+      ],
+      "gallery": {
+        "name": "Megan Mulrooney Gallery"
+      },
+      "credits": [
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Megan Mulrooney Gallery"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Megan Mulrooney Gallery"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: faux-camo-rosie-clements-los-angeles-2026
+  // AI_INGEST_START: les-communards-brussels-2026
+  {
+    "slug": "les-communards-brussels-2026",
+    "title": "Les Communards",
+    "venue": "Les Communards",
+    "gallery": "Les Communards",
+    "city": "Brussels",
+    "country": "Belgium",
+    "year": "2026",
+    "dates": "22 November 2026 — 13 December 2026",
+    "startDate": "22 November 2026",
+    "endDate": "13 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Aline Bouvy",
+      "Marius Goldhorn",
+      "Fabian Herkenhoener",
+      "Marcel Hiller",
+      "Martin Kippenberger",
+      "Helene Loh",
+      "Céline Mathieu",
+      "Nick Oberthaler",
+      "Max Precht",
+      "Zoé Marie Rossmannek"
+    ],
+    "photographer": "Isabella Arthuis",
+    "exhibitionText": "Marius Goldhorn",
+    "description": "Les Communards brings together painting, sculpture, moving image and found imagery at the Brussels space of the same name. The works range from altered everyday materials and assembled figures to photographic fragments and video.\n\nAn accompanying text by Marius Goldhorn moves between flooding, the measurement of land, changing climate and the crossing of boundaries. These references place the exhibition’s different practices within a broader reflection on order and disruption.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/les-communards-brussels-2026/01.webp",
+    "previewImage": "/exhibitions/les-communards-brussels-2026/01.webp",
+    "heroImage": "/exhibitions/les-communards-brussels-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/13.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/20.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/21.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/22.webp",
+        "orientation": "vertical",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/23.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      },
+      {
+        "src": "/exhibitions/les-communards-brussels-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "Les Communards, Les Communards, Brussels, 2026. Exhibition documentation. Photo: Isabella Arthuis."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Les Communards brings together painting, sculpture, moving image and found imagery at the Brussels space of the same name. The works range from altered everyday materials and assembled figures to photographic fragments and video.\n\nAn accompanying text by Marius Goldhorn moves between flooding, the measurement of land, changing climate and the crossing of boundaries. These references place the exhibition’s different practices within a broader reflection on order and disruption.",
+      "artists": [
+        {
+          "name": "Aline Bouvy"
+        },
+        {
+          "name": "Marius Goldhorn"
+        },
+        {
+          "name": "Fabian Herkenhoener"
+        },
+        {
+          "name": "Marcel Hiller"
+        },
+        {
+          "name": "Martin Kippenberger"
+        },
+        {
+          "name": "Helene Loh"
+        },
+        {
+          "name": "Céline Mathieu"
+        },
+        {
+          "name": "Nick Oberthaler"
+        },
+        {
+          "name": "Max Precht"
+        },
+        {
+          "name": "Zoé Marie Rossmannek"
+        }
+      ],
+      "gallery": {
+        "name": "Les Communards"
+      },
+      "credits": [
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Marius Goldhorn"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Isabella Arthuis"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "Les Communards"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: les-communards-brussels-2026
+  // AI_INGEST_START: built-for-drifting-spoiler-berlin-2026
+  {
+    "slug": "built-for-drifting-spoiler-berlin-2026",
+    "title": "Built for Drifting",
+    "venue": "SPOILER",
+    "gallery": "SPOILER",
+    "city": "Berlin",
+    "country": "Germany",
+    "year": "2026",
+    "dates": "2 October 2026 — 4 October 2026",
+    "startDate": "2 October 2026",
+    "endDate": "4 October 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Asma Ben Slama",
+      "Anna de Castro Barbosa",
+      "Titi M. Cerina",
+      "Maxime Chabal",
+      "Manuel Cornelius",
+      "Antoine Dochniak",
+      "Lou Oberto",
+      "Nelson Heinemann",
+      "Antonin Sambussy",
+      "Coco Schütte",
+      "Millie Schwier",
+      "ana zeno de courcy",
+      "Ko Sin Tung"
+    ],
+    "curator": "Maxime Chabal",
+    "photographer": "Ko Sin Tung",
+    "exhibitionText": "Maxime Chabal",
+    "description": "Built for Drifting brings together works whose industrial materials and orderly structures begin to give way. Surfaces bend, supports become uncertain and functional objects suggest other forms of contact.\n\nCurated by Maxime Chabal at SPOILER, the exhibition approaches this drift as a change within a structure rather than its complete collapse. Weight, desire and vulnerability appear through the ways an assembled form holds together, leans towards another or becomes open to an unforeseen use.",
+    "descriptionKind": "overview",
+    "coverImage": "/exhibitions/built-for-drifting-spoiler-berlin-2026/01.webp",
+    "previewImage": "/exhibitions/built-for-drifting-spoiler-berlin-2026/01.webp",
+    "heroImage": "/exhibitions/built-for-drifting-spoiler-berlin-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Nelson Heinemann, BACCHANAL BASIN I, 2026 ; Maxime Chabal, Grey Waters, 2025 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Ko Sin Tung, Puzzle and perplex - the problem solver, 2025; Nelson Heinemann, BACCHANAL BASIN I, 2026; Antoine Dochniak & Lou Oberto, 1st movement ( Marion ),  2026; Maxime Chabal, When the abyss winks back, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/03.webp",
+        "orientation": "horizontal",
+        "caption": "Maxime Chabal, Grey Waters, 2025 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/04.webp",
+        "orientation": "horizontal",
+        "caption": "Ko Sin Tung, Puzzle and perplex - the problem solver, 2025 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Nelson Heinemann, CEREMONIAL LOTIUM TANK II, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Antoine Dochniak & Lou Oberto, 1st movement ( Marion ), 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Antoine Dochniak & Lou Oberto, 1st movement ( Marion ), 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Antoine Dochniak & Lou Oberto, 1st movement ( Marion ), 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Asma Ben Slama, Phantom Dead, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Anna de Castro Barbosa & Titi M. Cerina, Of Rush and Lies, 2026 ; Antonin Sambussy, Il résonnait comme la peau d’un tambours, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/11.webp",
+        "orientation": "horizontal",
+        "caption": "Antonin Sambussy, Il résonnait comme la peau d’un tambours, 2026; Millie Schwier, Verzögerungen im Betriebsablauf, 2026; Anna de Castro Barbosa & Titi M. Cerina, Stainless, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/12.webp",
+        "orientation": "horizontal",
+        "caption": "Anna de Castro Barbosa & Titi M. Cerina, Stainless, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/13.webp",
+        "orientation": "horizontal",
+        "caption": "Millie Schwier, Verzögerungen im Betriebsablauf, 2026; Coco Schütte, Looney Tunes, 2026; Manuel Cornelius, self-portrait as an unloved building, 2023; Nelson Heinemann, CEREMONIAL LOTIUM TANK I, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Manuel Cornelius, self-portrait as an unloved building, 2023; Nelson Heinemann, CEREMONIAL LOTIUM TANK I, 2026; Antonin Sambussy, Il résonnait comme la peau d’un tambours, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Manuel Cornelius, self-portrait as an unloved building, 2023 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Antonin Sambussy, Il résonnait comme la peau d’un tambours, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Nelson Heinemann, CEREMONIAL LOTIUM TANK I, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/18.webp",
+        "orientation": "vertical",
+        "caption": "Coco Schütte, Looney Tunes, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/19.webp",
+        "orientation": "horizontal",
+        "caption": "Coco Schütte, Looney Tunes, 2026 Photo: Ko Sin Tung."
+      },
+      {
+        "src": "/exhibitions/built-for-drifting-spoiler-berlin-2026/20.webp",
+        "orientation": "horizontal",
+        "caption": "ana zeno de courcy, RUST, Performance with Kyte Levin Brüggmann, Elle Burgess, Zeynep Bafralı, 2026 Photo: Ko Sin Tung."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "captionFormat": "editorial-overview",
+      "excerpt": "Built for Drifting brings together works whose industrial materials and orderly structures begin to give way. Surfaces bend, supports become uncertain and functional objects suggest other forms of contact.\n\nCurated by Maxime Chabal at SPOILER, the exhibition approaches this drift as a change within a structure rather than its complete collapse. Weight, desire and vulnerability appear through the ways an assembled form holds together, leans towards another or becomes open to an unforeseen use.",
+      "artists": [
+        {
+          "name": "Asma Ben Slama"
+        },
+        {
+          "name": "Anna de Castro Barbosa"
+        },
+        {
+          "name": "Titi M. Cerina"
+        },
+        {
+          "name": "Maxime Chabal"
+        },
+        {
+          "name": "Manuel Cornelius"
+        },
+        {
+          "name": "Antoine Dochniak"
+        },
+        {
+          "name": "Lou Oberto"
+        },
+        {
+          "name": "Nelson Heinemann"
+        },
+        {
+          "name": "Antonin Sambussy"
+        },
+        {
+          "name": "Coco Schütte"
+        },
+        {
+          "name": "Millie Schwier"
+        },
+        {
+          "name": "ana zeno de courcy"
+        },
+        {
+          "name": "Ko Sin Tung"
+        }
+      ],
+      "gallery": {
+        "name": "SPOILER"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Maxime Chabal"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Maxime Chabal"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "Ko Sin Tung"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "SPOILER"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: built-for-drifting-spoiler-berlin-2026
+  // AI_INGEST_START: endlessly-drawn-ricardo-meli-winterthur-2026
+  {
+    "slug": "endlessly-drawn-ricardo-meli-winterthur-2026",
+    "title": "Endlessly Drawn",
+    "venue": "NEU!",
+    "gallery": "NEU!",
+    "city": "Winterthur",
+    "country": "Switzerland",
+    "year": "2026",
+    "dates": "4 December 2026 — 31 December 2026",
+    "startDate": "4 December 2026",
+    "endDate": "31 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Ricardo Meli"
+    ],
+    "curator": "Jürgen Baumann and Bene Andrist",
+    "photographer": "brechtolddinkelbrot",
+    "exhibitionText": "Jürgen Baumann",
+    "description": "The lookout.A place from which to keep watch. With a wide view and a long view, watch is kept, the surroundings scanned for danger. Waiting for something to happen. An active state that condemns you to apparent passivity. It ends only when an event occurs or the watch has run its course. But what if neither happens? Or if the event does not arrive with the hoped-for force? An unbearable limbo.\nKeeping watch calls for a watchful mind. An activity that is barely one.\nSomething flickers at the edge of vision. A sign? Head down, carry on. The light of the crystals draws us in as if by magic. The peaks and troughs of financial speculation. Will-o'-the-wisps, false trails and support, an oppressive noise in our ears. We wander ever deeper into the unknown. A pale finger glides smoothly across the interface. Utmost concentration. A construction that keeps the resting body in motion, runs a finely jointed feeler over the skin. Measures its energy levels and reads its needs from the data. Fed and pampered.\nThe whirring is deafening by now. Millions upon millions of clicking relays and bytes produce the monotonous sound. Their codes begin to ripple ever more violently, setting the hard covers and casings into rhythmic vibration. Spellbound, we watch this hypnotic dance. Is this the event we are waiting for?\n\nAudio sampled and mastered by Pascal Lund-Jensen.\n\nPoster created by Data-Orbit specifically for the work Endlessly Drawn.",
+    "coverImage": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/01.webp",
+    "previewImage": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/01.webp",
+    "heroImage": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/14.webp",
+    "images": [
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/01.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/02.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/05.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/06.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/09.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/10.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/13.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/14.webp",
+        "orientation": "horizontal",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/15.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/16.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/17.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/18.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/20.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/21.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/22.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/23.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/24.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      },
+      {
+        "src": "/exhibitions/endlessly-drawn-ricardo-meli-winterthur-2026/25.webp",
+        "orientation": "vertical",
+        "caption": "Endlessly Drawn, NEU!, Winterthur, 2026. Exhibition documentation. Photo: brechtolddinkelbrot."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "artists": [
+        {
+          "name": "Ricardo Meli"
+        }
+      ],
+      "gallery": {
+        "name": "NEU!"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Jürgen Baumann and Bene Andrist"
+            }
+          ]
+        },
+        {
+          "role": "Text",
+          "people": [
+            {
+              "name": "Jürgen Baumann"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "brechtolddinkelbrot"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "NEU!"
+            }
+          ]
+        },
+        {
+          "role": "Audio",
+          "people": [
+            {
+              "name": "Pascal Lund-Jensen"
+            }
+          ]
+        },
+        {
+          "role": "Poster",
+          "people": [
+            {
+              "name": "Data-Orbit"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: endlessly-drawn-ricardo-meli-winterthur-2026
+  // AI_INGEST_START: trespass-group-exhibition-london-2026
+  {
+    "slug": "trespass-group-exhibition-london-2026",
+    "title": "Trespass",
+    "venue": "26 Barrett Street",
+    "gallery": "26 Barrett Street",
+    "city": "London",
+    "country": "United Kingdom",
+    "year": "2026",
+    "dates": "3 December 2026 — 6 December 2026",
+    "startDate": "3 December 2026",
+    "endDate": "6 December 2026",
+    "dateSource": "exhibition",
+    "postDate": "10 December 2026",
+    "sortDate": "2026-12-10",
+    "artists": [
+      "Mike Ballard",
+      "Noel Douglas",
+      "Laurie Driver",
+      "Miles Glyn",
+      "Jess Hurd",
+      "Luyda Kalinichenko",
+      "Faris Nakamura",
+      "Pavel Otdelnov",
+      "TuRist"
+    ],
+    "curator": "Il Gurn",
+    "description": "You are reading a press release.\n\nFor four days this December nine artists occupy a commercial space on a short let, at the market rate for the street. In the UK where what is deemed ‘out of place’ gets pushed underground or to the periphery, Trespass has taken a lease in Marylebone instead. The very presence of the selected body of works here constitutes the exhibition's first act: trespass is to rent the room.\r\n\r\nThe brief doesn’t ask to illustrate ‘trespass’. It asks instead what it actually interrupts in the country where trespass remains a civil matter in principle but is criminal in a growing list of places and circumstances; the Police, Crime, Sentencing and Courts Act 2022 and the Public Order Act 2023 have been extending that list.\r\n\r\nThe artists trespass in different directions: upon genre conventions, against public taste, upon the official canon, the iconography of power, into the functioning of “the system”, on the city’s background. However it is expressed, through various media and methods, directly or metaphorically, through research or activism, the effect of the transgression is continuing incongruity.\r\n\r\nWho gets to be radical? Mike Ballard has painted the working tape of his own police interview recorded after he was caught trespassing on the railways; the state spent an hour trying to get something out of him and got a sequence of “no comment”. The painting of that state failure will be in W1.\r\n\r\nYou are reading a press release.\r\n\r\nThe exhibition is entirely permitted and Trespass will not be banned — it will be liked, which is the modern form of containment: exposure is yet another product. Visitors looking for a position to agree with will find the exhibition unhelpful. Perhaps it is for those who want art to cost them something.\r\n\r\nTrespass is also a different relationship to time. While “contemporary” life runs on hyperactivity that pushes all slowness, reflection to the edge of attention, trespass can be viewed as a detour and an interval of inter-time. Such intervals do not merely slow things down; they also serve to order and shape. Without them, there is only a chaos of events. Energy of trespass lies in the ability to disrupt one state and give rise to another.\r\n\r\nYou have read a press release.",
+    "coverImage": "/exhibitions/trespass-group-exhibition-london-2026/01.webp",
+    "previewImage": "/exhibitions/trespass-group-exhibition-london-2026/01.webp",
+    "heroImage": "/exhibitions/trespass-group-exhibition-london-2026/01.webp",
+    "images": [
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/01.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/02.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/03.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/04.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/05.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/06.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/07.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/08.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/09.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/10.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/11.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/12.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/13.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/14.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/15.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/16.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/17.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/18.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/19.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/20.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/21.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/22.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/23.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/24.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/25.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/26.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/27.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/28.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/29.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/30.webp",
+        "orientation": "horizontal",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      },
+      {
+        "src": "/exhibitions/trespass-group-exhibition-london-2026/31.webp",
+        "orientation": "vertical",
+        "caption": "Trespass, 26 Barrett Street, London, 2026. Exhibition documentation. Courtesy the artists and Il Gurn."
+      }
+    ],
+    "social": {
+      "status": "draft",
+      "revision": 1,
+      "language": "en",
+      "artists": [
+        {
+          "name": "Mike Ballard"
+        },
+        {
+          "name": "Noel Douglas"
+        },
+        {
+          "name": "Laurie Driver"
+        },
+        {
+          "name": "Miles Glyn"
+        },
+        {
+          "name": "Jess Hurd"
+        },
+        {
+          "name": "Luyda Kalinichenko"
+        },
+        {
+          "name": "Faris Nakamura"
+        },
+        {
+          "name": "Pavel Otdelnov"
+        },
+        {
+          "name": "TuRist"
+        }
+      ],
+      "gallery": {
+        "name": "26 Barrett Street"
+      },
+      "credits": [
+        {
+          "role": "Curator",
+          "people": [
+            {
+              "name": "Il Gurn"
+            }
+          ]
+        },
+        {
+          "role": "Photo",
+          "people": [
+            {
+              "name": "26 Barrett Street"
+            }
+          ]
+        },
+        {
+          "role": "Courtesy",
+          "people": [
+            {
+              "name": "26 Barrett Street"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  // AI_INGEST_END: trespass-group-exhibition-london-2026
+
   // AI_INGEST_START: 99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026
   {
     "slug": "99-pinches-of-hesitation-jiang-jie-spurs-beijing-2026",

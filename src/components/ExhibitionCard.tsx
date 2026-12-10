@@ -83,6 +83,12 @@ const ALL_IMAGE_SLIDESHOW_SLUGS = new Set([
 // These galleries start with the chosen preview, then cycle through the
 // remaining photographs regardless of their orientation.
 const COVER_FIRST_SLIDESHOW_SLUGS = new Set([
+  "les-communards-brussels-2026",
+  "faux-camo-rosie-clements-los-angeles-2026",
+  "le-syndrome-de-warsprong-de-gruyter-thys-vienna-2026",
+  "mithraeum-tranker-keresztesi-asni-riga-2026",
+  "vessels-engine-room-kolb-martinez-graz-2026",
+  "slumber-igor-hosnedl-hunt-kastner-prague-2026",
   "thinking-through-your-cracks-and-veins-hamburg-2026",
   "dream-cafe-alta-art-space-malmo-2026",
   "desire-dissection-leo-pum-solo-contemporary-madrid-2026",

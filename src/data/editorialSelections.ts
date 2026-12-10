@@ -5,6 +5,7 @@ import type { EditorialCredit } from "./editorialCredits";
 import { OPPORTUNITIES } from "./opportunities";
 import { submittedOpportunitySelections } from "./submittedOpportunitySelections";
 import { artcnomadInterviews } from "./artcnomadInterviews";
+import { homeEditorialPlacements } from "./homeEditorialPlacements";
 
 // A curated Editorial article that groups existing exhibitions from the
 // FindArt database under a shared theme. Everything except the intro
@@ -107,6 +108,7 @@ export type EditorialSelectionCardData = {
   subtitle: string;
   kind: EditorialSelection["kind"];
   image: string;
+  feedAfterExhibitionSlug: string;
   author?: string;
   format?: "Interview" | "Dialogue";
 };
@@ -344,7 +346,11 @@ export function getEditorialSelectionCoverImage(selection: EditorialSelection): 
 export function getEditorialSelectionCard(selection: EditorialSelection): EditorialSelectionCardData | null {
   const image = getEditorialSelectionCoverImage(selection);
   if (!image) return null;
-  return { slug: selection.slug, title: selection.title, subtitle: selection.subtitle, kind: selection.kind, image,
+  const feedAfterExhibitionSlug = homeEditorialPlacements[selection.slug];
+  if (!feedAfterExhibitionSlug || !getExhibition(feedAfterExhibitionSlug)) {
+    throw new Error(`Set an existing exhibition in homeEditorialPlacements when publishing "${selection.slug}".`);
+  }
+  return { slug: selection.slug, title: selection.title, subtitle: selection.subtitle, kind: selection.kind, image, feedAfterExhibitionSlug,
     ...(selection.kind === "interview" ? { format: selection.format } : {}),
     ...(selection.kind === "essay" ? { author: selection.author } : {}) };
 }
