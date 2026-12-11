@@ -1,3 +1,4 @@
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { getExhibition, type Exhibition } from "@/data/exhibitions";
@@ -161,7 +162,7 @@ function ExhibitionSection({
         {String(index + 1).padStart(2, "0")}
       </p>
       <h2 className="editorial-serif mt-3 break-words text-[clamp(1.15rem,2.4vw,1.6rem)] leading-[1.1] tracking-[-0.02em]">
-        <Link href={`/exhibitions/${exhibition.slug}`} className="hover:opacity-70 transition-opacity">
+        <Link href={exhibitionHref(exhibition)} className="hover:opacity-70 transition-opacity">
           {displayTitle}
         </Link>
       </h2>
@@ -232,7 +233,7 @@ function ExhibitionSection({
   );
 
   const visual = (
-    <Link href={`/exhibitions/${exhibition.slug}`} className="group block min-w-0">
+    <Link href={exhibitionHref(exhibition)} className="group block min-w-0">
       <div className="relative aspect-[4/5] w-full max-w-[300px] overflow-hidden bg-neutral-100 md:max-w-none">
         <Image
           src={cover}

@@ -1,3 +1,4 @@
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { exhibitions, type Exhibition } from "@/data/exhibitions";
@@ -364,7 +365,7 @@ function RelatedExhibitions({
             </>
           );
           const className = "group block";
-          const href = `/exhibitions/${relatedExhibition.slug}`;
+          const href = exhibitionHref(relatedExhibition);
 
           return preservePanelNavigation ? (
             <Link

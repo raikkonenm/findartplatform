@@ -1,3 +1,4 @@
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment } from "react";
@@ -88,7 +89,7 @@ export function EditorialEssayArticle({ selection }: { selection: EssayEditorial
           {exhibition && <>
           <p className="text-[10px] uppercase tracking-[0.28em] text-neutral-500">Explore the exhibition</p>
           <Link
-            href={`/exhibitions/${exhibition.slug}`}
+            href={exhibitionHref(exhibition)}
             className="mt-4 inline-block text-[14px] leading-6 underline decoration-neutral-300 underline-offset-4 transition-opacity hover:opacity-60"
           >
             {exhibition.title} — {selection.artistName} at {exhibition.gallery} →

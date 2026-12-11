@@ -1,3 +1,4 @@
+import { exhibitionIdFromUrlSlug } from "./exhibitionUrls";
 import { salivaImport13Seeds } from "./salivaImport13";
 import { coverImageForTitle } from "./coverImages";
 import type { ContentPublication } from "./contentDelivery";
@@ -24525,5 +24526,6 @@ export const exhibitions: Exhibition[] = [...mappedExhibitions].sort(byPublished
 export const homepageExhibitions: Exhibition[] = [...mappedExhibitions].sort(byPublishedOrder(exploreOrderIndex));
 
 export function getExhibition(slug: string) {
-  return exhibitions.find((exhibition) => exhibition.slug === slug);
+  const id = exhibitionIdFromUrlSlug(slug);
+  return exhibitions.find((exhibition) => exhibition.slug === id);
 }

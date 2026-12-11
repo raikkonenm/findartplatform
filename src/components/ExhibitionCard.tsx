@@ -1,5 +1,6 @@
 "use client";
 
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import type { Exhibition } from "@/data/exhibitions";
@@ -159,7 +160,7 @@ export function ExhibitionCard({
     // flex layout (48px column gap, 64px row gap), so the card itself
     // stays markup-only — no wrapper margins here.
     <article className="group relative">
-      <Link href={`/exhibitions/${exhibition.slug}`} prefetch={false} className="block">
+      <Link href={exhibitionHref(exhibition)} prefetch={false} className="block">
         <div className={`archive-card-media relative ${aspect} overflow-hidden bg-neutral-100`}>
           {!desktopSlideshow && <Image
             src={exhibition.coverImage ?? exhibition.previewImage}

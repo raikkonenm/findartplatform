@@ -1,3 +1,4 @@
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { getEditorialArtist, getEditorialArtistMeta } from "@/data/editorial";
@@ -127,7 +128,7 @@ function ArtistSection({
       {exhibition ? (
         <div className="mt-7 border-l border-neutral-200 pl-4 text-[13px] leading-[1.55] text-neutral-700">
           <p className="text-[10px] uppercase tracking-[0.22em] text-neutral-500">Featured in</p>
-          <Link href={`/exhibitions/${exhibition.slug}`} className={`mt-2 inline-block ${LINK_CLASS}`}>
+          <Link href={exhibitionHref(exhibition)} className={`mt-2 inline-block ${LINK_CLASS}`}>
             {displayExhibitionTitle(exhibition.title)} →
           </Link>
           <p className="mt-1">
@@ -169,7 +170,7 @@ function ArtistSection({
 
   const visual = image ? (
     <Link
-      href={exhibition ? `/exhibitions/${exhibition.slug}` : `/features/${editorialArtist?.slug}`}
+      href={exhibition ? exhibitionHref(exhibition) : `/features/${editorialArtist?.slug}`}
       className="group block min-w-0"
     >
       <div className="relative aspect-[4/5] w-full max-w-[300px] overflow-hidden bg-neutral-100 md:max-w-none">

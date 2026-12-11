@@ -1,5 +1,6 @@
 "use client";
 
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import { isOpportunityLinkOpen } from "@/lib/opportunityAvailability";
 import { useOpportunityClock } from "@/lib/useOpportunityClock";
 import Link from "next/link";
@@ -141,7 +142,7 @@ export function GlobalSearchOverlay() {
       ]
         .filter(Boolean)
         .join(" · "),
-      href: `/exhibitions/${exhibition.slug}`,
+      href: exhibitionHref(exhibition),
       haystack: [
         exhibition.subtitle,
         exhibition.gallery,

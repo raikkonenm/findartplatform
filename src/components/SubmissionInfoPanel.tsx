@@ -1,5 +1,6 @@
 "use client";
 
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { getExhibition, type Exhibition } from "@/data/exhibitions";
@@ -73,7 +74,7 @@ export function RelatedExhibitionsRow({
           const displayTitle = displayExhibitionTitle(exhibition.title);
           const image = exhibition.coverImage ?? exhibition.previewImage;
           const venue = exhibition.gallery ?? exhibition.venue;
-          const href = `/exhibitions/${exhibition.slug}`;
+          const href = exhibitionHref(exhibition);
           return (
             <Link
               key={exhibition.slug}

@@ -1,3 +1,4 @@
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import type { MetadataRoute } from "next";
 import { getOpenOpportunities, isOpportunityOpen } from "@/lib/opportunityAvailability";
 
@@ -43,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const exhibitionPages: MetadataRoute.Sitemap = exhibitions.map(
-    (exhibition) => ({ url: `${SITE_URL}/exhibitions/${exhibition.slug}` }),
+    (exhibition) => ({ url: `${SITE_URL}${exhibitionHref(exhibition)}` }),
   );
 
   // Entity taxonomy pages — plural canonical routes only.

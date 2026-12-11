@@ -1,3 +1,4 @@
+import { exhibitionHref } from "@/data/exhibitionUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { editorialRelatedContent } from "@/data/editorialRelatedContent";
@@ -13,7 +14,7 @@ export function EditorialRelatedContent({ selectionSlug }: { selectionSlug: stri
     const title = editorial?.title ?? exhibition?.title;
     const image = editorial ? getEditorialSelectionCoverImage(editorial) : exhibition?.coverImage ?? exhibition?.previewImage;
     if (!title || !image) throw new Error(`Missing related ${entry.kind}: ${entry.slug}`);
-    return { ...entry, title, image, href: `/${entry.kind === "editorial" ? "editorial" : "exhibitions"}/${entry.slug}` };
+    return { ...entry, title, image, href: exhibition ? exhibitionHref(exhibition) : `/editorial/${entry.slug}` };
   });
 
   return (

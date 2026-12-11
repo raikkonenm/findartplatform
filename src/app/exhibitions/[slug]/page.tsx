@@ -1,3 +1,4 @@
+import { exhibitionHref, exhibitionUrlSlug } from "@/data/exhibitionUrls";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import HomePageClient from "../../HomePageClient";
@@ -17,7 +18,7 @@ type DetailPageProps = {
 };
 
 export function generateStaticParams() {
-  return exhibitions.map((exhibition) => ({ slug: exhibition.slug }));
+  return exhibitions.map((exhibition) => ({ slug: exhibitionUrlSlug(exhibition) }));
 }
 
 /**
@@ -94,7 +95,7 @@ export async function generateMetadata({
 
   const title = buildSeoTitle(exhibition);
   const description = buildSeoDescription(exhibition);
-  const canonical = `${SITE_URL}/exhibitions/${exhibition.slug}`;
+  const canonical = `${SITE_URL}${exhibitionHref(exhibition)}`;
   const image = exhibition.coverImage ?? exhibition.previewImage;
   const displayTitle = displayExhibitionTitle(exhibition.title);
 
@@ -126,7 +127,7 @@ export async function generateMetadata({
  * viewers, structured data for Google.
  */
 function buildJsonLd(exhibition: Exhibition): Record<string, unknown> {
-  const canonical = `${SITE_URL}/exhibitions/${exhibition.slug}`;
+  const canonical = `${SITE_URL}${exhibitionHref(exhibition)}`;
   const displayTitle = displayExhibitionTitle(exhibition.title);
   const startDate = toIsoDate(exhibition.startDate);
   const endDate = toIsoDate(exhibition.endDate);

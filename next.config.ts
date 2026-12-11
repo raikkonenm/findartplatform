@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { exhibitionUrlAliases } from "./src/data/exhibitionUrls";
 
 const nextConfig: NextConfig = {
   turbopack: {
@@ -46,6 +47,12 @@ const nextConfig: NextConfig = {
         destination: "https://www.findartplatform.com/:path*",
         permanent: true,
       },
+      // Exact detail routes only: image directories keep their original IDs.
+      ...Object.entries(exhibitionUrlAliases).map(([legacySlug, urlSlug]) => ({
+        source: `/exhibitions/${legacySlug}`,
+        destination: `/exhibitions/${urlSlug}`,
+        permanent: true,
+      })),
       // Legacy singular entity routes → new plural canonical routes.
       // Google already indexed some `/artist/…`, `/gallery/…` etc. URLs
       // before the taxonomy standardization; permanent (308) redirects
