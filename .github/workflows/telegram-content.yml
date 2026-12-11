@@ -12,7 +12,7 @@ on:
         default: exhibition
         required: true
       slug:
-        description: Existing unique content slug
+        description: Existing slug, or comma-separated exhibition slugs (batches skip completed items)
         type: string
         required: true
       dry_run:

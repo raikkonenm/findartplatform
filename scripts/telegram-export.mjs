@@ -6,6 +6,7 @@ import { loadCatalog } from './telegram/content.mjs';
 import { buildPackage } from './telegram/package.mjs';
 import { GitHubLedger, TelegramClient, deliver, githubRequest } from './telegram/delivery.mjs';
 import { deploymentEvent, latestProductionSha, liveDeliveryAllowed } from './telegram/deployment.mjs';
+import { manualContentSlugs } from './telegram/selection.mjs';
 
 const engineRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const flags = new Map(), positional = [];
@@ -33,6 +34,8 @@ async function main() {
       const dryRun = inputs.dry_run !== 'false';
       const resumeRun = (inputs.resume_run || '').trim();
       if (resumeRun && !/^\d+$/.test(resumeRun)) throw new Error('Resume run must be a numeric manual workflow run ID.');
+      const slugs = manualContentSlugs(inputs.content_type, inputs.slug);
+      if (slugs.length > 1 && resumeRun) throw new Error('Repeat the same batch without a resume run ID; completed items are skipped automatically.');
       if (!dryRun && !liveDeliveryAllowed({ automatic: false }, env)) throw new Error('Manual live delivery is disabled; enable TELEGRAM_MANUAL_DELIVERY_ENABLED for an approved manual run.');
       resolved = { sha: dryRun ? env.GITHUB_SHA : await latestProductionSha({ repository: env.GITHUB_REPOSITORY, token: env.GITHUB_TOKEN }), automatic: false, dryRun, type: inputs.content_type, slug: inputs.slug, resendId: resumeRun || env.GITHUB_RUN_ID, resumeOnly: Boolean(resumeRun) };
     }
@@ -45,7 +48,7 @@ async function main() {
   }
   if (flags.has('--dispatch')) {
     const [type, slug] = positional;
-    if (!['exhibition', 'artwork', 'feature'].includes(type) || !/^[a-z0-9][a-z0-9-]*$/.test(slug || '')) throw new Error('Usage: npm run telegram:resend -- <exhibition|artwork|feature> <slug> --dispatch [--send]');
+    manualContentSlugs(type, slug);
     if (!/^[\w.-]+\/[\w.-]+$/.test(env.GITHUB_REPOSITORY || '') || !env.GITHUB_TOKEN) throw new Error('Configure GITHUB_REPOSITORY and an actions:write GITHUB_TOKEN to dispatch the serialized workflow');
     await githubRequest(`/repos/${env.GITHUB_REPOSITORY}/actions/workflows/telegram-content.yml/dispatches`, { token: env.GITHUB_TOKEN, method: 'POST', body: { ref: env.TELEGRAM_DEFAULT_BRANCH || 'main', inputs: { content_type: type, slug, dry_run: flags.has('--send') ? 'false' : 'true', ...(flags.has('--resume-run') ? { resume_run: flags.get('--resume-run') } : {}) } } });
     console.log('Manual workflow requested. Follow its result in GitHub Actions.'); return;
@@ -63,9 +66,11 @@ async function main() {
   if (event?.automatic) selected = catalog.filter(item => item.social?.status === 'published');
   else {
     const type = event?.type || positional[0], slug = event?.slug || positional[1];
-    const item = catalog.find(item => item.type === type && item.slug === slug);
-    if (!item) throw new Error('Content not found. Supply the existing content type and unique slug.');
-    selected = [item];
+    selected = manualContentSlugs(type, slug).map(slug => {
+      const item = catalog.find(item => item.type === type && item.slug === slug);
+      if (!item) throw new Error('Content not found. Supply the existing content type and unique slug.');
+      return item;
+    });
   }
   let ledger, client;
   const results = [];
@@ -86,7 +91,7 @@ async function main() {
         const pack = await buildPackage(item, { root, output, includeZip: !flags.has('--no-zip') });
         const baselineMatch = event?.automatic && migrationBaseline[pack.id] === pack.revisionHash;
         const delivery = live
-          ? baselineMatch ? { skipped: 'migration-baseline' } : await deliver(pack, { client, ledger, deploymentSha: event.sha, resendId: event.automatic ? undefined : event.resendId, resumeOnly: event.resumeOnly })
+          ? baselineMatch ? { skipped: 'migration-baseline' } : await deliver(pack, { client, ledger, deploymentSha: event.sha, resendId: event.automatic || selected.length > 1 ? undefined : event.resendId, resumeOnly: event.resumeOnly })
           : { dryRun: true, ...(baselineMatch ? { wouldSkip: 'migration-baseline' } : {}) };
         results.push({ id: pack.id, ready: pack.ready, directory: pack.directory, images: pack.images.length, steps: pack.steps.length, errors: pack.errors, warnings: pack.warnings, ...delivery });
         console.log(`${pack.id}: ${pack.ready ? 'ready' : 'REVIEW REQUIRED'}, ${pack.images.length} images, ${pack.steps.length} delivery steps. ${pack.directory}`);
