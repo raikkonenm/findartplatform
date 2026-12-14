@@ -479,8 +479,8 @@ export const ORGANIZER_OPPORTUNITIES: Opportunity[] = [
     applyUrl: "https://craftspace.co.uk/shadow-artist/",
   }),
   organizerCall({
-    slug: "bba-artist-prize-2027", organizer: "BBA Gallery", title: "BBA Artist Prize 2027", deadlineDate: "2026-12-07",
-    deadline: "7 December 2026, 23:59 CET", deadlineAt: "2026-12-07T23:59:00+01:00", deadlineTimeZone: "Europe/Berlin",
+    slug: "bba-artist-prize-2027", organizer: "BBA Gallery", title: "BBA Artist Prize 2027", deadlineDate: "2026-12-30",
+    deadline: "30 December 2026", deadlineTimeZone: "Europe/Berlin",
     location: "Berlin, Germany", type: "Awards & Prizes", audience: "Artists aged 18 or over, worldwide, working in any medium", applicationFee: "€49",
     rewardSummary: "Cash awards, shortlist exhibition and a solo exhibition for the first-prize winner", rewards: ["Cash Prize", "Exhibition"],
     intro: "BBA invites international artists to submit up to five works for its 2027 prize and shortlist exhibition in Berlin.",

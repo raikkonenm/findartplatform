@@ -3,6 +3,7 @@
 // consume the same data. Must stay a plain (non-"use client") module.
 
 import { ORGANIZER_OPPORTUNITIES } from "./organizerOpportunities";
+import { DECEMBER_14_OPPORTUNITIES } from "./opportunitiesDecember14";
 
 export type Opportunity = {
   slug: string;
@@ -5116,6 +5117,7 @@ const IMPORTED_OPPORTUNITIES: Opportunity[] = [
 ];
 
 export const OPPORTUNITIES: Opportunity[] = [
+  ...DECEMBER_14_OPPORTUNITIES,
   ...CURATED_OPPORTUNITIES,
   ...IMPORTED_OPPORTUNITIES,
   ...ORGANIZER_OPPORTUNITIES,
