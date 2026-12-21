@@ -1,5 +1,7 @@
 "use client";
 
+import { december21IndexEntries } from "@/data/indexDecember21";
+
 import { exhibitionHref } from "@/data/exhibitionUrls";
 import { isOpportunityLinkOpen } from "@/lib/opportunityAvailability";
 import { useOpportunityClock } from "@/lib/useOpportunityClock";
@@ -25,6 +27,10 @@ type SearchItem = {
 
 
 const DIRECTORY_INDEX: SearchItem[] = [
+  ...december21IndexEntries.map((entry): SearchItem => ({
+    id: `dir-${entry.slug}`, category: "Index", title: entry.name,
+    subtitle: entry.subtitle, href: entry.href, external: true,
+  })),
   { id: "dir-karim-boumjimar", category: "Index", title: "Karim Boumjimar", subtitle: "karimboumjimar.com", href: "https://karimboumjimar.com/", external: true },
   { id: "dir-ruby", category: "Index", title: "Ruby Chen", subtitle: "rubyljchen.com", href: "https://www.rubyljchen.com/", external: true },
   { id: "dir-ivana", category: "Index", title: "Ivana Basic", subtitle: "ivanabasic.com", href: "https://www.ivanabasic.com/", external: true },

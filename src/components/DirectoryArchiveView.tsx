@@ -1,5 +1,7 @@
 "use client";
 
+import { december21IndexEntries } from "@/data/indexDecember21";
+
 import { useMemo, useState } from "react";
 import { Header } from "./Header";
 import { IndexImageCarousel } from "./IndexImageCarousel";
@@ -21,6 +23,7 @@ type IndexEntry = {
 };
 
 const ENTRIES: IndexEntry[] = [
+  ...december21IndexEntries,
   {"name":"KARIM BOUMJIMAR","href":"https://karimboumjimar.com/","subtitle":"karimboumjimar.com","kind":"video","media":"/directory/karim-boumjimar-20261221.web.mp4","poster":"/directory/karim-boumjimar-20261221.poster.webp"},
   {
     name: "OLAFUR ELIASSON",
