@@ -15,8 +15,8 @@ export const december21IndexEntries = [
     "href": "https://theomercier.com/",
     "subtitle": "theomercier.com",
     "kind": "video",
-    "media": "/directory/theo-mercier-20261221-v2.web.mp4",
-    "poster": "/directory/theo-mercier-20261221-v2.poster.webp",
+    "media": "/directory/theo-mercier-20261221-v3.web.mp4",
+    "poster": "/directory/theo-mercier-20261221-v3.poster.webp",
     "fit": "contain"
   },
   {
