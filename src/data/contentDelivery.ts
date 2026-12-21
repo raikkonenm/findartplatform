@@ -11,6 +11,7 @@ export type ContentPublication = {
   language: string;
   // Explicitly labelled website summaries are separate from curatorial quotations.
   captionFormat?: "curatorial-quotation" | "editorial-overview";
+  photoCreditMode?: "courtesy"; // Explicit source credit when no photographer is named.
   artists?: DeliveryPerson[];
   gallery?: DeliveryPerson;
   credits?: Array<{ role: string; people: DeliveryPerson[] }>;

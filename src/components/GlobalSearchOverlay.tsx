@@ -25,6 +25,7 @@ type SearchItem = {
 
 
 const DIRECTORY_INDEX: SearchItem[] = [
+  { id: "dir-karim-boumjimar", category: "Index", title: "Karim Boumjimar", subtitle: "karimboumjimar.com", href: "https://karimboumjimar.com/", external: true },
   { id: "dir-ruby", category: "Index", title: "Ruby Chen", subtitle: "rubyljchen.com", href: "https://www.rubyljchen.com/", external: true },
   { id: "dir-ivana", category: "Index", title: "Ivana Basic", subtitle: "ivanabasic.com", href: "https://www.ivanabasic.com/", external: true },
   { id: "dir-julia", category: "Index", title: "Julia Belova", subtitle: "juliabelova.com", href: "https://www.juliabelova.com/", external: true },

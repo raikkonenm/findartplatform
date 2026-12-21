@@ -317,3 +317,17 @@ test('actual Ritual data distinguishes its artist from the documented text autho
   assert.ok(result.caption.includes('Text: #TimoPoeppel'));
   assert.ok(item.description.includes(item.social.excerpt));
 });
+
+test('explicit image courtesy is labelled without inventing a photographer', () => {
+  const item = exhibition(); delete item.photographer;
+  item.social.photoCreditMode = 'courtesy';
+  item.social.credits = [{ role: 'Courtesy', people: [{ name: 'Real Gallery' }] }];
+  const caption = contentCaption(item);
+  assert.deepEqual(caption.errors, []);
+  assert.match(caption.caption, /Courtesy: #RealGallery/);
+  assert.doesNotMatch(caption.caption, /Photo:/);
+  item.social.credits = [];
+  assert(contentCaption(item).errors.includes('Missing required credit: Courtesy'));
+  item.photographer = 'Bob Jones';
+  assert(contentCaption(item).errors.includes('Courtesy mode cannot replace a documented photographer.'));
+});

@@ -138,7 +138,10 @@ export function contentCaption(item) {
     if (!/^[\p{L} ()/&'-]+$/u.test(credit.role)) errors.push('Invalid documented credit role.');
     else roles.set(credit.role, credit.people);
   }
-  for (const role of new Set(['Artist(s)', ...(item.type === 'exhibition' ? ['Photo'] : []), ...(social.requiredCredits || [])])) {
+  const photoCourtesy = social.photoCreditMode === 'courtesy';
+  if (photoCourtesy && roles.has('Photo')) errors.push('Courtesy mode cannot replace a documented photographer.');
+  if (photoCourtesy) warnings.push('Photographer is not named in the source; the caption credits image courtesy only.');
+  for (const role of new Set(['Artist(s)', ...(item.type === 'exhibition' ? [photoCourtesy ? 'Courtesy' : 'Photo'] : []), ...(social.requiredCredits || [])])) {
     if (!roles.get(role)?.length) errors.push(`Missing required credit: ${role}`);
   }
   if (item.type === 'exhibition' && !roles.has('Curator')) warnings.push('Curator is not documented; omitted.');

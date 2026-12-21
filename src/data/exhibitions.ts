@@ -1,4 +1,5 @@
 import { exhibitionIdFromUrlSlug } from "./exhibitionUrls";
+import { december21Exhibitions, december21Tags } from "./exhibitionsDecember21";
 import { salivaImport13Seeds } from "./salivaImport13";
 import { coverImageForTitle } from "./coverImages";
 import type { ContentPublication } from "./contentDelivery";
@@ -150,6 +151,7 @@ function numberedLocalExhibitionGallery(
 }
 
 const semanticTagAssignments: Record<string, SemanticTag[]> = {
+  ...december21Tags,
   "shame-kama-kicinska-hosgallery-warsaw-2026": ["BODY","MEMORY","OBJECTHOOD"],
   "slumber-igor-hosnedl-hunt-kastner-prague-2026": ["MEMORY","BODY","DREAM LOGIC"],
   "a-primal-scene-becquante-taburet-brescia-2026": ["MYTH","MATERIALITY","MEMORY"],
@@ -403,6 +405,7 @@ function tagsForExhibition(exhibition: Pick<ExhibitionSeed, "slug" | "title" | "
 }
 
 const exhibitionSeeds: ExhibitionSeed[] = [
+  ...december21Exhibitions,
   // AI_INGEST_START: shame-kama-kicinska-hosgallery-warsaw-2026
   {
     "slug": "shame-kama-kicinska-hosgallery-warsaw-2026",
@@ -3399,7 +3402,7 @@ const exhibitionSeeds: ExhibitionSeed[] = [
       }
     ],
     "social": {
-      "status": "draft",
+      "status": "published",
       "revision": 1,
       "language": "en",
       "captionFormat": "editorial-overview",
@@ -3848,7 +3851,7 @@ const exhibitionSeeds: ExhibitionSeed[] = [
       }
     ],
     "social": {
-      "status": "draft",
+      "status": "published",
       "revision": 1,
       "language": "en",
       "artists": [
