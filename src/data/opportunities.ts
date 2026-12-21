@@ -2589,8 +2589,10 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
     "slug": "sado-island-galaxy-art-festival-2027",
     "organizer": "Sado International Art Promotion Organization",
     "title": "Sado Island Galaxy Art Festival 2027 Open Call",
-    "deadline": "22 December 2026, 17:00 Asia/Tokyo",
-    "deadlineDate": "2026-12-22",
+    "deadline": "5 January 2027, 17:00 (Asia/Tokyo)",
+    "deadlineDate": "2027-01-05",
+    "deadlineAt": "2027-01-05T17:00:00+09:00",
+    "deadlineTimeZone": "Asia/Tokyo",
     "location": "Sado, Japan",
     "audience": "Individuals and groups of all nationalities, aged 18 or over. Applicants must be able to research, produce, install, present and remove their projects on Sado Island, respecting local communities and the environment. Up to two proposals may be submitted.",
     "audiences": [
@@ -2639,11 +2641,12 @@ const CURATED_OPPORTUNITIES: Opportunity[] = [
       {
         "title": "Application",
         "items": [
-          "Deadline: 22 December 2026, 17:00 Asia/Tokyo",
+          "Deadline: 5 January 2027, 17:00 (Asia/Tokyo)",
           "Application fee: JPY 1,500 per project proposal"
         ]
       }
     ],
+    "sourceUrl": "https://sado-art.com/en/news/4582/",
     "applyUrl": "https://sado-art.com/en/news/4499/"
   },
   {
