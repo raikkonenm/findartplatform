@@ -4,6 +4,8 @@
 
 import { ORGANIZER_OPPORTUNITIES } from "./organizerOpportunities";
 import { DECEMBER_14_OPPORTUNITIES } from "./opportunitiesDecember14";
+import { DECEMBER_18_OPPORTUNITIES } from "./opportunitiesDecember18";
+import { DECEMBER_21_OPPORTUNITIES } from "./opportunitiesDecember21";
 
 export type Opportunity = {
   slug: string;
@@ -27,6 +29,7 @@ export type Opportunity = {
   tags: string[];
   intro: string[];
   sections: Array<{ title: string; items: string[] }>;
+  sourceUrl?: string; // Official programme page, separate from the application route.
   applyUrl: string;
 };
 
@@ -5117,6 +5120,8 @@ const IMPORTED_OPPORTUNITIES: Opportunity[] = [
 ];
 
 export const OPPORTUNITIES: Opportunity[] = [
+  ...DECEMBER_21_OPPORTUNITIES,
+  ...DECEMBER_18_OPPORTUNITIES,
   ...DECEMBER_14_OPPORTUNITIES,
   ...CURATED_OPPORTUNITIES,
   ...IMPORTED_OPPORTUNITIES,

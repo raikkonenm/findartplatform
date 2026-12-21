@@ -15,8 +15,9 @@ export const december21IndexEntries = [
     "href": "https://theomercier.com/",
     "subtitle": "theomercier.com",
     "kind": "video",
-    "media": "/directory/theo-mercier-20261221.web.mp4",
-    "poster": "/directory/theo-mercier-20261221.poster.webp"
+    "media": "/directory/theo-mercier-20261221-v2.web.mp4",
+    "poster": "/directory/theo-mercier-20261221-v2.poster.webp",
+    "fit": "contain"
   },
   {
     "slug": "kyle-morland",
@@ -24,8 +25,9 @@ export const december21IndexEntries = [
     "href": "https://www.kylemorland.com/",
     "subtitle": "kylemorland.com",
     "kind": "video",
-    "media": "/directory/kyle-morland-20261221.web.mp4",
-    "poster": "/directory/kyle-morland-20261221.poster.webp"
+    "media": "/directory/kyle-morland-20261221-v2.web.mp4",
+    "poster": "/directory/kyle-morland-20261221-v2.poster.webp",
+    "fit": "contain"
   },
   {
     "slug": "ana-navas",
@@ -60,8 +62,9 @@ export const december21IndexEntries = [
     "href": "https://www.rinjohnson.com/",
     "subtitle": "rinjohnson.com",
     "kind": "video",
-    "media": "/directory/rindon-johnson-20261221.web.mp4",
-    "poster": "/directory/rindon-johnson-20261221.poster.webp"
+    "media": "/directory/rindon-johnson-20261221-v2.web.mp4",
+    "poster": "/directory/rindon-johnson-20261221-v2.poster.webp",
+    "fit": "contain"
   },
   {
     "slug": "kimchi-and-chips",

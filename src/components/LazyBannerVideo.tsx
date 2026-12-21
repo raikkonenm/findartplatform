@@ -28,6 +28,7 @@ export function LazyBannerVideo({
   rootMargin = "0px",
   priority = false,
   visibleRatio = 0,
+  fit = "cover",
 }: {
   src: string;
   poster: string;
@@ -37,6 +38,7 @@ export function LazyBannerVideo({
   rootMargin?: string;
   priority?: boolean;
   visibleRatio?: number;
+  fit?: "cover" | "contain";
 }) {
   const ref = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -108,7 +110,7 @@ export function LazyBannerVideo({
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : undefined}
         decoding="async"
-        className="absolute inset-0 h-full w-full object-cover"
+        className={`absolute inset-0 h-full w-full ${fit === "contain" ? "object-contain" : "object-cover"}`}
       />
       {canUseVideo && (
         <video
@@ -121,7 +123,7 @@ export function LazyBannerVideo({
           preload={loaded ? "auto" : "none"}
           poster={priority || loaded ? poster : undefined}
           aria-label={alt}
-          className={`absolute inset-0 h-full w-full object-cover ${priority || loaded ? "opacity-100" : "opacity-0"}`}
+          className={`absolute inset-0 h-full w-full ${fit === "contain" ? "object-contain" : "object-cover"} ${priority || loaded ? "opacity-100" : "opacity-0"}`}
         />
       )}
     </div>

@@ -364,7 +364,8 @@ function DirectoryCard({ entry, priority }: { entry: IndexEntry; priority: boole
               alt={`${entry.name} website preview`}
               priority={priority}
               visibleRatio={0.5}
-              className="transition-transform duration-500 ease-out md:group-hover:scale-[1.025]"
+              fit={entry.fit ?? "cover"}
+              className={entry.fit === "contain" ? undefined : "transition-transform duration-500 ease-out md:group-hover:scale-[1.025]"}
             />
           ) : (
             <IndexImageCarousel
