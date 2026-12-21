@@ -1440,7 +1440,6 @@ export default function HomePageClient({
             eagerCount={showFeaturedBanners ? 0 : 1}
             initialIsMobile={initialIsMobile}
             density={density}
-            editorialPromo={showEditorialPromo}
             hideMobileSubtitles={showEditorialPromo}
             interleavedArtists={showFeaturedBanners ? editorialArtists : undefined}
             interleavedEditorials={showFeaturedBanners ? editorialCards : undefined}

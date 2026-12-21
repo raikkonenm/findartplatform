@@ -25,8 +25,8 @@ export const december21Exhibitions: Exhibition[] = [
     ],
     "description": "Arya Rambod converts a basement at BEAR into a satellite reception room. The installation connects image production with the informal circulation of satellite television in Iran. Screens, a satellite dish, concrete and printed bodies form an improvised media environment. A mannequin and its digital double raise questions about attention and recognition. The exhibition follows how technological systems shape the images and bodies that inhabit them.",
     "descriptionKind": "overview",
-    "coverImage": "/exhibitions/preidolia/01.webp",
-    "previewImage": "/exhibitions/preidolia/01.webp",
+    "coverImage": "/exhibitions/preidolia/09.webp",
+    "previewImage": "/exhibitions/preidolia/09.webp",
     "heroImage": "/exhibitions/preidolia/01.webp",
     "images": [
       {
@@ -201,8 +201,8 @@ export const december21Exhibitions: Exhibition[] = [
     "exhibitionText": "mohee",
     "description": "Sun Jaegal returns to the myth of Daphne through an experience of growing up in a woman’s body. Letters become a possible refuge from an objectifying gaze. Broken text, notebook fragments and bodily silhouettes pass into large paintings. Engraved mirrors and a photograph extend this relationship between writing and embodiment. The exhibition asks how a body might find reconciliation when escape is no longer an answer.",
     "descriptionKind": "overview",
-    "coverImage": "/exhibitions/daphne-daphne-daphne/01.webp",
-    "previewImage": "/exhibitions/daphne-daphne-daphne/01.webp",
+    "coverImage": "/exhibitions/daphne-daphne-daphne/02.webp",
+    "previewImage": "/exhibitions/daphne-daphne-daphne/02.webp",
     "heroImage": "/exhibitions/daphne-daphne-daphne/01.webp",
     "images": [
       {
@@ -474,8 +474,8 @@ export const december21Exhibitions: Exhibition[] = [
     "exhibitionText": "Lale Rodgarkia-Dara",
     "description": "Margo Dubovska gives exhaustion a physical form through worn, ornamental structures. Carefully made objects appear suspended between lifelessness and endurance. The title refers to historical armouries where craftsmanship and displays of power surround instruments of war. Remnants of Russian weapons used in Ukraine bring that tradition into the present. Curated by Lale Rodgarkia-Dara, the exhibition considers the distance between glorified representation and the realities of violence.",
     "descriptionKind": "overview",
-    "coverImage": "/exhibitions/armoury-chamber/01.webp",
-    "previewImage": "/exhibitions/armoury-chamber/01.webp",
+    "coverImage": "/exhibitions/armoury-chamber/08.webp",
+    "previewImage": "/exhibitions/armoury-chamber/08.webp",
     "heroImage": "/exhibitions/armoury-chamber/01.webp",
     "images": [
       {
@@ -1002,8 +1002,8 @@ export const december21Exhibitions: Exhibition[] = [
     "exhibitionText": "Daniel Wheedong Kim",
     "description": "Daniel Wheedong Kim translates the layouts and faded images of secondhand photobooks into paintings on aluminium. Presented across SWEEP SEOUL and TLW, the exhibition connects painting, installation and publication. Repeated panels turn the gallery into something like an expanded book. A blue acrylic installation gives memory a layered spatial form. The works follow the instability of images and the shifting relationship between past and present selves.",
     "descriptionKind": "overview",
-    "coverImage": "/exhibitions/cold-pressed-matter/01.webp",
-    "previewImage": "/exhibitions/cold-pressed-matter/01.webp",
+    "coverImage": "/exhibitions/cold-pressed-matter/12.webp",
+    "previewImage": "/exhibitions/cold-pressed-matter/12.webp",
     "heroImage": "/exhibitions/cold-pressed-matter/01.webp",
     "images": [
       {
@@ -1175,8 +1175,8 @@ export const december21Exhibitions: Exhibition[] = [
     "exhibitionText": "Keith J. Varadi",
     "description": "Rose Marcus and Conor Stein O’Shea present TIME, LIFE at Gene’s Dispensary. Curated by Keith J. Varadi, the exhibition is accompanied by a reflection on time, consumption and technological infrastructures. Images and information circulate faster than any individual can process them. Material and immaterial pleasures offer possible ways of inhabiting these conditions. The exhibition opens a space for thinking about presence, belief and different futures.",
     "descriptionKind": "overview",
-    "coverImage": "/exhibitions/time-life/01.webp",
-    "previewImage": "/exhibitions/time-life/01.webp",
+    "coverImage": "/exhibitions/time-life/18.webp",
+    "previewImage": "/exhibitions/time-life/18.webp",
     "heroImage": "/exhibitions/time-life/01.webp",
     "images": [
       {
@@ -1425,8 +1425,8 @@ export const december21Exhibitions: Exhibition[] = [
     "exhibitionText": "Vittoria Martinotti",
     "description": "Ivy Chilelli imagines bodies that remain open to transformation through contact. Organic and artificial materials meet in creatures that resist fixed boundaries. Their folds and cavities suggest spaces of care and protection. Presented across layered spaces at Anni Wu Gallery, the exhibition connects fragility with the capacity to change. Its bestiary proposes queer and anti-speciesist ways of existing together.",
     "descriptionKind": "overview",
-    "coverImage": "/exhibitions/mud-and-otherkind/01.webp",
-    "previewImage": "/exhibitions/mud-and-otherkind/01.webp",
+    "coverImage": "/exhibitions/mud-and-otherkind/05.webp",
+    "previewImage": "/exhibitions/mud-and-otherkind/05.webp",
     "heroImage": "/exhibitions/mud-and-otherkind/01.webp",
     "images": [
       {
@@ -3097,8 +3097,8 @@ export const december21Exhibitions: Exhibition[] = [
     "photographer": "Dorothea Dittrich",
     "exhibitionText": "Kira Dell and Laura Seidel",
     "description": "With Was zwischen uns wächst (What Grows Between Us), Lu Cheng presents her first solo exhibition in Berlin. Entering the Neun Kelche project space, we immerse ourselves in her world of sculptures sprawling across the floor and delicate structures reaching into the room. From a distance, the artist’s installations resemble a web that can stretch over considerable distances, arranging itself into a form at certain points. Elsewhere, the small pieces grow into larger clusters. These piles of ceramics, distributed throughout the project space, invite visitors to let the installation’s offshoots continue to grow across the floor – like feelers or arms.\n\n“If matter itself is lively, then not only is the difference between subjects and objects minimized, but the status of the shared materiality of all things is elevated. All bodies become more than mere objects, as the thing-powers of resistance and protean agency are brought into sharper relief.”\n\nJane Bennett, Vibrant Matter. A political ecology of things, 2010\n\nThe small ceramic pieces become shapeshifters in the artist’s work. In such numbers, they appear organic, almost soft and flowing. Yet the fired forms are hard and fragile. Where their tips stand close together, they form what is almost a coat of fur. As we look, an ornamental surface becomes a body. At times we recognise something human in it; then the same form belongs to a nonhuman, fantastical being, built from the “uncanny effect of such similar recurrences” (Sigmund Freud, The Uncanny, 1919). What we thought we recognised a moment ago seems strange again in the next. Lu Cheng’s works also bring to mind the imagery of science fiction.\n\nIn Shell (2025), a freestanding sculpture, the ceramic pieces sit on a steel mesh that curves into a kind of abstract figure in the room. The pieces follow its curvature, forming a dense skin in places. Here, growing together resembles a symbiosis. One body becomes the environment in which another finds support and can continue to grow. The growth takes on the shape of what it grows on, in turn altering its form.\n\nThe two wall works resemble portals that expand the space as thresholds to other worlds. She Unfurls Herself (2025) recalls an archway, a door to another world. At the same time, its fur-like surface makes it seem like a creature that might soon set off and move elsewhere. The wall work Death Is Not The End (2026), made especially for the exhibition, settles into a corner of the room. Its segmented surfaces recall wall panelling or a closed window, while its patterns suggest an animal’s skin. Here, Lu Cheng combines ceramic and steel with mycelium grown specifically for the work.\n\nThe artist is in an ongoing conversation with her materials. Mycelium, a fungus’s fine network of threads, grows through its substrate, binding the individual components into a cohesive body. The artist creates the conditions in which the network spreads and works with the fungus’s growth. She then hardens the resulting composite in an oven. Lu has shaped every small ceramic piece by hand herself. By varying firing temperatures or material compositions, she continually brings out new facets of the ceramic. Lu listens closely to the varied undertones of her materials and continually brings them into new relationships.\n\nParts of Lu Cheng’s installations, such as those in the floor work Expansion (Floor Series #8) (2026), can come together in new configurations time and again, while others retain their form. In the floor-based part of the installation, the same pieces often form different paths and surfaces, depending on their arrangement and their interaction with the particular space. In this exhibition, visitors can also help shape them for the first time. An offshoot can lead the eye across the open floor to another work in which a similar form reappears. This also creates a connection between the sculptures. Each arrangement is a snapshot of how the works mutate in relation to one another, and now also of what grows between them and the visitors.",
-    "coverImage": "/exhibitions/was-zwischen-uns-wachst/01.webp",
-    "previewImage": "/exhibitions/was-zwischen-uns-wachst/01.webp",
+    "coverImage": "/exhibitions/was-zwischen-uns-wachst/15.webp",
+    "previewImage": "/exhibitions/was-zwischen-uns-wachst/15.webp",
     "heroImage": "/exhibitions/was-zwischen-uns-wachst/11.webp",
     "images": [
       {
