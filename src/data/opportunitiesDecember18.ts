@@ -67,7 +67,7 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
     "title": "Strathnairn Arts — Artist-in-Residence 2027–28",
     "deadline": "31 December 2026",
     "deadlineDate": "2026-12-31",
-    "location": "Holt, Australian Capital Territory",
+    "location": "Holt, Australian Capital Territory, Australia",
     "audience": "Local, national and international artists who will engage with the site and contribute a workshop or demonstration. Relevant ceramics, metalwork or large-scale sculpture experience is useful.",
     "audiences": [
       "Individual artists"
@@ -2394,7 +2394,7 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
     "title": "Ian Potter Cultural Trust — Emerging Artist Grants, Round 1 2027",
     "deadline": "19 January 2027, 17:00 (Australia/Melbourne)",
     "deadlineDate": "2027-01-19",
-    "location": "Australia and international host locations",
+    "location": "Australia",
     "audience": "Australian citizens or permanent residents aged 18 or over, with an Australian bank account in their name and an emerging or early-career artistic practice. Individuals apply, not groups. Projects solely making or exhibiting new work are ineligible.",
     "audiences": [
       "Individual artists",
@@ -2437,7 +2437,8 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
       {
         "title": "Programme and application",
         "items": [
-          "Complete the GivingData eligibility quiz and application. Upload a CV, work samples, project itinerary and budget, references, and confirmation of the host or opportunity."
+          "Complete the GivingData eligibility quiz and application. Upload a CV, work samples, project itinerary and budget, references, and confirmation of the host or opportunity.",
+          "Programme location: Australia and international host locations."
         ]
       }
     ],
@@ -3272,7 +3273,7 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
     "title": "FLAD Artistic Residency Grants in the United States 2027",
     "deadline": "31 January 2027",
     "deadlineDate": "2027-01-31",
-    "location": "United States (confirmed host required)",
+    "location": "United States",
     "audience": "Portuguese citizens or non-Portuguese applicants resident in Portugal for more than five years, aged 25–35, with relevant professional or academic background and fluent English. A US host acceptance letter is mandatory.",
     "audiences": [
       "Individual artists"
@@ -3314,7 +3315,8 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
       {
         "title": "Programme and application",
         "items": [
-          "Use the English application route listed in the guidelines. Include your CV, project and residency plan, a reference, your host acceptance letter and an itemised budget. The announcement also links a Portuguese form."
+          "Use the English application route listed in the guidelines. Include your CV, project and residency plan, a reference, your host acceptance letter and an itemised budget. The announcement also links a Portuguese form.",
+          "Programme location: United States (confirmed host required)."
         ]
       }
     ],
@@ -5400,7 +5402,7 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
     "title": "Charles Wallace India Trust Short-Term Research Grants 2027",
     "deadline": "28 February 2027",
     "deadlineDate": "2027-02-28",
-    "location": "United Kingdom research visit",
+    "location": "United Kingdom",
     "audience": "Indian citizens living in India aged 25–45, with good English, a valid passport and at least four years of relevant experience after studies or in the final stages of a doctorate. No CWIT grant in the past five years.",
     "audiences": [
       "Individual artists"
@@ -5442,7 +5444,8 @@ export const DECEMBER_18_OPPORTUNITIES: Opportunity[] = [
       {
         "title": "Programme and application",
         "items": [
-          "Submit the research application with a CV, two referees, proposed duration and a statement of purpose of up to 2,000 words. Describe the material to be consulted and what you plan to do with the research in India."
+          "Submit the research application with a CV, two referees, proposed duration and a statement of purpose of up to 2,000 words. Describe the material to be consulted and what you plan to do with the research in India.",
+          "Programme location: United Kingdom research visit."
         ]
       }
     ],
