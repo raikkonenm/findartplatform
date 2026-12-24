@@ -24,7 +24,7 @@ type IndexEntry = {
 
 const ENTRIES: IndexEntry[] = [
   ...december21IndexEntries,
-  {"name":"KARIM BOUMJIMAR","href":"https://karimboumjimar.com/","subtitle":"karimboumjimar.com","kind":"video","media":"/directory/karim-boumjimar-20261221.web.mp4","poster":"/directory/karim-boumjimar-20261221.poster.webp"},
+  {"name":"KARIM BOUMJIMAR","href":"https://karimboumjimar.com/","subtitle":"karimboumjimar.com","kind":"video","media":"/directory/karim-boumjimar-20261223.web.mp4","poster":"/directory/karim-boumjimar-20261223.poster.webp"},
   {
     name: "OLAFUR ELIASSON",
     href: "https://olafureliasson.net/",
