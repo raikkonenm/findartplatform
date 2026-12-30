@@ -6,6 +6,7 @@ import { ORGANIZER_OPPORTUNITIES } from "./organizerOpportunities";
 import { DECEMBER_14_OPPORTUNITIES } from "./opportunitiesDecember14";
 import { DECEMBER_18_OPPORTUNITIES } from "./opportunitiesDecember18";
 import { DECEMBER_21_OPPORTUNITIES } from "./opportunitiesDecember21";
+import { DECEMBER_30_OPPORTUNITIES } from "./opportunitiesDecember30";
 
 export type Opportunity = {
   slug: string;
@@ -5131,6 +5132,7 @@ const IMPORTED_OPPORTUNITIES: Opportunity[] = [
 ];
 
 export const OPPORTUNITIES: Opportunity[] = [
+  ...DECEMBER_30_OPPORTUNITIES,
   ...DECEMBER_21_OPPORTUNITIES,
   ...DECEMBER_18_OPPORTUNITIES,
   ...DECEMBER_14_OPPORTUNITIES,
